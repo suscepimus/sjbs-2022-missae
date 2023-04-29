@@ -1,0 +1,185 @@
+% !TEX TS-program = LuaLaTex+se
+%%%%%%% préambule, type de document
+\documentclass[10pt,a5paper]{article}%
+
+%%%%%%% taille de l'ouvrage
+\usepackage[%
+			% paperwidth = 146 mm,% largeur de page
+			% paperheight = 208 mm,% hauteur de page 1 ligne
+			%paperheight = 36 mm,% hauteur de page 2 lignes
+			%includehead,% inclure dans ces dimensions l'en-tête de page
+			%headheight = 5 mm,% hauteur de l'en-tête
+			%headsep = 4 mm,% séparation entre en-tête et page
+			% left = 8 mm,% marge interne
+			% right = 8 mm,% marge externe
+			% top = 8 mm,% marge haute
+			% bottom = 8 mm,% marge bas
+			margin= 7 mm% marges, option toutes égales
+			]{geometry}% pour les formats
+
+\usepackage{fontspec} %%
+\usepackage[autocompile]{gregoriotex} %%
+\usepackage{graphicx} % pour inclure des images
+\usepackage{libertine}
+
+\usepackage{xcolor}
+\definecolor{gregoriocolor}{cmyk}{0,0,0,1}% pour avoir du noir uniquement
+
+\usepackage[francais]{babel}
+
+\begin{document}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% réglages Capella
+\def\GreStar{\textcolor{gregoriocolor}{*}}
+\def\GreDagger{\textcolor{gregoriocolor}{†}}
+% \def\Rbar{\textcolor{gregoriocolor}{℟}}
+% \def\Vbar{\textcolor{gregoriocolor}{℣}}
+% \def\Abar{\textcolor{gregoriocolor}{Ⱥ}}
+\gresetspecial{'oe}{ø}
+\def\oea{ø} % oe accentué
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\grechangestyle{firstword}{\sc} % à voir si à garder
+\grechangestyle{annotation}{\sc}
+\grechangestaffsize{13}
+
+\newcommand\traduction[1]{{\it #1}}
+
+\def\separateur{\vspace{1em plus 1em minus 1em}\centerline{\rule{5em}{0.3pt}}\vspace{1em plus 1em minus 1em}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\twocolumn
+
+\section*{Dimanche de Pâques}
+
+\vspace{1em plus 1em minus 1em}
+
+\pagestyle{empty}
+
+\grechangedim{baselineskip}{40pt}{scalable}
+\grechangedim{spacelinestext}{2.8ex}{scalable}
+\grechangestyle{initial}{\fontsize{31}{31}\selectfont}
+\grechangedim{afterinitialshift}{1.1 mm}{scalable}
+\grechangedim{beforeinitialshift}{1.1 mm}{scalable}
+
+\subsubsection*{Introït}
+\gregorioscore{gabc/IN-ResurrexitEt}
+
+	\traduction{Je suis ressuscité, et je suis encore avec vous, alléluia:
+	vous avez posé sur moi votre main, alléluia:
+	votre science s’est fait admirer, alléluia, alléluia.}
+
+	\traduction{\Vbar\ Seigneur, vous m’avez sondé,
+	et vous me con\-nais\-sez:
+	c’est vous qui connaissez mon affaissement,
+	et mon redressement.}
+
+\subsubsection*{Aspersion}
+\gregorioscore{gabc/AN-VidiAquam}
+
+	\traduction{J'ai vu l’eau sortir du temple,
+	du côté droit, alléluia:
+	et tous ceux à qui cette eau est parvenue ont été sauvés,
+	et ils diront: alléluia, alléluia.}
+
+	\traduction{\Vbar\ Acclamez le Seigneur, car il est bon:
+	car éternelle est sa miséricorde.}
+
+% \separateur
+% % \subsubsection*{Kyrie XV}
+% \gregorioscore{gabc/KY-I}
+
+\separateur
+
+% \subsubsection*{Gloria XV}
+\gregorioscore{gabc/GL-I}
+
+\separateur
+%\vspace{-1ex}
+
+\subsubsection*{Psaume 117}
+
+\textbf{\Rbar\ Alléluia, alléluia, alléluia!}
+
+\vspace{1ex plus 1ex minus 1ex}
+
+
+\noindent Rendez grâce au Seigne\underline{u}r: Il est bon!\\
+Étern\underline{e}l est son amour!\\
+\textbf{Oui, que le d\underline{i}se Israël:}\\
+\textbf{Étern\underline{e}l est son amour!}
+
+\noindent Le bras du Seigne\underline{u}r se lève,\\
+le bras du Seigne\underline{u}r est fort!\\
+\textbf{Non, je ne mourrai p\underline{a}s, je vivrai,}\\
+\textbf{pour annoncer les acti\underline{o}ns du Seigneur.}
+
+\noindent La pierre qu’ont rejet\underline{é}e les bâtisseurs\\
+est deven\underline{u}e la pierre d’angle:\\
+\textbf{c’est là l’œ\underline{u}vre du Seigneur,}\\
+\textbf{la merv\underline{e}ille devant nos yeux.}
+
+\separateur
+
+\subsubsection*{Séquence}
+\gregorioscore{gabc/SE-VictimaePaschali}
+
+	\traduction{À la victime pascale, chrétiens, offrez
+	le sacrifice de louange. L’agneau a racheté les brebis:
+	le Christ innocent a réconcilié les pécheurs avec le Père.
+	La mort et la vie s’affrontèrent en un duel prodigieux.
+	Le Maître de la vie mourut: vivant, il règne. Dis-nous,
+	Marie Madeleine, qu’as-tu vu en chemin? J’ai vu le sépulcre
+	du Christ vivant, j’ai vu la gloire du Ressuscité. J’ai vu
+	les anges ses témoins, le suaire et les vêtements. Le Christ,
+	mon espérance, est ressuscité, il vous précédera en Galilée.
+	Nous le savons: le Christ est vraiment ressuscité des morts.
+	Roi victorieux, prends-nous tous en pitié! Alléluia!}
+
+
+\separateur
+
+% \subsubsection*{Alléluia}
+\gregorioscore{gabc/AL-ConfiteminiDomino}
+
+	\traduction{Acclamez le Seigneur, car il est bon:
+	car éternelle est sa miséricorde.}
+
+% \separateur
+
+% \subsubsection*{Credo III}
+% \gregorioscore{gabc/CR-III-alt}
+
+\separateur
+
+% \subsubsection*{Sanctus XV}
+\gregorioscore{gabc/SA-I}
+
+\separateur
+
+\gregorioscore{gabc/VA-Pater-A}
+
+\separateur
+
+% \subsubsection*{Agnus Dei XV}
+\gregorioscore{gabc/AG-I}
+
+
+% \subsubsection*{Communion}
+% \gregorioscore{gabc/co-IntroiboAd}
+
+% 	\traduction{Je m’approcherai de l’autel de Dieu, de Dieu
+% 	qui réjouit ma jeunesse.}
+
+\separateur
+
+\subsubsection*{Sortie}
+\gregorioscore{gabc/HY-SalveFesta}
+
+	\traduction{Salut, ô jour de fête, vénérable pour l’éternité,
+	où Dieu vainquit l’enfer et habite les astres!}
+
+	\traduction{1. Voici que le charme du monde qui revient à la vie atteste
+	que tous les biens lui sont rendus avec son Seigneur.}
+
+\end{document}
