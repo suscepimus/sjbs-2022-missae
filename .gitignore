@@ -1,0 +1,6 @@
+.DS_Store
+*.glog
+*.aux
+*.gaux
+*.log
+*.gtex
