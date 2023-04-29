@@ -1,0 +1,159 @@
+% !TEX TS-program = LuaLaTex+se
+%%%%%%% préambule, type de document
+\documentclass[10pt,a5paper]{article}%
+
+%%%%%%% taille de l'ouvrage
+\usepackage[%
+			% paperwidth = 146 mm,% largeur de page
+			% paperheight = 208 mm,% hauteur de page 1 ligne
+			%paperheight = 36 mm,% hauteur de page 2 lignes
+			%includehead,% inclure dans ces dimensions l'en-tête de page
+			%headheight = 5 mm,% hauteur de l'en-tête
+			%headsep = 4 mm,% séparation entre en-tête et page
+			% left = 8 mm,% marge interne
+			% right = 8 mm,% marge externe
+			% top = 8 mm,% marge haute
+			% bottom = 8 mm,% marge bas
+			margin= 7 mm% marges, option toutes égales
+			]{geometry}% pour les formats
+
+\usepackage{fontspec} %%
+\usepackage[autocompile]{gregoriotex} %%
+\usepackage{graphicx} % pour inclure des images
+\usepackage{libertine}
+
+\usepackage{xcolor}
+\definecolor{gregoriocolor}{cmyk}{0,0,0,1}% pour avoir du noir uniquement
+
+\usepackage[francais]{babel}
+
+\begin{document}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% réglages Capella
+\def\GreStar{\textcolor{gregoriocolor}{*}}
+\def\GreDagger{\textcolor{gregoriocolor}{†}}
+% \def\Rbar{\textcolor{gregoriocolor}{℟}}
+% \def\Vbar{\textcolor{gregoriocolor}{℣}}
+% \def\Abar{\textcolor{gregoriocolor}{Ⱥ}}
+\gresetspecial{'oe}{ø}
+\def\oea{ø} % oe accentué
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\grechangestyle{firstword}{\sc} % à voir si à garder
+\grechangestyle{annotation}{\sc}
+\grechangestaffsize{13}
+
+\newcommand\traduction[1]{{\small\it #1}}
+
+\def\separateur{\vspace{1em plus 1em minus 1em}\centerline{\rule{5em}{0.3pt}}\vspace{1em plus 1em minus 1em}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\twocolumn
+
+\section*{V\textsuperscript{e} dimanche du TO}
+
+\vspace{1em plus 1em minus 1em}
+
+\pagestyle{empty}
+
+\grechangedim{baselineskip}{40pt}{scalable}
+\grechangedim{spacelinestext}{2.8ex}{scalable}
+\grechangestyle{initial}{\fontsize{31}{31}\selectfont}
+\grechangedim{afterinitialshift}{1.1 mm}{scalable}
+\grechangedim{beforeinitialshift}{1.1 mm}{scalable}
+
+\subsubsection*{Introït}
+\gregorioscore{gabc/IN-VeniteAdoremus}
+
+	\traduction{Venez, adorons Dieu,
+	et prosternons-nous devant le Seigneur:
+	pleurons devant lui, qui nous a créés:
+	car c’est lui le Seigneur notre Dieu.
+	Venez, tressaillons d’allégresse pour le Seigneur:
+	jubilons pour Dieu notre sauveur.}
+
+\separateur
+% \subsubsection*{Kyrie XV}
+\gregorioscore{gabc/KY-XV}
+
+\separateur
+
+% \subsubsection*{Gloria XV}
+\gregorioscore{gabc/GL-XV}
+
+\separateur
+%\vspace{-1ex}
+
+\subsubsection*{Psaume 111}
+
+\textbf{\Rbar\ Lumière des cœurs droits,\\
+le juste s’est levé dans les ténèbres.}
+
+\vspace{1ex plus 1ex minus 1ex}
+
+\noindent Lumière des cœurs droits, il s’est lev\underline{é} dans les ténèbres,\\
+homme de justice, de tendr\underline{e}sse et de pitié.\\
+\textbf{L’homme de bien a piti\underline{é}, il partage;}\\
+\textbf{il mène ses aff\underline{a}ires avec droiture.}
+
+\noindent Cet homme jam\underline{a}is ne tombera;\\
+toujours on fera mém\underline{o}ire du juste.\\
+\textbf{Il ne craint pas l’ann\underline{o}nce d’un malheur:}\\
+\textbf{le cœur ferme, il s’appu\underline{i}e sur le Seigneur.}
+
+\noindent Son cœur est confi\underline{a}nt, il ne craint pas.\\
+À pleines mains, il d\underline{o}nne au pauvre;\\
+\textbf{à jamais se maintiendr\underline{a} sa justice,}\\
+\textbf{sa puissance grandir\underline{a}, et sa gloire!}
+
+
+\separateur
+
+% \subsubsection*{Alléluia}
+\gregorioscore{gabc/AL-LaudateDominum}
+
+	\traduction{Louez le Seigneur, toutes les nations.
+	Et louez-le ensemble, tous les peuples.}
+
+\separateur
+
+% \subsubsection*{Credo III}
+\gregorioscore{gabc/CR-III-Alt}
+
+\separateur
+
+% \subsubsection*{Sanctus XV}
+\gregorioscore{gabc/SA-XV}
+
+\separateur
+
+\gregorioscore{gabc/VA-Pater-A}
+
+\separateur
+
+% \subsubsection*{Agnus Dei XV}
+\gregorioscore{gabc/AG-XV}
+
+\separateur
+
+\subsubsection*{Communion}
+\gregorioscore{gabc/CO-IntroiboAd}
+
+	\traduction{Je m’approcherai de l’autel de Dieu, de Dieu
+	qui réjouit ma jeunesse.}
+
+\separateur
+
+\subsubsection*{Sortie}
+\gregorioscore{gabc/AN-AveRegina-Sim}
+
+	\traduction{Salut, Reine des cieux!
+	Salut, souveraine des anges!
+	Salut, tige de Jessé! Salut, porte
+	d’où la lumière s’est levée sur le monde!
+	Réjouis-toi, Vierge glorieuse,
+	qui l’emportes sur toutes en beauté!
+	Adieu, ô toute belle,
+	et prie le Christ pour nous.}
+
+\end{document}
