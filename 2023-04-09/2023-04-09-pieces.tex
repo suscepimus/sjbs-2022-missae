@@ -1,0 +1,97 @@
+% !TEX TS-program = LuaLaTex+se
+%%%%%%% préambule, type de document
+\documentclass[12pt,a5paper,twoside]{article}%
+
+%%%%%%% taille de l'ouvrage
+\usepackage[%
+			% paperwidth = 146 mm,% largeur de page
+			% paperheight = 208 mm,% hauteur de page 1 ligne
+			%paperheight = 36 mm,% hauteur de page 2 lignes
+			%includehead,% inclure dans ces dimensions l'en-tête de page
+			%headheight = 5 mm,% hauteur de l'en-tête
+			%headsep = 4 mm,% séparation entre en-tête et page
+			left = 11 mm,% marge interne
+			right = 11 mm,% marge externe
+			top = 9 mm,% marge haute
+			bottom = 17 mm,% marge bas
+			% margin= 10 mm% marges, option toutes égales
+			]{geometry}% pour les formats
+
+\usepackage{fontspec} %%
+\usepackage[autocompile]{gregoriotex} %%
+\usepackage{graphicx} % pour inclure des images
+\usepackage{libertine}
+
+\usepackage{fancyhdr}% le package
+\pagestyle{fancy}% activation
+\fancyhf{}% supprime les en-têtes et pieds
+% \renewcommand{\chaptermark}[1]{\markboth{#1}{}}% le titre de chapitre courant
+% \renewcommand{\sectionmark}[1]{\markright{#1}{}}% pour avoir section dans l'en-tête
+%\fancyhead[OC]{\small\bfseries\nouppercase{\rightmark}}% contenu page page impaire centre
+%\fancyhead[EC]{\small\bfseries\nouppercase{\leftmark}}% contenu page page paire centre
+\fancyfoot[LE,RO]{\thepage}% numéro de page
+\fancyfoot[LO,RE]{Dimanche de Pâques}% numéro de page
+\renewcommand{\headrulewidth}{0 pt}% filet de l'en-tête
+\addtolength{\headsep}{0em}% espace supplémentaire entre le filet et le texte de page
+\renewcommand{\footrulewidth}{0pt}% filet en bas de page
+
+% \setmainfont[
+% 			SmallCapsFont=Capella-SmallCaps,
+% 			SmallCapsFeatures={Letters=SmallCaps}
+% 			]{Capella}%
+
+\usepackage{xcolor}
+% \pagestyle{empty}
+%\definecolor{gregoriocolor}{RGB}{229,53,44}% valeurs prédéfinies
+%\definecolor{gregoriocolor}{cmyk}{0,1,0,0}% pour avoir du rouge clair à l'impression
+\definecolor{gregoriocolor}{cmyk}{0,0,0,1}% pour avoir du noir uniquement
+
+\usepackage[francais]{babel}
+
+\begin{document}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% réglages Capella
+\def\GreStar{\textcolor{gregoriocolor}{*}}
+\def\GreDagger{\textcolor{gregoriocolor}{†}}
+% \def\Rbar{\textcolor{gregoriocolor}{℟}}
+% \def\Vbar{\textcolor{gregoriocolor}{℣}}
+% \def\Abar{\textcolor{gregoriocolor}{Ⱥ}}
+% \gresetspecial{'oe}{ø}
+% \def\oea{ø} % oe accentué
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\grechangestyle{firstword}{\sc} % à voir si à garder
+\grechangestyle{annotation}{\sc}
+% \grechangestaffsize{16}
+
+\subsubsection*{Introït (fa)}
+\gregorioscore{gabc/IN-ResurrexitEt}
+
+\subsubsection*{Aspersion (fa\#)}
+\gregorioscore{gabc/AN-VidiAquam}
+
+\subsubsection*{(Kyrie I (fa))}
+\gregorioscore{gabc/KY-I}
+
+\subsubsection*{Gloria I (sib)}
+\gregorioscore{gabc/GL-I}
+
+\subsubsection*{Séquence (fa/mi)}
+\gregorioscore{gabc/SE-VictimaePaschali}
+
+\subsubsection*{Alléluia (mi)}
+\gregorioscore{gabc/AL-ConfiteminiDomino}
+
+\subsubsection*{Sanctus I (sol)}
+\gregorioscore{gabc/SA-I}
+
+\subsubsection*{Pater A (sol)}
+\gregorioscore{gabc/VA-Pater-A}
+
+\subsubsection*{Agnus Dei I (sol)}
+\gregorioscore{gabc/AG-I}
+
+\subsubsection*{Hymne (sol)}
+\gregorioscore{gabc/HY-SalveFesta}
+
+\end{document}
