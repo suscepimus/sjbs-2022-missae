@@ -1,0 +1,80 @@
+% !TEX TS-program = LuaLaTex+se
+%%%%%%% préambule, type de document
+\documentclass[12pt,a5paper,twoside]{article}%
+
+%%%%%%% taille de l'ouvrage
+\usepackage[%
+			left = 12 mm,% marge interne
+			right = 12 mm,% marge externe
+			top = 15 mm,% marge haute
+			bottom = 15 mm,% marge bas
+			]{geometry}% pour les formats
+
+\usepackage{fontspec}
+\usepackage[autocompile]{gregoriotex}
+\usepackage{graphicx}
+\usepackage{libertine}
+
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[LE,RO]{\thepage}% numéro de page
+\fancyfoot[LO,RE]{xx/xx/23}% indiquer la date de la messe
+\renewcommand{\headrulewidth}{0 pt}% filet de l'en-tête
+\addtolength{\headsep}{0em}% espace supplémentaire entre le filet et le texte de page
+\renewcommand{\footrulewidth}{0pt}% filet en bas de page
+
+\usepackage{xcolor}
+\definecolor{gregoriocolor}{cmyk}{0,0,0,1}% pour avoir du noir uniquement
+
+\usepackage[francais]{babel}
+
+\begin{document}
+
+% changer ici le numéro de l'ordinaire
+\def\OrdinaireNum{}
+
+\def\GreStar{\textcolor{gregoriocolor}{*}}
+\def\GreDagger{\textcolor{gregoriocolor}{†}}
+\grechangestyle{firstword}{\sc}
+\grechangestyle{annotation}{\sc}
+% \grechangestaffsize{16}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsubsection*{Introït}
+\gregorioscore{gabc/IN-}
+
+\subsubsection*{Kyrie \OrdinaireNum}
+\gregorioscore{gabc/KY-\OrdinaireNum}
+
+\subsubsection*{Gloria \OrdinaireNum}
+\gregorioscore{gabc/GL-\OrdinaireNum}
+
+\subsubsection*{Alléluia}
+\gregorioscore{gabc/AL-}
+
+\subsubsection*{Credo III}
+\gregorioscore{gabc/CR-III}
+
+\subsubsection*{Prière universelle}
+  \gabcsnippet{(c4)
+    Ký(ij)ri(h)e(h) e(g)lé(h)i(i)son.(i) (::)
+  }
+
+\subsubsection*{Sanctus \OrdinaireNum}
+\gregorioscore{gabc/SA-\OrdinaireNum}
+
+\subsubsection*{Pater}
+\gregorioscore{gabc/VA-Pater-A}
+
+\subsubsection*{Agnus Dei \OrdinaireNum}
+\gregorioscore{gabc/AG-\OrdinaireNum}
+
+\subsubsection*{Communion}
+\gregorioscore{gabc/CO-}
+
+\subsubsection*{Sortie}
+\gregorioscore{gabc/}
+
+\end{document}
