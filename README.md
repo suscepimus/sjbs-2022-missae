@@ -19,3 +19,15 @@ Pour chaque messe est constitué:
 - un livret de partitions pour les chantres avec l'intégralité des chants
 - un feuillet A4 plié en 2 pour les fidèles avec les partitions et les traductions
 - un programme pour le prêtre
+
+## Usage
+
+Utiliser la commande make avec un argument 
+- `make messe 2023-08-01` pour créer un nouveau dossier 2023-08-01 à partir des modèles
+- `make pieces 2023-08-01` compile le fichier pour les chantres
+- `make programme 2023-08-01` compile le programme pour le prêtre
+- `make fideles 2023-08-01` compile le feuillet pour les fidèles
+
+Enfin, `make clean` nettoie les fichiers auxiliaires.
+
+Une fois le fichier définitif validé, placer le pdf généré dans le dossier correspondant.
