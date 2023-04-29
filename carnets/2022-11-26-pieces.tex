@@ -1,0 +1,361 @@
+% !TEX TS-program = LuaLaTex+se
+%%%%%%% préambule, type de document
+\documentclass[11pt,a5paper]{article}%
+
+%%%%%%% taille de l'ouvrage
+\usepackage[%
+			% paperwidth = 146 mm,% largeur de page
+			% paperheight = 208 mm,% hauteur de page 1 ligne
+			%paperheight = 36 mm,% hauteur de page 2 lignes
+			%includehead,% inclure dans ces dimensions l'en-tête de page
+			%headheight = 5 mm,% hauteur de l'en-tête
+			%headsep = 4 mm,% séparation entre en-tête et page
+			left = 8 mm,% marge interne
+			right = 8 mm,% marge externe
+			top = 8 mm,% marge haute
+			bottom = 14 mm,% marge bas
+			% margin= 10 mm% marges, option toutes égales
+			]{geometry}% pour les formats
+
+\usepackage{fontspec} %%
+\usepackage[autocompile]{gregoriotex} %%
+\usepackage{graphicx} % pour inclure des images
+\usepackage{libertine}
+
+% \setmainfont[
+% 			SmallCapsFont=Capella-SmallCaps,
+% 			SmallCapsFeatures={Letters=SmallCaps}
+% 			]{Capella}%
+
+\usepackage{xcolor}
+% \pagestyle{empty}
+%\definecolor{gregoriocolor}{RGB}{229,53,44}% valeurs prédéfinies
+%\definecolor{gregoriocolor}{cmyk}{0,1,0,0}% pour avoir du rouge clair à l'impression
+\definecolor{gregoriocolor}{cmyk}{0,0,0,1}% pour avoir du noir uniquement
+
+\usepackage[francais]{babel}
+
+\begin{document}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% réglages Capella
+\def\GreStar{\textcolor{gregoriocolor}{*}}
+\def\GreDagger{\textcolor{gregoriocolor}{†}}
+% \def\Rbar{\textcolor{gregoriocolor}{℟}}
+% \def\Vbar{\textcolor{gregoriocolor}{℣}}
+% \def\Abar{\textcolor{gregoriocolor}{Ⱥ}}
+\gresetspecial{'oe}{ø}
+\def\oea{ø} % oe accentué
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\grechangestyle{firstword}{\sc} % à voir si à garder
+\grechangestyle{annotation}{\sc}
+\grechangestaffsize{16}
+%%%
+%%%	commandes pour utiliser mechtildis
+%%%
+
+%%%	appel de la fonte
+% \input{mechtildis.tex}
+
+% \gresetbarspacing{new}
+\newcommand\traduction[1]{{\small\it #1}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{center}
+
+	\LARGE
+	\textbf{Chants pour le temps de l'Avent}
+	\normalsize
+
+\end{center}
+
+\vspace{1em plus 1em minus 1em}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section*{Ordinaire}
+
+	\subsection*{Kyrie Salve (Messe XVII)}
+
+		\subsubsection*{Kyrie XVII A}
+		\gregorioscore{gabc/KY-XVII-A}
+
+		\subsubsection*{Kyrie XVII B}
+		\gregorioscore{gabc/KY-XVII-B}
+
+		\subsubsection*{Kyrie XVII C}
+		\gregorioscore{gabc/KY-XVII-C}
+
+		\subsubsection*{Sanctus XVII}
+		\gregorioscore{gabc/SA-XVII}
+
+		\subsubsection*{Agnus Dei XVII}
+		\gregorioscore{gabc/AG-XVII}
+
+	\subsection*{Credo}
+
+		\subsubsection*{Credo I (Tonus authenticus)}
+		\gregorioscore{gabc/CR-I}
+
+		\subsubsection*{Credo III}
+		\gregorioscore{gabc/CR-III}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section*{Proses et antiennes}
+
+	\subsection*{Antiennes mariales}
+
+		\subsubsection*{Alma Redemptoris Mater (Ton solennel)}
+		\gregorioscore{gabc/AN-AlmaRedemptoris-Sol}
+
+		\subsubsection*{Alma Redemptoris Mater (Ton simple)}
+		\gregorioscore{gabc/AN-AlmaRedemptoris-Sim}
+
+			\traduction{Mère auguste du Rédempteur,
+			porte du Ciel toujours ouverte,
+			étoile de la mer,
+			venez au secours d'un peuple qui tombe
+			mais voudrait se relever.
+			Au grand étonnement de la nature,
+			vous avez donné le jour à votre divin créateur,
+			et vous êtes restée Vierge après comme avant votre maternité,
+			vous appuyant sur le céleste Ave que Gabriel vous adresse,
+			ayez pitié des pécheurs.}
+
+	\subsection*{Proses}
+
+		\subsubsection*{Rorate cæli desuper}
+		\gregorioscore{gabc/VA-RorateCaeli}
+
+			\traduction{1. Ne t'irrite pas, Seigneur, ne te souviens plus de nos péchés:
+			voici que la cité sainte est déserte,
+			Sion est devenue un désert, Jérusalem est dévastée,
+			la maison de ta sainteté et de ta gloire,
+			où nos pères t'avaient loué.
+
+			2. Nous avons péché, nous nous sommes souillés, tous,
+			nous sommes tombés comme des feuilles sèches,
+			et nos iniquités, comme le vent, nous emportaient;
+			tu as détourné ta face loin de nous,
+			et tu nous as livré à nos iniquités.
+
+			3. Vois, Seigneur, l'abattement de ton peuple
+			et envoie celui que tu dois envoyer.
+			Envoie l'Agneau souverain de l'univers,
+			du rocher du désert jusqu'à la montagne de la fille de Sion,
+			pour qu'il nous délivre lui-même du joug de la captivité.
+
+			4. Console-toi, console-toi, mon peuple, bientôt viendra ton Sauveur.
+			Pourquoi te laisses-tu consumer par la tristesse,
+			parce que la douleur t'a repris?
+			Je te sauverai, ne crains pas,
+			car je suis le Seigneur ton Dieu, le Saint d'Israël, ton Rédempteur.}
+
+		\subsubsection*{Regnantem sempiterna}
+		\gregorioscore{gabc/VA-RegnantemSempiterna}
+
+			\traduction{Assemblée des fidèles, applaudis avec sentiment
+			le Roi que tu t’apprêtes à recevoir:
+			il règne pour les siècles, éternellement!
+			Rends à ton créateur ce que tu lui dois:
+			pour lui jubilent les armées célestes,
+			illuminées par son visage.
+			Tous, sur terre, l’attendent,
+			destinés à son jugement.
+			Sévère est sa justice,
+			mais douce est sa puissance.
+			Ô Christ, sauve-nous dans ta grande clémence:
+			c’est pour nous que tu as souffert de tels tourments!
+			Emporte-nous vers les astres étincelants,
+			toi qui purifies le monde de sa fange!
+			Salut véritable, descends et mets en fuite les périls!
+			Pour que le monde entier soit pur, accorde-nous la paix!
+			Fais que, sauvés dès ici-bas par ta miséricorde,
+			nous entrions ensuite là-haut, dans le Royaume,
+			ô toi qui règnes dans les siècles sans fin. Amen.}
+
+		\subsubsection*{Sanctissimus namque Gregorius}
+		\gregorioscore{gabc/VA-Sanctissimus}
+
+			\traduction{Or, tandis que Très-Saint Grégoire
+			répandait ses prières au Seigneur afin qu'il lui
+			accorde le don de la musique à appliquer aux chants,
+			voici que Saint-Esprit descendit sur lui sous la forme
+			d'une colombe et illumina son cœur, et il commença
+			alors à chanter, en disant cela:}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section*{Propre du temps}
+
+	\subsection*{Premier dimanche de l'Avent}
+
+		\subsubsection*{Introït}
+		\gregorioscore{gabc/In-AdTeLevavi}
+
+			\traduction{Vers vous, j'élève mon âme.
+			Mon Dieu, je me confie en vous:
+			que je n'aie pas de confusion!
+			Que je ne sois pas pour mes ennemis
+			un sujet de risée!
+			Non, aucun de ceux qui espèrent
+			en vous ne sera confondu;
+			Seigneur,
+			faites-moi connaître vos voies
+			et enseignez-moi vos sentiers.}
+
+		\subsubsection*{Graduel}
+		\gregorioscore{gabc/GR-UniversiQui}
+
+			\traduction{Tous ceux qui t’attendent ne seront pas
+			confondus, Seigneur. Seigneur, fais-moi connaître tes
+			voies, enseigne-moi tes sentiers.}
+
+		\subsubsection*{Alléluia}
+		\gregorioscore{gabc/AL-OstendeNobis}
+
+			\traduction{Montrez-nous, Seigneur, votre miséricorde:
+			et donnez-nous votre salut.}
+
+		\subsubsection*{Offertoire}
+		\gregorioscore{gabc/OF-AdTeDomine}
+
+			\traduction{Vers vous, Seigneur, j’ai élevé mon âme:
+			mon Dieu, en vous je me confie;
+			que je n’aie pas à rougir!
+			Et que mes ennemis ne se moquent pas de moi:
+			en effet, de tous ceux qui ont en vous leur attente,
+			aucun ne sera confondu.}
+
+		\subsubsection*{Communion}
+		\gregorioscore{gabc/CO-DominusDabit}
+
+			\traduction{Le Seigneur donnera sa bienveillance:
+			et notre terre donnera son fruit.}
+
+	\subsection*{Deuxième dimanche de l'Avent}
+
+		\subsubsection*{Introït}
+		\gregorioscore{gabc/IN-PopulusSion}
+
+			\traduction{Peuple de Sion,
+			voici que le Seigneur va venir pour sauver les nations:
+			et le Seigneur fera entendre la gloire de sa voix
+			dans la joie de votre coeur.
+			Pasteur d’Israël, prêtez l’oreille:
+			vous qui conduisez Joseph comme une brebis.}
+
+		\subsubsection*{Graduel}
+		\gregorioscore{gabc/GR-ExSion}
+
+			\traduction{De Sion, l’éclat de sa beauté:
+			Dieu va venir visiblement.
+			Rassemblez pour lui ses saints:
+			eux qui ont scellé son alliance par des sacrifices.}
+
+		\subsubsection*{Alléluia}
+		\gregorioscore{gabc/AL-LaetatusSum}
+
+			\traduction{Je me suis réjoui de ces paroles qui m’ont été dites:
+			nous irons dans la maison du Seigneur.}
+
+		\subsubsection*{Offertoire}
+		\gregorioscore{gabc/OF-DeusTuConvertens}
+
+			\traduction{Dieu, c’est vous qui, vous tournant vers nous, nous vivifierez:
+			et votre peuple se réjouira en vous.
+			Montrez-nous, Seigneur, votre miséricorde:
+			et donnez-nous votre salut.}
+
+		\subsubsection*{Communion}
+		\gregorioscore{gabc/CO-IerusalemSurge}
+
+			\traduction{Jérusalem, debout!
+			et tiens-toi sur les hauteurs,
+			et vois la joyeuse allégresse
+			qui va te venir de ton Dieu.}
+
+	\subsection*{Troisième dimanche de l'Avent}
+
+		\subsubsection*{Introït}
+		\gregorioscore{gabc/IN-GaudeteInDomino}
+
+			\traduction{Soyez joyeux dans le Seigneur, toujours:
+			je le répète, soyez joyeux.
+			Que votre sérénité soit connue de tous les hommes.
+			Le Seigneur est proche.
+			Ne soyez inquiets de rien;
+			mais qu’en toute prière vos demandes
+			se fassent connaître auprès de Dieu.
+			Vous avez-béni, Seigneur, votre terre.
+			Vous avez révoqué la captivité de Jacob.}
+
+		\subsubsection*{Graduel}
+		\gregorioscore{gabc/GR-QuiSedes}
+
+			\traduction{Seigneur, vous qui trônez au-dessus des Chérubins,
+			éveillez votre puissance, et venez.
+			Pasteur d’Israël, prêtez l’oreille:
+			vous qui conduisez Joseph comme une brebis.}
+
+		\subsubsection*{Alléluia}
+		\gregorioscore{gabc/AL-ExcitaDomine}
+
+			\traduction{Éveillez, Seigneur, votre puissance,
+			et venez, pour nous sauver.}
+
+		\subsubsection*{Offertoire}
+		\gregorioscore{gabc/OF-BenedixistiDomine}
+
+			\traduction{Vous avez béni, Seigneur, votre terre.
+			Vous avez révoqué la captivité de Jacob.
+			Vous avez remis l’iniquité de votre peuple.}
+
+		\subsubsection*{Communion}
+		\gregorioscore{gabc/CO-DicitePusillanimes}
+
+			\traduction{Dites: Esprits abattus, prenez courage
+			et ne craignez pas;
+			voici que notre Dieu va venir,
+			et il nous sauvera.}
+
+	\subsection*{Quatrième dimanche de l'Avent}
+
+		\subsubsection*{Introït}
+		\gregorioscore{gabc/IN-RorateCaeli}
+
+			\traduction{Epanchez, cieux, la rosée d'en haut,
+			que les nues fassent pleuvoir le Juste
+			que s'ouvre la terre
+			et fasse germer le sauveur.
+			Les cieux racontent la gloire de Dieu,
+			et l’œuvre de ses mains, le firmament l’annonce.}
+
+		\subsubsection*{Graduel}
+		\gregorioscore{gabc/GR-PropeEst}
+
+			\traduction{Le Seigneur est proche pour tous ceux qui l’invoquent:
+			pour tous ceux qui l’invoquent en vérité.
+			Ma bouche dira la louange du Seigneur;
+			et que toute chair bénisse son saint nom.}
+
+		\subsubsection*{Alléluia}
+		\gregorioscore{gabc/AL-VeniDomine}
+
+			\traduction{Venez, Seigneur, et ne tardez pas:
+			absolvez de ses méfaits votre peuple.}
+
+		\subsubsection*{Offertoire}
+		\gregorioscore{gabc/OF-AveMaria}
+
+			\traduction{Je vous salue, Marie, pleine de grâce,
+			le Seigneur est avec vous,
+			vous êtes bénie entre les femmes,
+			et le fruit de vos entrailles est béni.}
+
+		\subsubsection*{Communion}
+		\gregorioscore{gabc/CO-EcceVirgo}
+
+			\traduction{Voici que la Vierge concevra et enfantera un fils,
+			et on lui donnera le nom d'Emmanuel.}
+
+
+\end{document}
