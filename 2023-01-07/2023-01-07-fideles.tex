@@ -1,0 +1,183 @@
+% !TEX TS-program = LuaLaTex+se
+%%%%%%% préambule, type de document
+\documentclass[10pt,a5paper]{article}%
+
+%%%%%%% taille de l'ouvrage
+\usepackage[%
+			% paperwidth = 146 mm,% largeur de page
+			% paperheight = 208 mm,% hauteur de page 1 ligne
+			%paperheight = 36 mm,% hauteur de page 2 lignes
+			%includehead,% inclure dans ces dimensions l'en-tête de page
+			%headheight = 5 mm,% hauteur de l'en-tête
+			%headsep = 4 mm,% séparation entre en-tête et page
+			% left = 8 mm,% marge interne
+			% right = 8 mm,% marge externe
+			% top = 8 mm,% marge haute
+			% bottom = 8 mm,% marge bas
+			margin= 7 mm% marges, option toutes égales
+			]{geometry}% pour les formats
+
+\usepackage{fontspec} %%
+\usepackage[autocompile]{gregoriotex} %%
+\usepackage{graphicx} % pour inclure des images
+\usepackage{libertine}
+
+\usepackage{xcolor}
+\definecolor{gregoriocolor}{cmyk}{0,0,0,1}% pour avoir du noir uniquement
+
+\usepackage[francais]{babel}
+
+\begin{document}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% réglages Capella
+\def\GreStar{\textcolor{gregoriocolor}{*}}
+\def\GreDagger{\textcolor{gregoriocolor}{†}}
+% \def\Rbar{\textcolor{gregoriocolor}{℟}}
+% \def\Vbar{\textcolor{gregoriocolor}{℣}}
+% \def\Abar{\textcolor{gregoriocolor}{Ⱥ}}
+\gresetspecial{'oe}{ø}
+\def\oea{ø} % oe accentué
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\grechangestyle{firstword}{\sc} % à voir si à garder
+\grechangestyle{annotation}{\sc}
+\grechangestaffsize{13}
+
+\newcommand\traduction[1]{{\small\it #1}}
+
+\def\separateur{\vspace{1em plus 1em minus 1em}\centerline{\rule{5em}{0.3pt}}\vspace{1em plus 1em minus 1em}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\twocolumn
+
+\section*{Messe de l'Épiphanie}
+
+\vspace{1em plus 1em minus 1em}
+
+\pagestyle{empty}
+
+\grechangedim{baselineskip}{40pt}{scalable}
+\grechangedim{spacelinestext}{2.8ex}{scalable}
+\grechangestyle{initial}{\fontsize{31}{31}\selectfont}
+\grechangedim{afterinitialshift}{1.1 mm}{scalable}
+\grechangedim{beforeinitialshift}{1.1 mm}{scalable}
+
+\subsubsection*{Introït}
+\gregorioscore{gabc/IN-EcceAdvenit-Sans}
+
+	\traduction{Voici que vient le Seigneur souverain,
+	et la royauté est en sa main,
+	et la puissance, et le plein pouvoir.}
+
+\Vbar\ Deus, iudícium tuum Regi da:
+et iustítiam tuam fílio regis.
+
+		\traduction{Dieu, donnez votre jugement au Roi:
+		et votre justice au Fils du Roi.}
+
+\Vbar\ Reges, Tharsis et ínsulæ múnera ófferent:
+reges Arabum et Saba dona addúcent.
+
+		\traduction{Les rois de Tharsis et les îles lui offrent des présents:
+		les rois d’Arabie et de Saba apporteront des dons.}
+
+\Vbar\ Et adorábunt eum omnes reges terræ:
+omnes gentes sérvient ei.
+
+		\traduction{Et tous les rois de la terre l’adoreront:
+		toutes les nations le serviront.}
+
+\separateur
+% \subsubsection*{Kyrie XV}
+\gregorioscore{gabc/KY-XV}
+
+\separateur
+
+% \subsubsection*{Gloria XV}
+\gregorioscore{gabc/GL-XV}
+
+\separateur
+%\vspace{-1ex}
+
+\subsubsection*{Psaume}
+
+\textbf{\Rbar\ Toutes les nations, Seigneur,\\
+se prosterneront devant toi.}
+
+\vspace{1ex plus 1ex minus 1ex}
+
+\noindent Dieu, donne au r\underline{o}i tes pouvoirs,\\
+à ce fils de r\underline{o}i ta justice.\\
+\textbf{Qu’il gouverne ton pe\underline{u}ple avec justice,}\\
+\textbf{qu’il fasse dr\underline{o}it aux malheureux!}
+
+\noindent En ces jours-là, fleurir\underline{a} la justice,\\
+grande paix jusqu’à la f\underline{i}n des lunes!\\
+\textbf{Qu’il domine de la m\underline{e}r à la mer,}\\
+\textbf{et du Fleuve jusqu’au bo\underline{u}t de la terre!\hfill\Rbar}
+
+\noindent Les rois de Tarsis et des Îles apporter\underline{o}nt des présents.\\
+Les rois de Saba et de Seba fer\underline{o}nt leur offrande.\\
+\textbf{Tous les rois se prosterner\underline{o}nt devant lui,}\\
+\textbf{tous les pa\underline{y}s le serviront.}
+
+\noindent Il délivrera le pa\underline{u}vre qui appelle\\
+et le malheure\underline{u}x sans recours.\\
+\textbf{Il aura souci du f\underline{a}ible et du pauvre,}\\
+\textbf{du pauvre dont il sa\underline{u}ve la vie.\hfill\Rbar}
+
+\separateur
+
+\subsubsection*{Alléluia}
+\gregorioscore{gabc/AL-VidimusStellam}
+
+	\traduction{Nous avons vu son étoile en Orient,
+	et nous sommes venus avec des présents
+	pour l'adorer.}
+
+\separateur
+
+% \subsubsection*{Credo III}
+\gregorioscore{gabc/CR-III}
+
+\separateur
+
+% \subsubsection*{Sanctus XV}
+\gregorioscore{gabc/SA-XV}
+
+\separateur
+
+% \subsubsection*{Agnus Dei XV}
+\gregorioscore{gabc/AG-XV}
+
+\separateur
+
+\subsubsection*{Communion}
+\gregorioscore{gabc/CO-VidimusStellam}
+
+	\traduction{Nous avons vu son étoile en Orient,
+	et nous sommes venus avec des présents
+	pour l'adorer.}
+
+\separateur
+
+\subsubsection*{Sortie}
+\gregorioscore{gabc/HF-MagiVidentes-167}
+
+	\traduction{Les mages, voyant cet enfant,
+	se prosternent pour l'adorer
+	offrant les dons de l'Orient
+	l'encens, la myrrhe et l'or des rois.}
+
+	\traduction{6. Sa royauté sur l'univers
+	sur les airs, la terre et les mers
+	du soleil levant au couchant,
+	des enfers au plus haut des cieux.}
+
+	\traduction{7. Toute gloire à toi , ô Jésus,
+	qui te révèles aux nations;
+	même gloire au Père, à l´Esprit,
+	à travers les siècles sans fin!}
+
+
+\end{document}

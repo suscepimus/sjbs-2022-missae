@@ -1,0 +1,90 @@
+% !TEX TS-program = LuaLaTex+se
+%%%%%%% préambule, type de document
+\documentclass[12pt,a5paper]{article}%
+
+%%%%%%% taille de l'ouvrage
+\usepackage[%
+			% paperwidth = 146 mm,% largeur de page
+			% paperheight = 208 mm,% hauteur de page 1 ligne
+			%paperheight = 36 mm,% hauteur de page 2 lignes
+			%includehead,% inclure dans ces dimensions l'en-tête de page
+			%headheight = 5 mm,% hauteur de l'en-tête
+			%headsep = 4 mm,% séparation entre en-tête et page
+			left = 12 mm,% marge interne
+			right = 12 mm,% marge externe
+			top = 15 mm,% marge haute
+			bottom = 15 mm,% marge bas
+			% margin= 10 mm% marges, option toutes égales
+			]{geometry}% pour les formats
+
+\usepackage{fontspec} %%
+\usepackage[autocompile]{gregoriotex} %%
+\usepackage{graphicx} % pour inclure des images
+\usepackage{libertine}
+
+% \setmainfont[
+% 			SmallCapsFont=Capella-SmallCaps,
+% 			SmallCapsFeatures={Letters=SmallCaps}
+% 			]{Capella}%
+
+\usepackage{xcolor}
+% \pagestyle{empty}
+%\definecolor{gregoriocolor}{RGB}{229,53,44}% valeurs prédéfinies
+%\definecolor{gregoriocolor}{cmyk}{0,1,0,0}% pour avoir du rouge clair à l'impression
+\definecolor{gregoriocolor}{cmyk}{0,0,0,1}% pour avoir du noir uniquement
+
+\usepackage[francais]{babel}
+
+\begin{document}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% réglages Capella
+\def\GreStar{\textcolor{gregoriocolor}{*}}
+\def\GreDagger{\textcolor{gregoriocolor}{†}}
+% \def\Rbar{\textcolor{gregoriocolor}{℟}}
+% \def\Vbar{\textcolor{gregoriocolor}{℣}}
+% \def\Abar{\textcolor{gregoriocolor}{Ⱥ}}
+\gresetspecial{'oe}{ø}
+\def\oea{ø} % oe accentué
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\grechangestyle{firstword}{\sc} % à voir si à garder
+\grechangestyle{annotation}{\sc}
+% \grechangestaffsize{16}
+
+\subsubsection*{Introït}
+\gregorioscore{gabc/IN-EcceAdvenit}
+
+\subsubsection*{Kyrie XV}
+\gregorioscore{gabc/KY-XV}
+
+\subsubsection*{Gloria XV}
+\gregorioscore{gabc/GL-XV}
+
+\subsubsection*{Alléluia}
+\gregorioscore{gabc/AL-VidimusStellam}
+
+\subsubsection*{Credo III}
+\gregorioscore{gabc/CR-III}
+
+\subsubsection*{Prière universelle}
+  \gabcsnippet{(c4)
+    Ký(ij)ri(h)e(h) e(g)lé(h)i(i)son.(i) (::)
+  }
+
+\subsubsection*{Sanctus XV}
+\gregorioscore{gabc/SA-XV}
+
+\subsubsection*{Pater}
+\gregorioscore{gabc/VA-Pater-A}
+
+\subsubsection*{Agnus Dei XV}
+\gregorioscore{gabc/AG-XV}
+
+\subsubsection*{Communion}
+\gregorioscore{gabc/CO-VidimusStellam}
+
+\subsubsection*{Sortie}
+\gregorioscore{gabc/HF-MagiVidentes-167}
+
+
+\end{document}
