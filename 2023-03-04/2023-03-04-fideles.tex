@@ -1,0 +1,244 @@
+% !TEX TS-program = LuaLaTex+se
+%%%%%%% préambule, type de document
+\documentclass[10pt,a5paper]{article}%
+
+%%%%%%% taille de l'ouvrage
+\usepackage[%
+			% paperwidth = 146 mm,% largeur de page
+			% paperheight = 208 mm,% hauteur de page 1 ligne
+			%paperheight = 36 mm,% hauteur de page 2 lignes
+			%includehead,% inclure dans ces dimensions l'en-tête de page
+			%headheight = 5 mm,% hauteur de l'en-tête
+			%headsep = 4 mm,% séparation entre en-tête et page
+			% left = 8 mm,% marge interne
+			% right = 8 mm,% marge externe
+			% top = 8 mm,% marge haute
+			% bottom = 8 mm,% marge bas
+			margin= 7 mm% marges, option toutes égales
+			]{geometry}% pour les formats
+
+\usepackage{fontspec} %%
+\usepackage[autocompile]{gregoriotex} %%
+\usepackage{graphicx} % pour inclure des images
+\usepackage{libertine}
+
+\usepackage{xcolor}
+\definecolor{gregoriocolor}{cmyk}{0,0,0,1}% pour avoir du noir uniquement
+
+\usepackage[francais]{babel}
+
+\begin{document}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% réglages Capella
+\def\GreStar{\textcolor{gregoriocolor}{*}}
+\def\GreDagger{\textcolor{gregoriocolor}{†}}
+% \def\Rbar{\textcolor{gregoriocolor}{℟}}
+% \def\Vbar{\textcolor{gregoriocolor}{℣}}
+% \def\Abar{\textcolor{gregoriocolor}{Ⱥ}}
+\gresetspecial{'oe}{ø}
+\def\oea{ø} % oe accentué
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\grechangestyle{firstword}{\sc} % à voir si à garder
+\grechangestyle{annotation}{\sc}
+\grechangestaffsize{13}
+
+\newcommand\traduction[1]{{\it #1}}
+
+\def\separateur{\vspace{1em plus 1em minus 1em}\centerline{\rule{5em}{0.3pt}}\vspace{1em plus 1em minus 1em}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\twocolumn
+
+\section*{II\textsuperscript{e} dimanche du Carême}
+
+\vspace{1em plus 1em minus 1em}
+
+\pagestyle{empty}
+
+\grechangedim{baselineskip}{40pt}{scalable}
+\grechangedim{spacelinestext}{2.8ex}{scalable}
+\grechangestyle{initial}{\fontsize{31}{31}\selectfont}
+\grechangedim{afterinitialshift}{1.1 mm}{scalable}
+\grechangedim{beforeinitialshift}{1.1 mm}{scalable}
+
+\subsubsection*{Introït}
+\gregorioscore{gabc/IN-TibiDixit-Sans}
+
+	\traduction{Mon cœur vous a dit:
+	j'ai cherché votre visage;
+	je rechercherai votre visage, Seigneur:
+	ne détournez pas de moi votre face.}
+
+\Vbar\ Dóminus illuminátio mea,
+et salus mea: quem timébo?
+
+	\traduction{Le Seigneur est la lumière qui m’inonde, et mon salut,
+	qui craindrai-je?}
+
+\Vbar\ Dóminus protéctor vitæ meæ,
+a quo trepidábo?
+
+	\traduction{Le Seigneur est le rempart de ma vie,
+	devant qui tremblerai-je?}
+
+\separateur
+% \subsubsection*{Kyrie XV}
+\gregorioscore{gabc/KY-XVII-B}
+
+% \separateur
+
+% % \subsubsection*{Gloria XV}
+% \gregorioscore{gabc/gl-xv}
+
+\separateur
+%\vspace{-1ex}
+
+\subsubsection*{Psaume 32}
+
+\textbf{\Rbar\ Que ton amour, Seigneur, soit sur nous comme notre espoir est en toi!}
+
+\vspace{1ex plus 1ex minus 1ex}
+
+\noindent Lumière des cœurs droits, il s’est lev\underline{é} dans les ténèbres,\\
+homme de justice, de tendr\underline{e}sse et de pitié.\\
+\textbf{L’homme de bien a piti\underline{é}, il partage;}\\
+\textbf{il mène ses aff\underline{a}ires avec droiture.}
+
+\noindent Oui, elle est droite, la par\underline{o}le du Seigneur;\\
+il est fidèle en to\underline{u}t ce qu’il fait.\\
+\textbf{Il aime le bon dr\underline{o}it et la justice;}\\
+\textbf{la terre est rempl\underline{i}e de son amour.}
+
+\noindent Dieu veille sur ce\underline{u}x qui le craignent,\\
+qui mettent leur esp\underline{o}ir en son amour,\\
+\textbf{pour les délivr\underline{e}r de la mort,}\\
+\textbf{les garder en vie aux jo\underline{u}rs de famine.}
+
+\noindent Nous attendons notre v\underline{i}e du Seigneur:\\
+il est pour nous un appu\underline{i}, un bouclier.\\
+\textbf{Que ton amour, Seigne\underline{u}r, soit sur nous}\\
+\textbf{comme notre esp\underline{o}ir est en toi!}
+
+
+\separateur
+
+% \subsubsection*{Alléluia}
+\subsubsection*{Acclamation de l'Évangile}
+\gregorioscore{gabc/AN-VoxDeCaelis-Sans}
+
+	\traduction{Une voix fit entendre de la nuée ces paroles:
+	Celui-ci est mon Fils bien-aimé, en qui j'ai mis toute mon affection:
+	écoutez-le!}
+
+\Vbar\ Levábo óculos meos in montes:
+unde véniet auxílium mihi?
+
+	\traduction{Je lèverai les yeux vers les montagnes: d'où me viendra le secours?}
+
+\separateur
+
+% \subsubsection*{Credo III}
+\gregorioscore{gabc/CR-III-Alt}
+
+\separateur
+
+\gregorioscore{gabc/VA-AttendeDomine-Sans}
+
+	\traduction{Au secours, Seigneur, et pitié !
+	car nous avons péché contre vous.}
+
+1. Ad te Rex summe, omnium redemptor,
+oculos nostros sublevamus flentes;
+exaudi,\linebreak Christe, supplicantum preces.
+
+\traduction{1. Vers Vous, souverain Roi, Rédempteur de tous les hommes,
+nous élevons nos yeux pleins de larmes.
+Écoutez, ô Christ, nos prières suppliantes!}
+
+
+2. Dextera Patris, lapis angularis,
+via salutis, ianua caelestis,
+ablue nostri maculas delicti.
+
+\traduction{2. Droite du Père, pierre angulaire,
+voie du salut, porte du ciel,
+lavez les souillures de notre péché.}
+
+
+3. Rogamus, Deus, tuam maiestatem;
+auribus sacris gemitus exaudi;
+crimina nostra placidus indulge.
+
+\traduction{3. Nous prions, ô Dieu, votre majesté;
+que vos oreilles saintes entendent nos gémissements;
+dans votre bonté, pardonnez-nous nos crimes.}
+
+
+4. Tibi fatemur crimina admissa;
+contrito corde pandimus occulta;
+tua Redemptor, pietas ignoscat.
+
+\traduction{4. Nous vous avouons les fautes commises;
+d'un cœur contrit nous vous dévoilons nos péchés;
+ô Rédempteur, que votre clémence pardonne.}
+
+
+5. Innocens captus, nec repugnans ductus,
+testibus falsis pro impiis damnatus;
+quos redemisti, tu conserva, Christe.
+
+\traduction{5. Arrêté innocent et emmené sans résistance,
+vous avez été condamné pour les pécheurs par de faux témoins;
+ô Christ, conservez ceux que vous avez rachetés.}
+
+\separateur
+
+% \subsubsection*{Sanctus XV}
+\gregorioscore{gabc/SA-XVII}
+
+\separateur
+
+\gregorioscore{gabc/VA-Pater-A}
+
+\separateur
+
+% \subsubsection*{Agnus Dei XV}
+\gregorioscore{gabc/AG-XVII}
+
+\separateur
+
+\subsubsection*{Communion}
+\gregorioscore{gabc/CO-VisionemQuam-Sans}
+
+	\traduction{La vision que vous avez vue,
+	n'en parlez à personne
+	jusqu'à ce que le Fils de l'homme ressuscite d'entre les morts.}
+
+\Vbar\ Eructavit cor meum verbum bonum:
+dico ego opera mea regi.
+
+	\traduction{Mon cœur a fait jaillir la bonne parole:
+	je dédie mes œuvres au Roi.}
+
+\Vbar\ Specie tua, et pulchritudine tua
+intende, prospere procede, et regna.
+
+	\traduction{Dans votre éclat et votre beauté,
+	avancez, marchez au succès et régnez.}
+
+\separateur
+
+\subsubsection*{Sortie}
+\gregorioscore{gabc/AN-AveRegina-Sim}
+
+	\traduction{Salut, Reine des cieux!
+	Salut, souveraine des anges!
+	Salut, tige de Jessé! Salut, porte
+	d’où la lumière s’est levée sur le monde!
+	Réjouis-toi, Vier\-ge glorieuse,
+	qui l’emportes sur toutes en beauté!
+	Adieu, ô toute belle,
+	et prie le Christ pour nous.}
+
+\end{document}
