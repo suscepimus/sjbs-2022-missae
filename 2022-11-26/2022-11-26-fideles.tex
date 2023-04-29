@@ -1,0 +1,190 @@
+% !TEX TS-program = LuaLaTex+se
+%%%%%%% préambule, type de document
+\documentclass[10pt,a5paper]{article}%
+
+%%%%%%% taille de l'ouvrage
+\usepackage[%
+			% paperwidth = 146 mm,% largeur de page
+			% paperheight = 208 mm,% hauteur de page 1 ligne
+			%paperheight = 36 mm,% hauteur de page 2 lignes
+			%includehead,% inclure dans ces dimensions l'en-tête de page
+			%headheight = 5 mm,% hauteur de l'en-tête
+			%headsep = 4 mm,% séparation entre en-tête et page
+			% left = 8 mm,% marge interne
+			% right = 8 mm,% marge externe
+			% top = 8 mm,% marge haute
+			% bottom = 8 mm,% marge bas
+			margin= 7 mm% marges, option toutes égales
+			]{geometry}% pour les formats
+
+\usepackage{fontspec} %%
+\usepackage[autocompile]{gregoriotex} %%
+\usepackage{graphicx} % pour inclure des images
+\usepackage{libertine}
+
+\usepackage{xcolor}
+\definecolor{gregoriocolor}{cmyk}{0,0,0,1}% pour avoir du noir uniquement
+
+\usepackage[francais]{babel}
+
+\begin{document}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% réglages Capella
+\def\GreStar{\textcolor{gregoriocolor}{*}}
+\def\GreDagger{\textcolor{gregoriocolor}{†}}
+% \def\Rbar{\textcolor{gregoriocolor}{℟}}
+% \def\Vbar{\textcolor{gregoriocolor}{℣}}
+% \def\Abar{\textcolor{gregoriocolor}{Ⱥ}}
+\gresetspecial{'oe}{ø}
+\def\oea{ø} % oe accentué
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\grechangestyle{firstword}{\sc} % à voir si à garder
+\grechangestyle{annotation}{\sc}
+\grechangestaffsize{13}
+%%%
+%%%	commandes pour utiliser mechtildis
+%%%
+
+%%%	appel de la fonte
+% \input{mechtildis.tex}
+
+% \gresetbarspacing{new}
+\newcommand\traduction[1]{{\small\it #1}}
+
+\def\separateur{\vspace{1em plus 1em minus 1em}\centerline{\rule{5em}{0.3pt}}\vspace{1em plus 1em minus 1em}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\twocolumn
+
+\section*{I\textsuperscript{er} dimanche de l'Avent}
+
+\vspace{1em plus 1em minus 1em}
+
+\pagestyle{empty}
+
+\grechangedim{baselineskip}{41pt}{scalable}
+\grechangedim{spacelinestext}{2.9ex}{scalable}
+\grechangestyle{initial}{\fontsize{32}{32}\selectfont}
+
+\subsubsection*{Introït}
+\gregorioscore{gabc/IN-AdTeLevavi}
+
+	\traduction{Vers vous, j'élève mon âme.
+	Mon Dieu, je me con\-fie en vous:
+	que je n'aie pas de confusion!
+	Que je ne sois pas pour mes ennemis
+	un sujet de risée!
+	Non, aucun de ceux qui espèrent
+	en vous ne sera confondu;
+	Seigneur,
+	faites-moi connaître vos voies
+	et enseignez-moi vos sentiers.}
+
+\separateur
+% \subsubsection*{Kyrie XVII B}
+\gregorioscore{gabc/KY-XVII-B}
+
+\separateur\vspace{-1ex}
+
+\subsubsection*{Psaume}
+
+\textbf{\Rbar\ Dans la joie, nous irons à la maison du Seigneur.}
+% \gabcsnippet{(c3)
+% Dans(g) la(h) joie,(i) nous(h) i(g)rons(e) à(e) la(e) mai(e)son(f) du(e) Sei(f)gneur.(g.) (::)
+% (gR) (iR) (e.) (:) (fR) (fR) (e) (f) (g.) (::)
+% }
+
+\vspace{1ex plus 1ex minus 1ex}
+
+\noindent Quelle j\underline{o}ie quand on m’a dit:\\
+«Nous irons à la mais\underline{o}n du Seigneur!»\\
+\textbf{Maintenant notre m\underline{a}rche prend fin}\\
+\textbf{devant tes p\underline{o}rtes, Jérusalem!}
+
+\noindent Jérusalem, te voic\underline{i} dans tes murs:\\
+ville où tout ens\underline{e}mble ne fait qu’un!\\
+\textbf{C’est là que m\underline{o}ntent les tribus,}\\
+\textbf{les trib\underline{u}s du Seigneur.}
+
+\noindent C’est là qu’Isra\underline{ë}l doit rendre grâce\\
+au n\underline{o}m du Seigneur.\\
+\textbf{C’est là le si\underline{è}ge du droit,}\\
+\textbf{le siège de la mais\underline{o}n de David.\hfill\Rbar}
+
+\noindent Appelez le bonhe\underline{u}r sur Jérusalem:\\
+«P\underline{a}ix à ceux qui t’aiment!\\
+\textbf{Que la paix r\underline{è}gne dans tes murs,}\\
+\textbf{le bonhe\underline{u}r dans tes palais!»}
+
+\noindent À cause de mes fr\underline{è}res et de mes proches,\\
+je dirai: «P\underline{a}ix sur toi!»\\
+\textbf{À cause de la maison du Seigne\underline{u}r notre Dieu,}\\
+\textbf{je dés\underline{i}re ton bien.\hfill\Rbar}
+
+\separateur
+
+% \subsubsection*{Alléluia}\vspace{-1ex}
+\gregorioscore{gabc/AL-OstendeNobis}
+
+	\traduction{Montrez-nous, Seigneur, votre miséricorde:
+	et don\-nez-nous votre salut.}
+
+\separateur
+
+% \subsubsection*{Credo III}\vspace{-1ex}
+\gregorioscore{gabc/CR-III}
+
+\separateur
+
+\subsubsection*{Offertoire}
+\gregorioscore{gabc/VA-RorateCaeli-12}
+
+	\traduction{1. Ne t'irrite pas, Seigneur, ne te souviens plus de nos péchés:
+	voici que la cité sainte est déserte,
+	Sion est devenue un désert, Jérusalem est dévastée,
+	la maison de ta sainteté et de ta gloire,
+	où nos pères t'avaient loué.
+
+	2. Nous avons péché, nous nous sommes souillés, tous,
+	nous sommes tombés comme des feuilles sèches,
+	et nos iniquités, comme le vent, nous emportaient;
+	tu as détourné ta face loin de nous,
+	et tu nous as livré à nos iniquités.}
+
+\separateur
+
+% \subsubsection*{Sanctus XVII}\vspace{-1ex}
+\gregorioscore{gabc/SA-XVII}
+
+\separateur
+
+% \subsubsection*{Agnus Dei XVII}\vspace{-1ex}
+\gregorioscore{gabc/AG-XVII}
+
+\separateur
+
+\subsubsection*{Communion}
+\gregorioscore{gabc/CO-DominusDabit-Sans}
+
+	\traduction{Le Seigneur donnera sa bienveillance:
+	et notre terre donnera son fruit.}
+
+\separateur
+
+\subsubsection*{Sortie}
+\gregorioscore{gabc/AN-AlmaRedemptoris-Sim}
+
+	\traduction{Mère auguste du Rédempteur,
+	porte du Ciel toujours ouverte,
+	étoile de la mer,
+	venez au secours d'un peuple qui tombe
+	mais voudrait se relever.
+	Au grand étonnement de la nature,
+	vous avez donné le jour à votre divin créateur,
+	et vous êtes restée Vierge après comme avant votre maternité,
+	vous appuyant sur le céleste Ave que Gabriel vous adresse,
+	ayez pitié des pécheurs.}
+
+
+\end{document}
