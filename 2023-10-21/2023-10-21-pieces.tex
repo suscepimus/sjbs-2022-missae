@@ -1,0 +1,111 @@
+% !TEX TS-program = LuaLaTex+se
+%%%%%%% préambule, type de document
+\documentclass[11pt,a5paper,twoside]{article}%
+
+%%%%%%% taille de l'ouvrage
+\usepackage[%
+			left = 12 mm,% marge interne
+			right = 12 mm,% marge externe
+			top = 15 mm,% marge haute
+			bottom = 15 mm,% marge bas
+			]{geometry}% pour les formats
+
+\usepackage{fontspec}
+\usepackage[autocompile]{gregoriotex}
+\usepackage{graphicx}
+\usepackage{libertine}
+
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[LE,RO]{\thepage}% numéro de page
+\fancyfoot[LO,RE]{21/10/23}% indiquer la date de la messe
+\renewcommand{\headrulewidth}{0 pt}% filet de l'en-tête
+\addtolength{\headsep}{0em}% espace supplémentaire entre le filet et le texte de page
+\renewcommand{\footrulewidth}{0pt}% filet en bas de page
+
+\usepackage{xcolor}
+\definecolor{gregoriocolor}{cmyk}{0,0,0,1}% pour avoir du noir uniquement
+
+\usepackage[francais]{babel}
+
+\begin{document}
+
+% changer ici le numéro de l'ordinaire
+\def\OrdinaireNum{XI}
+
+\def\GreStar{\textcolor{gregoriocolor}{*}}
+\def\GreDagger{\textcolor{gregoriocolor}{†}}
+\grechangestyle{firstword}{\sc}
+\grechangestyle{annotation}{\sc}
+\grechangestaffsize{16}
+\newcommand\traduction[1]{\textit{#1}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsubsection*{Introït (GR 357)}
+\gregorioscore{gabc/IN-LaeteturCor}
+
+\medskip
+
+\traduction{Que le cœur de ceux qui cherchent le Seigneur se
+réjouisse: cherchez le Seigneur, et soyez affermis: cherchez sans
+cesse sa face. \Vbar\ Acclamez le Seigneur, et invoquez son nom:
+annoncez ses œuvres parmi les nations.}
+
+\subsubsection*{Kyrie \OrdinaireNum\ (GR 748)}
+\gregorioscore{gabc/KY-\OrdinaireNum-B}
+
+\subsubsection*{Gloria \OrdinaireNum\ (GR 749)}
+\gregorioscore{gabc/GL-\OrdinaireNum}
+
+\subsubsection*{Alléluia (GR 355)}
+\gregorioscore{gabc/AL-LaudaAnima}
+
+\medskip
+
+\traduction{Loue, mon âme, le Seigneur; je louerai le Seigneur en ma
+vie: je psalmodierai pour mon Dieu aussi longtemps que je vivrai.}
+
+\subsubsection*{Credo III (GR 774)}
+\gregorioscore{gabc/CR-III}
+
+\subsubsection*{Prière universelle}
+  \gabcsnippet{(c4)
+    Ký(ij)ri(h)e(h) e(g)lé(h)i(i)son.(i) (::)
+  }
+
+\subsubsection*{Sanctus \OrdinaireNum\ (GR 750)}
+\gregorioscore{gabc/SA-\OrdinaireNum}
+
+\subsubsection*{Pater (GR 812)}
+\gregorioscore{gabc/VA-Pater-A}
+
+\subsubsection*{Agnus Dei \OrdinaireNum\ (GR 751)}
+\gregorioscore{gabc/AG-\OrdinaireNum}
+
+\subsubsection*{Communion (GR 274)}
+\gregorioscore{gabc/CO-IntroiboAd}
+
+\medskip
+
+\traduction{Je m’approcherai de l’autel de Dieu, de Dieu qui réjouit
+ma jeunesse.
+\Vbar\ Soyez mon juge, mon Dieu, et séparez ma cause d’un peuple sans
+sainteté; de l’homme inique et trompeur, délivrez-moi.
+\Vbar\ Car c’est vous ma force, ô mon Dieu, pourquoi me repoussez-vous? Pourquoi
+dois-je marcher dans la tristesse, sous l’oppression de l’ennemi?}
+
+\subsubsection*{Sortie (LH 215)}
+\gregorioscore{gabc/HF-OLux}
+
+\medskip
+
+\traduction{Lumière, heureuse Trinité, qui es souveraine Unité, quand
+l’astre de feu se retire, répands en nos cœurs ta clarté. 2. À toi
+nos hymnes du matin, à toi nos cantiques du soir, à toi, pour les
+siècles des siècles, la prière de notre gloire. 3. Nous prions le
+Christ et le Père, et l’Esprit du Père et du Christ: ô Trinité une
+et puissante, daigne écouter ceux qui te prient. Amen.}
+
+\end{document}

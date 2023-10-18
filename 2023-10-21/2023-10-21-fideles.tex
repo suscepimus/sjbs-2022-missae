@@ -1,0 +1,180 @@
+% !TEX TS-program = LuaLaTex+se
+%%%%%%% préambule, type de document
+\documentclass[10pt,a5paper]{article}%
+
+%%%%%%% taille de l'ouvrage
+\usepackage[%
+			margin= 7 mm% marges, option toutes égales
+			]{geometry}% pour les formats
+
+\usepackage{fontspec}
+\usepackage[autocompile]{gregoriotex}
+\usepackage{libertine}
+
+\usepackage{xcolor}
+\definecolor{gregoriocolor}{cmyk}{0,0,0,1}% pour avoir du noir uniquement
+
+\usepackage[francais]{babel}
+
+\begin{document}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\def\GreStar{\textcolor{gregoriocolor}{*}}
+\def\GreDagger{\textcolor{gregoriocolor}{†}}
+\grechangestyle{firstword}{\sc}
+\grechangestyle{annotation}{\sc}
+\grechangestaffsize{12}
+\newcommand\traduction[1]{{\it #1}}
+\def\separateur{\vspace{0.75em plus 0.75em minus 0.75em}\centerline{\rule{5em}{0.3pt}}\vspace{0.75em plus 0.75em minus 0.75em}}
+\grechangedim{baselineskip}{40pt}{scalable}
+\grechangedim{spacelinestext}{2.8ex}{scalable}
+\grechangestyle{initial}{\fontsize{31}{31}\selectfont}
+\grechangedim{afterinitialshift}{1.1 mm}{scalable}
+\grechangedim{beforeinitialshift}{1.1 mm}{scalable}
+\pagestyle{empty}
+\twocolumn
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% changer ici le numéro de l'ordinaire
+\def\OrdinaireNum{XI}
+
+% titre du dimanche
+\section*{XXIX\textsuperscript{e} dimanche du TO}
+% \textsuperscript{e}
+% dimanche en carême
+% dimanche du temps ordinaire
+% dimanche de Pâques
+% dimanche de l'Avent
+
+\vspace{1em plus 1em minus 1em}
+
+
+\subsubsection*{Introït}
+\gregorioscore{gabc/IN-LaeteturCor-Sans}
+
+\medskip
+
+	\traduction{Que le cœur de ceux qui cherchent le Seigneur se
+	réjouisse: cherchez le Seigneur, et soyez affermis: cherchez sans
+	cesse sa face.}
+
+\Vbar\ Confitémini Dómino, et invocáte nomen eius: annuntiáte inter
+gentes ópera eius.
+
+	\traduction{Acclamez le Seigneur, et invoquez son nom: annoncez
+	ses œuvres parmi les nations.}
+
+	\separateur
+
+\gregorioscore{gabc/KY-\OrdinaireNum-B}
+
+	\separateur
+
+\gregorioscore{gabc/GL-\OrdinaireNum}
+
+	% \separateur
+
+\subsubsection*{Psaume 95} % changer le numéro
+
+\textbf{\Rbar\ Rendez au Seigneur la gloire et la puissance.} % refrain du psaume
+
+\vspace{1ex plus 1ex minus 1ex}
+
+\noindent Chantez au Seigne\underline{u}r un chant nouveau,\\
+chantez au Seigne\underline{u}r, terre entière,\\
+\textbf{racontez à tous les pe\underline{u}ples sa gloire,}\\
+\textbf{à toutes les nati\underline{o}ns ses merveilles!}
+
+\noindent Il est grand, le Seigneur, hautem\underline{e}nt loué,\\
+redoutable au-dess\underline{u}s de tous les dieux:\\
+\textbf{néant, tous les die\underline{u}x des nations!}\\
+\textbf{Lui, le Seigne\underline{u}r, a fait les cieux.}
+
+\noindent Rendez au Seigneur, fam\underline{i}lles des peuples,\\
+rendez au Seigneur la gl\underline{o}ire et la puissance,\\
+\textbf{rendez au Seigneur la gl\underline{o}ire de son nom.}\\
+\textbf{Apportez votre offrande, entr\underline{e}z dans ses parvis.}
+
+\noindent Adorez le Seigneur, éblouiss\underline{a}nt de sainteté:\\
+tremblez devant lu\underline{i}, terre entière.\\
+\textbf{Allez dire aux nations: «Le Seigne\underline{u}r est roi!»}\\
+\textbf{Il gouverne les pe\underline{u}ples avec droiture.}
+
+	\separateur
+
+\gregorioscore{gabc/AL-LaudaAnima-Sans}
+
+\medskip
+
+\Vbar\ Lauda, ánima mea, Dóminum: laudábo Dóminum in vita mea: psallam Deo meo, quámdiu ero.
+
+	\traduction{Loue, mon âme, le Seigneur; je louerai le Seigneur en ma
+	vie: je psalmodierai pour mon Dieu aussi longtemps que je vivrai.}
+
+	\separateur
+
+\gregorioscore{gabc/CR-III-Alt}
+
+	% \separateur
+
+\gregorioscore{gabc/SA-\OrdinaireNum}
+
+	\separateur
+
+\gregorioscore{gabc/VA-Pater-A}
+
+	\separateur
+
+\gregorioscore{gabc/AG-\OrdinaireNum}
+
+	% \separateur
+
+\subsubsection*{Communion}
+\gregorioscore{gabc/CO-IntroiboAd-Sans}
+
+\medskip
+
+	\traduction{Je m’approcherai de l’autel de Dieu, de Dieu qui
+	réjouit ma jeunesse.}
+
+\Vbar\ Iúdica me, Deus, et discérne causam meam de gente non sancta,
+ab hómine iníquo et dolóso érue me.
+
+	\traduction{Soyez mon juge, mon Dieu, et séparez ma cause d’un
+	peuple sans sainteté; de l’homme in\-i\-que et trompeur,
+	délivrez-moi.}
+
+\Vbar\ Quia tu es, Deus, fortitúdo mea: quare me repulísti? et quare
+tristis incédo, dum afflígit me inimícus?
+
+	\traduction{Car c’est vous ma force, ô mon Dieu, pourquoi me
+	repoussez-vous? Pourquoi dois-je marcher dans la tristesse, sous
+	l’oppression de l’ennemi?}
+
+	% \separateur
+
+\subsubsection*{Sortie}
+\gregorioscore{gabc/HF-OLux}
+
+\medskip
+
+	\traduction{Lumière, heureuse Trinité, qui es souveraine Unité, quand
+	l’astre de feu se retire, répands en nos cœurs ta clarté.}
+
+	\traduction{2. À toi
+	nos hymnes du matin, à toi nos cantiques du soir, à toi, pour les
+	siècles des siècles, la prière de notre gloire.}
+
+	\traduction{3. Nous prions le
+	Christ et le Père, et l’Esprit du Père et du Christ: ô Trinité une
+	et puissante, daigne écouter ceux qui te prient. Amen.}
+
+\separateur
+
+\vfill
+
+Vous souhaitez chanter avec nous? Venez nous en parler après la messe!
+
+\end{document}
