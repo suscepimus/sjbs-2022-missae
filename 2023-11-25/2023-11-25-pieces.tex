@@ -1,0 +1,113 @@
+% !TEX TS-program = LuaLaTex+se
+%%%%%%% préambule, type de document
+\documentclass[12pt,a5paper,twoside]{article}%
+
+%%%%%%% taille de l'ouvrage
+\usepackage[%
+			left = 12 mm,% marge interne
+			right = 12 mm,% marge externe
+			top = 11 mm,% marge haute
+			bottom = 15 mm,% marge bas
+			]{geometry}% pour les formats
+
+\usepackage{fontspec}
+\usepackage[autocompile]{gregoriotex}
+\usepackage{graphicx}
+\usepackage{libertine}
+
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[LE,RO]{\thepage}% numéro de page
+\fancyfoot[LO,RE]{25/11/23}% indiquer la date de la messe
+\renewcommand{\headrulewidth}{0 pt}% filet de l'en-tête
+\addtolength{\headsep}{0em}% espace supplémentaire entre le filet et le texte de page
+\renewcommand{\footrulewidth}{0pt}% filet en bas de page
+
+\usepackage{xcolor}
+\definecolor{gregoriocolor}{cmyk}{0,0,0,1}% pour avoir du noir uniquement
+
+\usepackage[francais]{babel}
+
+\begin{document}
+
+% changer ici le numéro de l'ordinaire
+\def\OrdinaireNum{XI}
+
+\def\GreStar{\textcolor{gregoriocolor}{*}}
+\def\GreDagger{\textcolor{gregoriocolor}{†}}
+\grechangestyle{firstword}{\sc}
+\grechangestyle{annotation}{\sc}
+\grechangestaffsize{16}
+\newcommand\traduction[1]{\textit{#1}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsubsection*{Introït (GR 388)}
+\gregorioscore{gabc/IN-DignusEst}
+
+\medskip
+
+\traduction{Il est digne, l'Agneau qui a été immolé,
+de recevoir la puissance, et la divinité,
+et la sagesse, et la force, et l'honneur.
+À lui, gloire et souveraineté pour les siècles des siècles.
+\Vbar\ Dieu, donnez votre jugement au Roi:
+et votre justice au Fils du Roi.}
+
+\subsubsection*{Kyrie \OrdinaireNum\ B (GR 748)}
+\gregorioscore{gabc/KY-\OrdinaireNum-B}
+
+\subsubsection*{Gloria \OrdinaireNum\ (GR 749)}
+\gregorioscore{gabc/GL-\OrdinaireNum}
+
+\subsubsection*{Alléluia (GR 389)}
+\gregorioscore{gabc/AL-PotestasEius}
+
+\traduction{Sa puissance est puissance éterrnelle,
+qui ne sera pas abolie:
+et son royaume, royaume qui ne sera pas détruit.}
+
+\subsubsection*{Credo III (GR 774)}
+\gregorioscore{gabc/CR-III}
+
+\subsubsection*{Prière universelle}
+  \gabcsnippet{(c4)
+    Ký(ij)ri(h)e(h) e(g)lé(h)i(i)son.(i) (::)
+  }
+
+\subsubsection*{Sanctus \OrdinaireNum\ (GR 750)}
+\gregorioscore{gabc/SA-\OrdinaireNum}
+
+\subsubsection*{Pater (GR 812)}
+\gregorioscore{gabc/VA-Pater-A}
+
+\subsubsection*{Agnus Dei \OrdinaireNum\ (GR 751)}
+\gregorioscore{gabc/AG-\OrdinaireNum}
+
+\subsubsection*{Communion (GR 391)}
+\gregorioscore{gabc/CO-SedebitDominus}
+
+\medskip
+
+\traduction{Il siègera, le Seigneur, Roi pour toujours: le Seigneur
+bénira son peuple dans la paix.
+\Vbar\ Amenez au Seigneur, enfants de Dieu: amenez au Seigneur les
+enfants du bélier.
+\Vbar\ Apportez au Seigneur gloire et honneur, apportez au Seigneur la
+gloire de son nom: adorez le Seigneur dans sa sainte cour.}
+
+\subsubsection*{Sortie (LH 122)}
+\gregorioscore{gabc/HF-TeSaeculorum}
+
+\medskip
+
+\traduction{C’est toi, Christ, le prince des siècles, c’est toi, le
+roi de tous les peuples, toi que nous avons pour seul juge de nos
+esprits et de nos cœurs. 2. Ô Christ, prince artisan de paix, mets
+sous ton joug nos cœurs rebelles, réunis en un seul troupeau ceux
+qui sont loin de ton amour. 3. Toute gloire à toi, ô Jésus qui
+gouvernes tout par l’amour; même gloire au Père, à l’Esprit, à
+travers les siècles sans fin! Amen.}
+
+\end{document}

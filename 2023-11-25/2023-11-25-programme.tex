@@ -1,0 +1,60 @@
+% !TEX TS-program = LuaLaTex+se
+%%%%%%% préambule, type de document
+\documentclass[12pt,a5paper]{article}%
+
+%%%%%%% taille de l'ouvrage
+\usepackage[%
+			left = 13 mm,% marge interne
+			right = 15 mm,% marge externe
+			top = 21 mm,% marge haute
+			bottom = 14 mm,% marge bas
+			]{geometry}% pour les formats
+
+\usepackage{fontspec}
+\usepackage{libertine}
+\usepackage[autocompile]{gregoriotex}
+\usepackage[francais]{babel}
+
+% changer ici le numéro de l'ordinaire
+\def\OrdinaireNum{XI}
+
+\begin{document}
+
+\begin{center}
+
+	\LARGE
+	% titre (dimanche)
+	\textbf{Solennité de Notre Seigneur Jésus Christ Roi de l'Univers}
+	% \textsuperscript{e}
+	% dimanche en carême
+	% dimanche du temps ordinaire
+	% dimanche de Pâques
+	% dimanche de l'Avent
+	\normalsize
+
+\end{center}
+
+\thispagestyle{empty}
+
+\vspace{1em plus 1em minus 1em}
+
+\begin{itemize}
+	\item Entrée: Orgue
+	\item Introït: \emph{Dignus est Agnus} (GR 388)
+	\item Kyrie: \OrdinaireNum
+	\item Gloria: \OrdinaireNum
+	\item Psaume 22: Le Seigneur est mon berger: rien ne saurait me manquer. % changer le numéro du psaume, indiquer le refrain et les stiques de la psalmodie
+	\item Alléluia: \emph{Potestas eius} (GR 389)
+	\item Credo: III % changer au besoin
+	\item Refrain de la prière universelle: \emph{Kyrie eleison}
+	\item Offertoire: Orgue
+	\item Sanctus: \OrdinaireNum
+	\item Anamnèse: Prêtre
+	\item Pater: latin (A)
+	\item Agnus Dei: \OrdinaireNum
+	\item Communion: \emph{Sedebit Dominus} (GR 391) avec deux versets, puis orgue
+	\item Envoi: \emph{Te sæculorum principem} (LH 122)
+	\item Sortie: Orgue
+\end{itemize}
+
+\end{document}
