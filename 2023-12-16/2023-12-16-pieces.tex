@@ -1,0 +1,123 @@
+% !TEX TS-program = LuaLaTex+se
+%%%%%%% préambule, type de document
+\documentclass[12pt,a5paper,twoside]{article}%
+
+%%%%%%% taille de l'ouvrage
+\usepackage[%
+			left = 12 mm,% marge interne
+			right = 12 mm,% marge externe
+			top = 11 mm,% marge haute
+			bottom = 15 mm,% marge bas
+			]{geometry}% pour les formats
+
+\usepackage{fontspec}
+\usepackage[autocompile]{gregoriotex}
+\usepackage{graphicx}
+\usepackage{libertine}
+
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[LE,RO]{\thepage}% numéro de page
+\fancyfoot[LO,RE]{16/12/23}% indiquer la date de la messe
+\renewcommand{\headrulewidth}{0 pt}% filet de l'en-tête
+\addtolength{\headsep}{0em}% espace supplémentaire entre le filet et le texte de page
+\renewcommand{\footrulewidth}{0pt}% filet en bas de page
+
+\usepackage{xcolor}
+\definecolor{gregoriocolor}{cmyk}{0,0,0,1}% pour avoir du noir uniquement
+
+\usepackage[francais]{babel}
+
+\begin{document}
+
+% changer ici le numéro de l'ordinaire
+\def\OrdinaireNum{XVII}
+
+\def\GreStar{\textcolor{gregoriocolor}{*}}
+\def\GreDagger{\textcolor{gregoriocolor}{†}}
+\grechangestyle{firstword}{\sc}
+\grechangestyle{annotation}{\sc}
+\grechangestaffsize{16}
+\newcommand\traduction[1]{\textit{#1}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsubsection*{Introït (GR 21)}
+\gregorioscore{gabc/IN-GaudeteInDomino}
+
+\bigskip
+
+	\traduction{Soyez joyeux dans le Seigneur, toujours: je le
+	répète, soyez joyeux. Que votre sérénité soit connue de tous
+	les hommes. Le Seigneur est proche. Ne soyez inquiets de rien;
+	mais qu’en toute prière vos demandes se fassent connaître auprès
+	de Dieu. \Vbar\ Vous avez béni, Seigneur, votre terre. Vous avez
+	révoqué la captivité de Jacob.}
+
+\subsubsection*{Kyrie \OrdinaireNum\ B (GR 764)}
+\gregorioscore{gabc/KY-\OrdinaireNum-B}
+
+\subsubsection*{Alléluia (GR 23)}
+\gregorioscore{gabc/AL-ExcitaDomine}
+
+\medskip
+
+	\traduction{Éveillez, Seigneur, votre puissance, et venez, pour
+	nous sauver.}
+
+\subsubsection*{Credo III (GR 774)}
+\gregorioscore{gabc/CR-III-Alt}
+
+\subsubsection*{Prière universelle}
+  \gabcsnippet{(c4)
+    Ký(ij)ri(h)e(h) e(g)lé(h)i(i)son.(i) (::)
+  }
+
+\subsubsection*{Offertoire}
+\gregorioscore{gabc/VA-RorateCaeli-12}
+
+\medskip
+
+	\traduction{1. Ne t'irrite pas, Seigneur, ne te souviens plus de nos
+	péchés: voici que la cité sainte est déserte, Sion est devenue un
+	désert, Jérusalem est dévastée, la maison de ta sainteté et de ta
+	gloire, où nos pères t'avaient loué.}
+
+	\traduction{2. Nous avons péché, nous nous sommes souillés, tous,
+	nous sommes tombés comme des feuilles sèches, et nos iniquités, comme
+	le vent, nous emportaient; tu as détourné ta face loin de nous, et tu
+	nous as livré à nos iniquités.}
+
+\subsubsection*{Sanctus \OrdinaireNum\ (GR 765)}
+\gregorioscore{gabc/SA-\OrdinaireNum}
+
+\subsubsection*{Pater (GR 764)}
+\gregorioscore{gabc/VA-Pater-A}
+
+\subsubsection*{Agnus Dei \OrdinaireNum\ (GR 766)}
+\gregorioscore{gabc/AG-\OrdinaireNum}
+
+\subsubsection*{Communion (GR 23)}
+\gregorioscore{gabc/CO-DicitePusillanimes}
+
+\medskip
+
+	\traduction{Dites: Esprits abattus, prenez courage et ne craignez
+	pas; voici que notre Dieu va venir, et il nous sauvera. \Vbar\ Le
+	désert et la terre de la soif, qu’ils se réjouissent! Le pays aride,
+	qu’il exulte et fleurisse comme le lis. \Vbar\ La gloire du Liban lui
+	est donnée, la beauté du Carmel et du Sarone.}
+
+\subsubsection*{Sortie}
+\gregorioscore{gabc/SE-QuiRegis}
+
+\medskip
+
+	\traduction{Toi qui seul, par la force de ta droite, règnes sur tous
+	les sceptres; réveille ta grande puissance et montre-la à ton
+	peuple. Donne-leur les dons salutaires. Celui qu’ont prédit les
+	oracles prophétiques, des cieux, de ton éclatant royaume, envoie,
+	Seigneur, Jésus sur notre terre. Amen.}
+
+\end{document}

@@ -1,0 +1,197 @@
+% !TEX TS-program = LuaLaTex+se
+%%%%%%% préambule, type de document
+\documentclass[10pt,a5paper]{article}%
+
+%%%%%%% taille de l'ouvrage
+\usepackage[%
+			margin= 6 mm% marges, option toutes égales
+			]{geometry}% pour les formats
+
+\usepackage{fontspec}
+\usepackage[autocompile]{gregoriotex}
+\usepackage{libertine}
+
+\usepackage{xcolor}
+\definecolor{gregoriocolor}{cmyk}{0,0,0,1}% pour avoir du noir uniquement
+
+\usepackage[francais]{babel}
+
+\begin{document}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\def\GreStar{\textcolor{gregoriocolor}{*}}
+\def\GreDagger{\textcolor{gregoriocolor}{†}}
+\grechangestyle{firstword}{\sc}
+\grechangestyle{annotation}{\sc}
+\grechangestaffsize{13}
+\newcommand\traduction[1]{{\it #1}}
+\def\separateur{\vspace{1em plus 1em minus 1em}\centerline{\rule{5em}{0.3pt}}\vspace{1em plus 1em minus 1em}}
+\grechangedim{baselineskip}{40pt}{scalable}
+\grechangedim{spacelinestext}{2.8ex}{scalable}
+\grechangestyle{initial}{\fontsize{31}{31}\selectfont}
+\grechangedim{afterinitialshift}{1.1 mm}{scalable}
+\grechangedim{beforeinitialshift}{1.1 mm}{scalable}
+\pagestyle{empty}
+\twocolumn
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% changer ici le numéro de l'ordinaire
+\def\OrdinaireNum{XVII}
+
+% titre du dimanche
+\section*{III\textsuperscript{e} dimanche de l'Avent}
+% \textsuperscript{e}
+% dimanche en carême
+% dimanche du temps ordinaire
+% dimanche de Pâques
+% dimanche de l'Avent
+
+\vspace{1em plus 1em minus 1em}
+
+
+\subsubsection*{Introït}
+\gregorioscore{gabc/IN-GaudeteInDomino-Sans}
+
+\medskip
+
+\Vbar\ Benedixísti, Dómine, terram tuam: aver\-tísti captivivátem Iacob.
+
+\medskip
+
+	\traduction{Soyez joyeux dans le Seigneur, toujours: je le
+	répète, soyez joyeux. Que votre sérénité soit connue de tous
+	les hommes. Le Seigneur est pro\-che. Ne soyez inquiets de rien;
+	mais qu’en toute prière vos demandes se fassent connaître auprès
+	de Dieu. \Vbar\ Vous avez béni, Seigneur, votre terre. Vous avez
+	révoqué la captivité de Jacob.}
+
+	\separateur
+
+\gregorioscore{gabc/KY-\OrdinaireNum-B}
+
+\subsubsection*{Cantique Lc 1}
+
+\textbf{\Rbar\ Mon âme exulte en mon Dieu.}
+
+\vspace{1ex plus 1ex minus 1ex}
+
+\noindent Mon âme ex\underline{a}lte le Seigneur,\\
+exulte mon esprit en Die\underline{u}, mon Sauveur!\\
+\textbf{Il s’est penché sur son h\underline{u}mble servante;}\\
+\textbf{désormais tous les âges me dir\underline{o}nt bienheureuse.}
+
+\noindent Le Puissant fit pour m\underline{o}i des merveilles;\\
+S\underline{a}int est son nom!\\
+\textbf{Sa miséricorde s’ét\underline{e}nd d’âge en âge}\\
+\textbf{sur ce\underline{u}x qui le craignent.}
+
+\noindent Il comble de b\underline{i}ens les affamés,\\
+renvoie les r\underline{i}ches les mains vides.\\
+\textbf{Il relève Isra\underline{ë}l son serviteur,}\\
+\textbf{il se souvi\underline{e}nt de son amour}
+
+	\separateur
+
+\gregorioscore{gabc/AL-ExcitaDomine}
+
+\medskip
+
+	\traduction{Éveillez, Seigneur, votre puissance, et venez, pour
+	nous sauver.}
+
+	\separateur
+
+\gregorioscore{gabc/CR-III-Alt}
+
+	\separateur
+
+\subsubsection*{Offertoire}
+\gregorioscore{gabc/VA-RorateCaeli-Sans}
+
+\medskip
+
+1. Ne irascáris Dómine,
+ne ultra memíneris iniquitátis:
+ecce cívitas Sancti facta est desérta:
+Sion desérta facta est:
+Ierúsalem desoláta est:
+domus sanctificatiónis tuæ et gló\-riæ tuæ,
+ubi laudavérunt te patres nostri.
+
+\medskip
+
+2. Peccávimus, et facti sumus tamquam im\-múndus nos,
+et cecídimus
+quasi fólium uni\-vér\-si:
+et iniquitátes nostræ quasi ventus abstulérunt nos:
+abscondísti fáciem tuam a nobis,
+et allisísti nos in manu iniquitátis nostræ.
+
+\medskip
+
+	\traduction{Cieux, répandez votre rosée, et que les nuées fassent
+	pleuvoir le Juste.}
+
+\medskip
+
+	\traduction{1. Ne t'irrite pas, Seigneur, ne te souviens plus de nos
+	péchés: voici que la cité sainte est déserte, Sion est devenue un
+	désert, Jérusalem est dévastée, la maison de ta sainteté et de ta
+	gloire, où nos pères t'avaient loué.}
+
+\medskip
+
+	\traduction{2. Nous avons péché, nous nous sommes souil\-lés, tous,
+	nous sommes tombés comme des feuilles sèches, et nos iniquités, comme
+	le vent, nous emportaient; tu as détourné ta face loin de nous, et tu
+	nous as livré à nos iniquités.}
+
+	\separateur
+
+\gregorioscore{gabc/SA-\OrdinaireNum}
+
+	\separateur
+
+\gregorioscore{gabc/VA-Pater-A}
+
+	\separateur
+
+\gregorioscore{gabc/AG-\OrdinaireNum}
+
+\subsubsection*{Communion}
+\gregorioscore{gabc/CO-DicitePusillanimes-Sans}
+
+\medskip
+
+\Vbar\ Lætábitur desérta et ínvia: et exsultábit solitúdo, et florébit quasi lílium.
+
+\Vbar\ Glória Líbani data est ei, decor Carméli et Saron.
+
+\medskip
+
+	\traduction{Dites: Esprits abattus, prenez courage et ne craignez
+	pas; voici que notre Dieu va venir, et il nous sauvera. \Vbar\
+	Le désert et la terre de la soif, qu’ils se réjouissent! Le pays
+	aride, qu’il exulte et fleurisse comme le lis. \Vbar\ La gloire
+	du Liban lui est donnée, la beauté du Carmel et du Sarone.}
+
+\subsubsection*{Sortie}
+\gregorioscore{gabc/SE-QuiRegis}
+
+\medskip
+
+	\traduction{Toi qui seul, par la force de ta droite, règnes sur tous
+	les sceptres; réveille ta grande puissance et montre-la à ton
+	peuple. Donne-leur les dons salutaires. Celui qu’ont prédit les
+	oracles prophétiques, des cieux, de ton éclatant royaume, envoie,
+	Seigneur, Jésus sur notre terre. Amen.}
+
+\separateur
+
+\vfill
+
+Vous souhaitez chanter avec nous? Venez nous voir après la messe!
+
+\end{document}
