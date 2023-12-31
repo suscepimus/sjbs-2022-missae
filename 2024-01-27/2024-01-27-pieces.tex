@@ -1,0 +1,112 @@
+% !TEX TS-program = LuaLaTex+se
+%%%%%%% préambule, type de document
+\documentclass[12pt,a5paper,twoside]{article}%
+
+%%%%%%% taille de l'ouvrage
+\usepackage[%
+			left = 12 mm,% marge interne
+			right = 12 mm,% marge externe
+			top = 11 mm,% marge haute
+			bottom = 15 mm,% marge bas
+			]{geometry}% pour les formats
+
+\usepackage{fontspec}
+\usepackage[autocompile]{gregoriotex}
+\usepackage{graphicx}
+\usepackage{libertine}
+
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[LE,RO]{\thepage}% numéro de page
+\fancyfoot[LO,RE]{27/01/24}% indiquer la date de la messe
+\renewcommand{\headrulewidth}{0 pt}% filet de l'en-tête
+\addtolength{\headsep}{0em}% espace supplémentaire entre le filet et le texte de page
+\renewcommand{\footrulewidth}{0pt}% filet en bas de page
+
+\usepackage{xcolor}
+\definecolor{gregoriocolor}{cmyk}{0,0,0,1}% pour avoir du noir uniquement
+
+\usepackage[francais]{babel}
+
+\begin{document}
+
+% changer ici le numéro de l'ordinaire
+\def\OrdinaireNum{XI}
+
+\def\GreStar{\textcolor{gregoriocolor}{*}}
+\def\GreDagger{\textcolor{gregoriocolor}{†}}
+\grechangestyle{firstword}{\sc}
+\grechangestyle{annotation}{\sc}
+\grechangestaffsize{16}
+\newcommand\traduction[1]{\textit{#1}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsubsection*{Introït (GR 268)}
+\gregorioscore{gabc/IN-LaeteturCor}
+
+	\medskip
+
+	\traduction{Que le cœur de ceux qui cherchent le Seigneur se
+	réjouisse: cherchez le Seigneur, et soyez affermis: cherchez sans
+	cesse sa face. \Vbar\ Acclamez le Seigneur, et invoquez son nom:
+	annoncez ses œuvres parmi les nations.}
+
+\subsubsection*{Kyrie \OrdinaireNum\ (GR 748)}
+\gregorioscore{gabc/KY-\OrdinaireNum-B}
+
+\subsubsection*{Gloria \OrdinaireNum\ (GR 749)}
+\gregorioscore{gabc/GL-\OrdinaireNum}
+
+\subsubsection*{Alléluia (GR 270)}
+\gregorioscore{gabc/AL-AdoraboAdTemplum}
+
+	\medskip
+
+	\traduction{J’adorerai dans votre saint Temple: et j’acclamerai
+	votre nom.}
+
+\subsubsection*{Credo III (GR 774)}
+\gregorioscore{gabc/CR-III-Alt}
+
+\subsubsection*{Prière universelle}
+  \gabcsnippet{(c4)
+    Ký(ij)ri(h)e(h) e(g)lé(h)i(i)son.(i) (::)
+  }
+
+\subsubsection*{Sanctus \OrdinaireNum\ (GR 750)}
+\gregorioscore{gabc/SA-\OrdinaireNum}
+
+\subsubsection*{Pater (GR 812)}
+\gregorioscore{gabc/VA-Pater-A}
+
+\subsubsection*{Agnus Dei \OrdinaireNum\ (GR 751)}
+\gregorioscore{gabc/AG-\OrdinaireNum}
+
+\subsubsection*{Communion (GR 271)}
+\gregorioscore{gabc/CO-IlluminaFaciem}
+
+	\medskip
+
+	\traduction{Faites resplendir votre face sur votre serviteur, et
+	sauvez-moi dans votre miséricorde: Seigneur, que je ne sois pas
+	confondu, car je vous ai invoqué. \Vbar~En vous, Seigneur, j’ai
+	mis mon espérance, je ne serai pas confondu à jamais: en votre
+	justice libérez-moi. \Vbar~Inclinez vers moi votre oreille,
+	hâtez-vous de me délivrer!}
+
+\subsubsection*{Sortie (LH 208)}
+\gregorioscore{gabc/HF-RerumDeus-135}
+
+	\medskip
+
+	\traduction{Ô Dieu, source de toutes choses, par l’acte de ta
+	création tu as comblé tout l’univers de la richesse de tes dons;
+	3.~Accorde maintenant aux hommes de pleurer sur toutes leurs
+	fautes, de s’attacher à la vertu et d’être heureux de tes
+	bienfaits. 5.~Exauce-nous, Père très bon, et toi, le Fils égal au
+	Père, avec l’Esprit Consolateur régnant pour les siècles des
+	siècles. Amen.}
+
+\end{document}

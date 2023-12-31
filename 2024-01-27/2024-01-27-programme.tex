@@ -1,0 +1,60 @@
+% !TEX TS-program = LuaLaTex+se
+%%%%%%% préambule, type de document
+\documentclass[12pt,a5paper]{article}%
+
+%%%%%%% taille de l'ouvrage
+\usepackage[%
+			left = 13 mm,% marge interne
+			right = 15 mm,% marge externe
+			top = 21 mm,% marge haute
+			bottom = 14 mm,% marge bas
+			]{geometry}% pour les formats
+
+\usepackage{fontspec}
+\usepackage{libertine}
+\usepackage[autocompile]{gregoriotex}
+\usepackage[francais]{babel}
+
+% changer ici le numéro de l'ordinaire
+\def\OrdinaireNum{XI}
+
+\begin{document}
+
+\begin{center}
+
+	\LARGE
+	% titre (dimanche)
+	\textbf{IV\textsuperscript{e} dimanche du temps ordinaire}
+	% \textsuperscript{e}
+	% dimanche en carême
+	% dimanche du temps ordinaire
+	% dimanche de Pâques
+	% dimanche de l'Avent
+	\normalsize
+
+\end{center}
+
+\thispagestyle{empty}
+
+\vspace{1em plus 1em minus 1em}
+
+\begin{itemize}
+	\item Entrée: Orgue
+	\item Introït: \emph{Lætetur cor} (GR 268)
+	\item Kyrie: \OrdinaireNum\ B
+	\item Gloria: \OrdinaireNum
+	\item Psaume 94: \emph{Aujourd’hui, ne fermez pas votre cœur, mais écoutez la voix du Seigneur!} (sos-messe: psalmodie sur les stiques 1 et~2) % changer le numéro du psaume, indiquer le refrain et les stiques de la psalmodie
+	\item Alléluia: \emph{Adorabo ad templum} (GR 270)
+	\item Credo: III % changer au besoin
+	\item Refrain de la prière universelle: \emph{Kyrie eleison}
+	\item Offertoire: Orgue
+	\item Sanctus: \OrdinaireNum
+	\item Anamnèse: Prêtre
+	\item Pater: latin (A)
+	\item Agnus Dei: \OrdinaireNum
+	\item Communion: \emph{Illumina faciem tuam} (GR 271) puis orgue
+	\item Envoi: \emph{Rerum Deus fons omnium} (LH 208)
+	\item Sortie: Orgue
+\end{itemize}
+
+\end{document}
