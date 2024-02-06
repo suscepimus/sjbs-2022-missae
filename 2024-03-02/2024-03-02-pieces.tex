@@ -1,0 +1,164 @@
+% !TEX TS-program = LuaLaTex+se
+%%%%%%% préambule, type de document
+\documentclass[12pt,a5paper,twoside]{article}%
+
+%%%%%%% taille de l'ouvrage
+\usepackage[%
+			left = 12 mm,% marge interne
+			right = 12 mm,% marge externe
+			top = 15 mm,% marge haute
+			bottom = 15 mm,% marge bas
+			]{geometry}% pour les formats
+
+\usepackage{fontspec}
+\usepackage[autocompile]{gregoriotex}
+\usepackage{graphicx}
+\usepackage{libertine}
+
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[LE,RO]{\thepage}% numéro de page
+\fancyfoot[LO,RE]{02/03/24}% indiquer la date de la messe
+\renewcommand{\headrulewidth}{0 pt}% filet de l'en-tête
+\addtolength{\headsep}{0em}% espace supplémentaire entre le filet et le texte de page
+\renewcommand{\footrulewidth}{0pt}% filet en bas de page
+
+\usepackage{xcolor}
+\definecolor{gregoriocolor}{cmyk}{0,0,0,1}% pour avoir du noir uniquement
+
+\usepackage[francais]{babel}
+
+\begin{document}
+
+% changer ici le numéro de l'ordinaire
+\def\OrdinaireNum{XVII}
+
+\def\GreStar{\textcolor{gregoriocolor}{*}}
+\def\GreDagger{\textcolor{gregoriocolor}{†}}
+\grechangestyle{firstword}{\sc}
+\grechangestyle{annotation}{\sc}
+\grechangestaffsize{16}
+\newcommand\traduction[1]{\textit{#1}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsubsection*{Introït (GR 96)}
+\gregorioscore{gabc/IN-OculiMei}
+
+	\medskip
+
+	\traduction{Mes yeux sont constamment tournés vers le Seigneur, car
+	c’est lui qui dégagera du piège mes pieds: posez sur moi le
+	regard, et ayez pitié de moi, car moi, je suis seul et
+	malheureux. \Vbar\ Vers vous, Seigneur, j’ai élevé mon âme: Mon
+	Dieu, en vous je me confie; que je n’aie pas à rougir!}
+
+\subsubsection*{Kyrie \OrdinaireNum\ B (GR 764)}
+\gregorioscore{gabc/KY-\OrdinaireNum-B}
+
+\subsubsection*{Acclamation de l'Évangile (AM1 219)}
+\gregorioscore{gabc/AN-SolviteTemplum}
+
+	\medskip
+
+	\traduction{Détruisez ce temple, dit le Seigneur, et après trois
+	jours je le reconstruirai: or il disait cela du temple de son
+	corps. \Vbar\ Dieu a tellement aimé le monde qu’il a donné son
+	Fils unique, afin que ceux qui croient en lui aient la vie
+	éternelle.}
+
+% \subsubsection*{Credo III (GR 774)}
+% \gregorioscore{gabc/CR-III-Alt}
+
+\subsubsection*{Prière universelle}
+  \gabcsnippet{(c4)
+    Ký(ij)ri(h)e(h) e(g)lé(h)i(i)son.(i) (::)
+  }
+
+\subsubsection*{Offertoire}
+
+\gregorioscore{gabc/RE-DomineNeIn}
+
+	\medskip
+
+	\traduction{Seigneur, ne me reprenez pas dans votre courroux, et ne
+	me punissez pas dans votre indignation: Ayez pitié de moi,
+	Seigneur, car je suis sans force. \Vbar\ La peur et le tremblement
+	sont venus sur moi, et les ténèbres m'ont envahi.}
+
+
+\gregorioscore{gabc/OF-DomineConvertere}
+
+	\medskip
+
+	\traduction{Retournez-vous, Seigneur, et dégagez mon âme: sauvez-moi
+	en raison de votre miséricorde. \Vbar\ Seigneur, ne me reprenez pas
+	dans votre courroux, et ne me punissez pas dans votre indignation.}
+
+
+\subsubsection*{Sanctus \OrdinaireNum\ (GR 765)}
+\gregorioscore{gabc/SA-\OrdinaireNum}
+
+\subsubsection*{Pater (GR 812)}
+\gregorioscore{gabc/VA-Pater-A}
+
+\subsubsection*{Agnus Dei \OrdinaireNum\ (GR 766)}
+\gregorioscore{gabc/AG-\OrdinaireNum}
+
+\subsubsection*{Communion (AM1 151)}
+% \gregorioscore{gabc/CO-PasserInvenit}
+
+% 	\traduction{Le passereau se trouve une maison: et la tourterelle un
+% 	nid où déposer ses petits: ah vos autels! Seigneur des puissances:
+% 	mon Roi et mon Dieu: heureux ceux qui habitent en votre maison,
+% 	dans les siècles des siècles ils vous loueront.}
+
+% \gregorioscore{gabc/AN-ScriptumEstEnim}
+
+% 	\traduction{Il est écrit que ma maison est une maison de prière pour
+% 	tous les peuples: mais vous, vous en avez fait une caverne de
+% 	bandits! Et il enseignait chaque jour dans le temple.}
+
+\gregorioscore{gabc/AN-AuferteIsta}
+
+	\medskip
+
+	\traduction{Enlevez cela d’ici! Ne faites pas de la maison de mon
+	père une maison de commerce! \Vbar\ Qu’ils sont aimés, vos
+	tabernacles, Seigneur des puissances! Mon âme est éprise, et
+	languit pour les parvis du Seigneur. \Vbar\ Mon cœur et ma chair
+	poussent des cris vers le Dieu vivant.}
+
+% \gregorioscore{gabc/AN-IntravitIesus}
+
+% 	\traduction{Jésus entra dans le temple de Dieu, et il jettait dehors
+% 	tous les vendeurs et les acheteurs; et il renversait les tables
+% 	des changeurs et les sièges des vendeurs de palombes.}
+
+\subsubsection*{Sortie}
+\gregorioscore{gabc/VA-AttendeDomine}
+
+	\medskip
+
+	\traduction{1. Vers Vous, souverain Roi, Rédempteur de tous les hommes,
+	nous élevons nos yeux pleins de larmes.
+	Écoutez, ô Christ, nos prières suppliantes!}
+
+	\traduction{2. Droite du Père, pierre angulaire,
+	voie du salut, porte du ciel,
+	lavez les souillures de notre péché.}
+
+	\traduction{3. Nous prions, ô Dieu, votre majesté;
+	que vos oreilles saintes entendent nos gémissements;
+	dans votre bonté, pardonnez-nous nos crimes.}
+
+	\traduction{4. Nous vous avouons les fautes commises;
+	d'un cœur contrit nous vous dévoilons nos péchés;
+	ô Rédempteur, que votre clémence pardonne.}
+
+	\traduction{5. Arrêté innocent et emmené sans résistance,
+	vous avez été condamné pour les pécheurs par de faux témoins;
+	ô Christ, conservez ceux que vous avez rachetés.}
+
+\end{document}
