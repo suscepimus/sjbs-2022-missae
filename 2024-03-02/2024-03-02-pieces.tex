@@ -14,6 +14,7 @@
 \usepackage[autocompile]{gregoriotex}
 \usepackage{graphicx}
 \usepackage{libertine}
+\usepackage{microtype}
 
 \usepackage{fancyhdr}
 \pagestyle{fancy}
@@ -27,7 +28,16 @@
 \usepackage{xcolor}
 \definecolor{gregoriocolor}{cmyk}{0,0,0,1}% pour avoir du noir uniquement
 
-\usepackage[francais]{babel}
+% \usepackage[francais]{babel}
+
+\catcode`: \active
+\protected\def:{\,\string:}
+\catcode`; \active
+\protected\def;{\,\string;}
+\catcode`! \active
+\protected\def!{\,\string!}
+\catcode`? \active
+\protected\def?{\,\string?}
 
 \begin{document}
 
@@ -51,7 +61,7 @@
 	\traduction{Mes yeux sont constamment tournés vers le Seigneur, car
 	c’est lui qui dégagera du piège mes pieds: posez sur moi le
 	regard, et ayez pitié de moi, car moi, je suis seul et
-	malheureux. \Vbar\ Vers vous, Seigneur, j’ai élevé mon âme: Mon
+	malheureux. \Vbar~Vers vous, Seigneur, j’ai élevé mon âme: Mon
 	Dieu, en vous je me confie; que je n’aie pas à rougir!}
 
 \subsubsection*{Kyrie \OrdinaireNum\ B (GR 764)}
@@ -64,7 +74,7 @@
 
 	\traduction{Détruisez ce temple, dit le Seigneur, et après trois
 	jours je le reconstruirai: or il disait cela du temple de son
-	corps. \Vbar\ Dieu a tellement aimé le monde qu’il a donné son
+	corps. \Vbar~Dieu a tellement aimé le monde qu’il a donné son
 	Fils unique, afin que ceux qui croient en lui aient la vie
 	éternelle.}
 
@@ -73,10 +83,10 @@
 
 \subsubsection*{Prière universelle}
   \gabcsnippet{(c4)
-    Ký(ij)ri(h)e(h) e(g)lé(h)i(i)son.(i) (::)
+    Ký(ij)ri(h)e(h) e(g)lé(h)i(i)son.(i.) (::)
   }
 
-\subsubsection*{Offertoire}
+\subsubsection*{Offertoire (LR 398)}
 
 \gregorioscore{gabc/RE-DomineNeIn}
 
@@ -84,16 +94,19 @@
 
 	\traduction{Seigneur, ne me reprenez pas dans votre courroux, et ne
 	me punissez pas dans votre indignation: Ayez pitié de moi,
-	Seigneur, car je suis sans force. \Vbar\ La peur et le tremblement
+	Seigneur, car je suis sans force. \Vbar~La peur et le tremblement
 	sont venus sur moi, et les ténèbres m'ont envahi.}
 
+\newpage
+
+\subsubsection*{Offertoire bis (GR 283)}
 
 \gregorioscore{gabc/OF-DomineConvertere}
 
 	\medskip
 
 	\traduction{Retournez-vous, Seigneur, et dégagez mon âme: sauvez-moi
-	en raison de votre miséricorde. \Vbar\ Seigneur, ne me reprenez pas
+	en raison de votre miséricorde. \Vbar~Seigneur, ne me reprenez pas
 	dans votre courroux, et ne me punissez pas dans votre indignation.}
 
 
@@ -125,9 +138,9 @@
 	\medskip
 
 	\traduction{Enlevez cela d’ici! Ne faites pas de la maison de mon
-	père une maison de commerce! \Vbar\ Qu’ils sont aimés, vos
+	père une maison de commerce! \Vbar~Qu’ils sont aimés, vos
 	tabernacles, Seigneur des puissances! Mon âme est éprise, et
-	languit pour les parvis du Seigneur. \Vbar\ Mon cœur et ma chair
+	languit pour les parvis du Seigneur. \Vbar~Mon cœur et ma chair
 	poussent des cris vers le Dieu vivant.}
 
 % \gregorioscore{gabc/AN-IntravitIesus}
@@ -160,5 +173,8 @@
 	\traduction{5. Arrêté innocent et emmené sans résistance,
 	vous avez été condamné pour les pécheurs par de faux témoins;
 	ô Christ, conservez ceux que vous avez rachetés.}
+
+\subsubsection*{Prière des répétitions}
+\gregorioscore{gabc/AN-AveRegina-Sim}
 
 \end{document}
