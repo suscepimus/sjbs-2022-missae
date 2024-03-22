@@ -1,0 +1,167 @@
+% !TEX TS-program = LuaLaTex+se
+%%%%%%% préambule, type de document
+\documentclass[12pt,a5paper,twoside]{article}%
+
+%%%%%%% taille de l'ouvrage
+\usepackage[%
+			left = 12 mm,% marge interne
+			right = 12 mm,% marge externe
+			top = 15 mm,% marge haute
+			bottom = 15 mm,% marge bas
+			]{geometry}% pour les formats
+
+\usepackage{fontspec}
+\usepackage[autocompile]{gregoriotex}
+\usepackage{graphicx}
+\usepackage{libertine}
+
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[LE,RO]{\thepage}% numéro de page
+\fancyfoot[LO,RE]{06/04/24}% indiquer la date de la messe
+\renewcommand{\headrulewidth}{0 pt}% filet de l'en-tête
+\addtolength{\headsep}{0em}% espace supplémentaire entre le filet et le texte de page
+\renewcommand{\footrulewidth}{0pt}% filet en bas de page
+
+\usepackage{xcolor}
+\definecolor{gregoriocolor}{cmyk}{0,0,0,1}% pour avoir du noir uniquement
+
+\usepackage[francais]{babel}
+
+\catcode`: \active
+\protected\def:{\,\string:}
+\catcode`; \active
+\protected\def;{\,\string;}
+\catcode`! \active
+\protected\def!{\,\string!}
+\catcode`? \active
+\protected\def?{\,\string?}
+
+\begin{document}
+
+% changer ici le numéro de l'ordinaire
+\def\OrdinaireNum{I}
+
+\def\GreStar{\textcolor{gregoriocolor}{*}}
+\def\GreDagger{\textcolor{gregoriocolor}{†}}
+\grechangestyle{firstword}{\sc}
+\grechangestyle{annotation}{\sc}
+\grechangestaffsize{16}
+\newcommand\traduction[1]{\textit{#1}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsubsection*{Alléluia de la vigile pascale (GR 191)}
+\gregorioscore{gabc/AL-ConfiteminiDomino}
+
+\medskip
+
+  \traduction{Acclamez le Seigneur, car il est bon:
+  car éternelle est sa miséricorde.}
+
+\subsubsection*{Introït (GR 216)}
+\gregorioscore{gabc/IN-QuasiModo}
+
+\medskip
+
+	\traduction{Comme des enfants nouveaux-nés, alléluia,
+  en vrais spirituels, soyez avides de lait pur.
+  \Vbar~Tressaillez d’allégresse pour Dieu, notre secours.}
+
+\subsubsection*{Aspersion (GR 708)}
+\gregorioscore{gabc/AN-VidiAquam}
+
+\medskip
+
+  \traduction{J'ai vu l’eau sortir du temple, du côté droit,
+  alléluia: et tous ceux à qui cette eau est parvenue ont été
+  sauvés, et ils diront: alléluia, alléluia. \Vbar~Acclamez le
+  Seigneur, car il est bon: car éternelle est sa miséricorde.}
+
+\subsubsection*{Kyrie \OrdinaireNum\ (GR 710)}
+\gregorioscore{gabc/KY-\OrdinaireNum}
+
+\subsubsection*{Gloria \OrdinaireNum\ (GR 712)}
+\gregorioscore{gabc/GL-\OrdinaireNum}
+
+\subsubsection*{Séquence (GR 198)}
+\gregorioscore{gabc/SE-VictimaePaschali}
+
+\medskip
+
+  \traduction{À la victime pascale, chrétiens, offrez
+  le sacrifice de louange. L’agneau a racheté les brebis:
+  le Christ innocent a réconcilié les pécheurs avec le Père.
+  La mort et la vie s’affrontèrent en un duel prodigieux.
+  Le Maître de la vie mourut: vivant, il règne. Dis-nous,
+  Marie Madeleine, qu’as-tu vu en chemin? J’ai vu le sépulcre
+  du Christ vivant, j’ai vu la gloire du Ressuscité. J’ai vu
+  les anges ses témoins, le suaire et les vêtements. Le Christ,
+  mon espérance, est ressuscité, il vous précédera en Galilée.
+  Nous le savons: le Christ est vraiment ressuscité des morts.
+  Roi victorieux, prends-nous tous en pitié! Alléluia!}
+
+\subsubsection*{Alléluia (GR 217)}
+\gregorioscore{gabc/AL-PostDies}
+
+\medskip
+
+	\traduction{Après huit jours, alors que les portes étaient
+  fermées, Jésus se tint au milieu de ses disciples et il dit:
+  Paix à vous.}
+
+\subsubsection*{Credo III (GR 774)}
+\gregorioscore{gabc/CR-III-Alt}
+
+\subsubsection*{Prière universelle}
+  \gabcsnippet{(c4)
+    Ký(ij)ri(h)e(h) e(g)lé(h)i(i)son.(i) (::)
+  }
+
+\subsubsection*{Sanctus \OrdinaireNum\ (GR 714)}
+\gregorioscore{gabc/SA-\OrdinaireNum}
+
+\subsubsection*{Pater (GR 812)}
+\gregorioscore{gabc/VA-Pater-A}
+
+\subsubsection*{Agnus Dei \OrdinaireNum\ (GR 714)}
+\gregorioscore{gabc/AG-\OrdinaireNum}
+
+\subsubsection*{Communion (GR 218)}
+\gregorioscore{gabc/CO-MitteManum}
+
+\medskip
+
+	\traduction{Avance ta main et reconnais les places des clous,
+  alléluia, et ne sois plus incrédule, mais croyant.
+  \Vbar~Acclamez le Seigneur, car il est bon: car éternelle est sa
+  miséricorde. \Vbar~Qu’Israël dise maintenant qu’il est bon:
+  qu’éternelle est sa  miséricorde.}
+
+\subsubsection*{Sortie (CS 67)}
+\gregorioscore{gabc/VA-AlleluiaLapis}
+
+\medskip
+
+	\traduction{Alléluia, la pierre a été roulée, alléluia, de l'entrée
+  du tombeau, alléluia, alléluia. 2.~Alléluia, femme, qui cherches-tu?
+  Alléluia, le vivant parmi les morts, alléluia, alléluia.
+  3.~Alléluia, ne pleure pas, Marie, alléluia: le Seigneur est
+  ressuscité, alléluia, alléluia.}
+
+\subsubsection*{Bonus (CS 63)}
+\gregorioscore{gabc/RE-ChristusResurgens}
+
+\medskip
+
+  \traduction{Ressuscité d'entre les morts, le Christ ne meurt plus:
+  la mort n'aura désormais plus d'empire sur lui. Car en mourant au
+  péché, il est mort une fois; mais en vivant, il vit pour Dieu,
+  alléluia. \Vbar~Que les Juifs disent maintenant comment il se fait
+  que les soldats qui gardaient le sépulcre aient perdu le roi.
+  Pourquoi n'ont-ils pas gardé le tombeau, qui était scellé d'une
+  pierre? Qu'ils rendent son corps enseveli, ou qu'ils l'adorent
+  avec nous, ressuscité, en disant: alléluia.}
+
+\end{document}
