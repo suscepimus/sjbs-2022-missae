@@ -4,7 +4,7 @@
 
 %%%%%%% taille de l'ouvrage
 \usepackage[%
-			margin= 7 mm% marges, option toutes égales
+			margin= 6 mm% marges, option toutes égales
 			]{geometry}% pour les formats
 
 \usepackage{fontspec}
@@ -16,6 +16,15 @@
 
 \usepackage[francais]{babel}
 
+% pour composer avec tout le texte à imprimer :
+% indentation réduite
+\setlength\parindent{1ex}
+% augmenter la difficulté à mettre des césures
+\lefthyphenmin=29
+\righthyphenmin=29
+% étirer les lignes plutôt que de couper
+\sloppy
+
 \begin{document}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -24,7 +33,7 @@
 \def\GreDagger{\textcolor{gregoriocolor}{†}}
 \grechangestyle{firstword}{\sc}
 \grechangestyle{annotation}{\sc}
-\grechangestaffsize{13}
+\grechangestaffsize{12}
 \newcommand\traduction[1]{{\small\it #1}}
 \def\separateur{\vspace{1em plus 1em minus 1em}\centerline{\rule{5em}{0.3pt}}\vspace{1em plus 1em minus 1em}}
 \grechangedim{baselineskip}{40pt}{scalable}
@@ -38,10 +47,10 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 % changer ici le numéro de l'ordinaire
-\def\OrdinaireNum{}
+\def\OrdinaireNum{I}
 
 % titre du dimanche
-\section*{}
+\section*{II\textsuperscript{e} dimanche de Pâques}
 % \textsuperscript{e}
 % dimanche en carême
 % dimanche du temps ordinaire
@@ -52,11 +61,47 @@
 
 
 \subsubsection*{Introït}
-\gregorioscore{gabc/IN-}
+% \gregorioscore{gabc/IN-QuasiModo-Sans}
 
-	\traduction{}
+Quasi modo géniti infántes,
+allelúia:
+rationábiles,
+sine dolo
+lac concupíscite,
+allelúia,
+allelúia,
+allelúia.
+\Vbar~Exsultáte Deo adiutóri nostro:
+iubiláte Deo Iacob.
 
-	\separateur
+	\traduction{Comme des enfants nouveaux-nés, alléluia,
+  en vrais spirituels, soyez avides de lait pur.
+  \Vbar~Tressaillez d’allégresse pour Dieu, notre secours.}
+
+	% \separateur
+
+\subsubsection*{Aspersion}
+% \gregorioscore{gabc/AN-VidiAquam-Sans}
+
+Vidi aquam
+egrediéntem de templo,
+a látere dextro,
+allelúia:
+et omnes, ad quos pervénit
+aqua ista,
+salvi facti sunt,
+et dicent,
+allelúia,
+allelúia.
+\Vbar~Confitémini Dómino quóniam bonus:
+quóniam in sǽculum misericórdia eius.
+
+  \traduction{J'ai vu l’eau sortir du temple, du côté droit,
+  alléluia: et tous ceux à qui cette eau est parvenue ont été
+  sauvés, et ils diront: alléluia, alléluia. \Vbar~Acclamez le
+  Seigneur, car il est bon: car éternelle est sa miséricorde.}
+
+\separateur
 
 \gregorioscore{gabc/KY-\OrdinaireNum}
 
@@ -64,35 +109,113 @@
 
 \gregorioscore{gabc/GL-\OrdinaireNum}
 
-	\separateur
+	% \separateur
 
-\subsubsection*{Psaume xxx} % changer le numéro
+\subsubsection*{Psaume 117} % changer le numéro
 
-\textbf{\Rbar\ } % refrain du psaume
+\textbf{\Rbar\ Alléluia, alléluia.} % refrain du psaume
 
 \vspace{1ex plus 1ex minus 1ex}
 
-% \noindent Lumière des cœurs droits, il s’est lev\underline{é} dans les ténèbres,\\
-% homme de justice, de tendr\underline{e}sse et de pitié.\\
-% \textbf{L’homme de bien a piti\underline{é}, il partage;}\\
-% \textbf{il mène ses aff\underline{a}ires avec droiture.}
+\noindent Oui, que le d\underline{i}se Israël:\\
+Étern\underline{e}l est son amour!\\
+\textbf{Que le dise la mais\underline{o}n d’Aaron:}\\
+\textbf{Étern\underline{e}l est son amour!}\\
+Qu’ils le disent, ceux qui cr\underline{a}ignent le Seigneur:\\
+Étern\underline{e}l est son amour!
 
-	\separateur
+\noindent \textbf{Le bras du Seigne\underline{u}r se lève,}\\
+\textbf{le bras du Seigne\underline{u}r est fort!}\\
+Non, je ne mourrai p\underline{a}s, je vivrai\\
+pour annoncer les acti\underline{o}ns du Seigneur.\\
+\textbf{Il m’a frappé, le Seigne\underline{u}r, il m’a frappé,}\\
+\textbf{mais sans me livr\underline{e}r à la mort.}
 
-\gregorioscore{gabc/AL-}
+\noindent La pierre qu’ont rejet\underline{é}e les bâtisseurs\\
+est deven\underline{u}e la pierre d’angle:\\
+\textbf{c’est là l’œ\underline{u}vre du Seigneur,}\\
+\textbf{la merv\underline{e}ille devant nos yeux.}\\
+Voici le jour que f\underline{i}t le Seigneur,\\
+qu’il soit pour nous jour de f\underline{ê}te et de joie!
 
-	\traduction{}
+	% \separateur
+
+\subsubsection*{Séquence pascale}
+% \gregorioscore{gabc/SE-VictimaePaschali}
+
+Víctimæ pascháli laudes
+ímmolent Christiáni.
+Agnus redémit oves:
+Christus ín\-no\-cens Patri
+reconciliávit peccatóres.
+Mors et vita du\-él\-lo
+conflixére mirándo:
+dux vitæ mórtuus, regnat vivus.
+Dic nobis María,
+quid vidísti in via?
+Se\-púl\-crum Christi vivéntis,
+et glóriam vidi resurgéntis:
+Angélicos testes,
+sudárium, et ves\-tes.
+Surréxit Christus spes mea:
+præcédet suos in Galilǽam.
+Scimus Christum surrexísse
+a mórtuis vere:
+tu nobis, victor Rex,
+miserére.
+Allelúia.
+
+
+  \traduction{À la victime pascale, chrétiens, offrez
+  le sacrifice de louange. L’agneau a racheté les brebis:
+  le Christ innocent a réconcilié les pécheurs avec le Père.
+  La mort et la vie s’affrontèrent en un duel prodigieux.
+  Le Maître de la vie mourut: vivant, il règne. Dis-nous,
+  Marie Madeleine, qu’as-tu vu en chemin? J’ai vu le sépulcre
+  du Christ vivant, j’ai vu la gloire du Ressuscité. J’ai vu
+  les anges ses témoins, le suaire et les vêtements. Le Christ,
+  mon espérance, est ressuscité, il vous précédera en Galilée.
+  Nous le savons: le Christ est vraiment ressuscité des morts.
+  Roi victorieux, prends-nous tous en pitié! Alléluia!}
+
+% \separateur
+\subsubsection*{Alléluia}
+% \gregorioscore{gabc/AL-PostDies-Sans}
+
+Post dies octo,
+iánuis clausis,
+stetit Iesus
+in médio
+discipulórum suórum,
+et dixit:
+Pax vobis.
+
+	\traduction{Après huit jours, alors que les portes étaient
+  fermées, Jésus se tint au milieu de ses disciples et il dit:
+  Paix à vous.}
 
 	\separateur
 
 \gregorioscore{gabc/CR-III-Alt}
 
-	% \separateur
+\subsubsection*{Prière pour les vocations}
+Seigneur, nous croyons que Tu appelles tout homme à aimer et à servir ses frères et sœurs.
 
-% \subsubsection*{Offertoire}
-% \gregorioscore{gabc/}
+Tu appelles les croyants à chercher les chemins de l’amour que Tu nous offres.
 
-% 	\traduction{}
+Tu demandes aux Chrétiens d’annoncer l’É\-van\-gile en suivant les pas de Jésus, en cherchant la sainteté.
+
+Nous t’en prions:
+Donne à Ton Église, au diocèse de Paris en particulier,
+la joie de voir naître et grandir de nouvelles vocations de prê\-tres par amour pour Toi et pour tous ceux que Tu aimes.
+
+Que les familles, les paroisses et tous les groupes chrétiens soient des lieux où s’é\-pa\-nouis\-sent toutes les vocations: dans la vie laïque, dans le mariage ou dans le célibat, dans la vie consacrée et la vie religieuse,
+dans les ministères de prêtre et de diacre.
+
+Que chacun éprouve la joie de se savoir aimé, infiniment aimé de Toi, au point de désirer met\-tre sa vie au service de Ton amour.
+
+Nous Te le demandons à Toi qui vis et règnes pour les siècles des siècles. Amen!
+
 
 	\separateur
 
@@ -106,18 +229,60 @@
 
 \gregorioscore{gabc/AG-\OrdinaireNum}
 
-	\separateur
+	% \separateur
 
 \subsubsection*{Communion}
-\gregorioscore{gabc/CO-}
+% \gregorioscore{gabc/CO-MitteManum-Sans}
 
-	\traduction{}
+Mitte
+manum tuam,
+et cognósce loca clavórum,
+allelúia:
+et noli esse incrédulus,
+sed fidélis,
+allelúia,
+allelúia.
+\Vbar~Confitémini Dómino, quóniam bonus:
+quóniam in sǽculum
+misericórdia eius.
+\Vbar~Dicat nunc Israel, quóniam bonus:
+quóniam in sǽculum
+misericórdia eius.
 
-	\separateur
+	\traduction{Avance ta main et reconnais les places des clous,
+  alléluia, et ne sois plus incrédule, mais croyant.
+  \Vbar~Acclamez le Seigneur, car il est bon: car éternelle est sa
+  miséricorde. \Vbar~Qu’Israël dise maintenant qu’il est bon:
+  qu’éternelle est sa  miséricorde.}
+
+	% \separateur
 
 \subsubsection*{Sortie}
-\gregorioscore{gabc/}
+% \gregorioscore{gabc/VA-AlleluiaLapis}
 
-	\traduction{}
+1. Allelúia,
+lapis revolútus est, allelúia,
+ab óstio monuménti,
+allelúia, allelúia.
+2. Allelúia,
+quem quǽris múlier? allelúia,
+vivéntem cum mórtuis,
+allelúia, allelúia.
+3. Allelúia,
+noli flere, María, allelúia :
+resurréxit Dóminus,
+allelúia, allelúia.
+
+	\traduction{1. Alléluia, la pierre a été roulée, alléluia, de l'entrée
+  du tombeau, alléluia, alléluia. 2.~Alléluia, femme, qui cherches-tu?
+  Alléluia, le vivant parmi les morts, alléluia, alléluia.
+  3.~Alléluia, ne pleure pas, Marie, alléluia: le Seigneur est
+  ressuscité, alléluia, alléluia.}
+
+\separateur
+
+\vfill
+
+Prochaine messe grégorienne: samedi 15 juin à 18h45.
 
 \end{document}
