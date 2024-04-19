@@ -1,0 +1,381 @@
+% !TEX TS-program = LuaLaTex+se
+%%%%%%% préambule, type de document
+\documentclass[12pt,a5paper,twoside]{article}%
+
+%%%%%%% taille de l’ouvrage
+\usepackage[%
+			left = 12 mm,% marge interne
+			right = 12 mm,% marge externe
+			top = 15 mm,% marge haute
+			bottom = 15 mm,% marge bas
+			]{geometry}% pour les formats
+
+\usepackage{fontspec}
+\usepackage[autocompile]{gregoriotex}
+\usepackage{graphicx}
+\usepackage{libertine}
+
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[LE,RO]{\thepage}% numéro de page
+\fancyfoot[LO,RE]{15/06/24}% indiquer la date de la messe
+\renewcommand{\headrulewidth}{0 pt}% filet de l’en-tête
+\addtolength{\headsep}{0em}% espace supplémentaire entre le filet et le texte de page
+\renewcommand{\footrulewidth}{0pt}% filet en bas de page
+
+\usepackage{xcolor}
+\definecolor{gregoriocolor}{cmyk}{0,0,0,1}% pour avoir du noir uniquement
+
+% \usepackage[francais]{babel}
+
+\catcode`: \active
+\protected\def:{\,\string:}
+\catcode`; \active
+\protected\def;{\,\string;}
+\catcode`! \active
+\protected\def!{\,\string!}
+\catcode`? \active
+\protected\def?{\,\string?}
+
+\begin{document}
+
+% changer ici le numéro de l’ordinaire
+\def\OrdinaireNum{XI}
+
+\def\GreStar{\textcolor{gregoriocolor}{*}}
+\def\GreDagger{\textcolor{gregoriocolor}{†}}
+\grechangestyle{firstword}{\sc}
+\grechangestyle{annotation}{\sc}
+% \grechangestaffsize{16}
+\newcommand\traduction[1]{\textit{#1}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsection*{Messe du 15 juin}
+
+\subsubsection*{Introït (GR 291)}
+\gregorioscore{gabc/IN-ExaudiDomine}
+
+	\medskip
+
+	\traduction{Exaucez, Seigneur, ma voix
+	qui a lancé vers vous son appel:
+	soyez mon secours,
+	ne m’abandonnez pas,
+	et ne me regardez pas avec dédain,
+	Dieu, mon sauveur.
+	\Vbar~Le Seigneur est la lumière qui m’inonde, et mon salut,
+	qui craindrai-je?}
+
+\subsubsection*{Kyrie \OrdinaireNum\ B (GR 748)}
+\gregorioscore{gabc/KY-\OrdinaireNum-B}
+
+\subsubsection*{Gloria \OrdinaireNum\ (GR 749)}
+\gregorioscore{gabc/GL-\OrdinaireNum}
+
+\subsubsection*{Alléluia (GR 292)}
+\gregorioscore{gabc/AL-DomineInVirtute}
+
+	\medskip
+
+	\traduction{Seigneur, en votre force le roi se réjouira:
+	et en raison de votre salut, il tressaillira d’allégresse, intensément.}
+
+\subsubsection*{Credo I (GR 769)}
+\gregorioscore{gabc/CR-I}
+
+\subsubsection*{Prière universelle}
+  \gabcsnippet{(c4)
+    Ký(ij)ri(h)e(h) e(g)lé(h)i(i)son.(i) (::)
+  }
+
+\subsubsection*{Sanctus \OrdinaireNum\ (GR 750)}
+\gregorioscore{gabc/SA-\OrdinaireNum}
+
+\subsubsection*{Pater (GR 812)}
+\gregorioscore{gabc/VA-Pater-A}
+
+\subsubsection*{Agnus Dei \OrdinaireNum\ (GR 751)}
+\gregorioscore{gabc/AG-\OrdinaireNum}
+
+\subsubsection*{Communion (GR 294)}
+\gregorioscore{gabc/CO-UnamPetii}
+
+	\medskip
+
+	\traduction{J’ai demandé une seule chose au Seigneur,
+	c’est elle que je rechercherai:
+	habiter dans la maison du Seigneur
+	tous les jours de ma vie.
+	\Vbar~Le Seigneur est la lumière qui m’inonde, et mon salut, qui craindrai-je ?
+	\Vbar~Soyez mon secours, ne m’abandonnez pas, et ne me regardez pas avec dédain, Dieu, mon sauveur.}
+
+\subsubsection*{Sortie}
+\gregorioscore{gabc/AN-SalveRegina-Sim}
+
+	\medskip
+
+	\traduction{Salut, reine, mère de la miséricorde,
+	vie, douceur,
+	espérance des hommes, salut!
+	Enfants d’Ève, nous crions vers toi dans notre exil.
+	Vers toi, nous soupirons parmi les cris et les pleurs
+	de cette vallée de larmes.
+	Ô toi, notre avocate,
+	tourne vers nous ton regard plein de bonté.
+	Et à l’issue de cet exil,
+	montre-nous Jésus,
+	le fruit béni de tes entrailles.
+	Ô clémente, ô bonne, ô douce Vierge Marie.}
+
+
+\subsection*{Bonus}
+
+\subsubsection*{Répons marial}
+\gregorioscore{gabc/RE-BeatamMeDicent}
+
+	\medskip
+
+	\traduction{Toutes les générations me diront bienheureuse,
+	car le Seigneur a fait pour moi de grandes choses,
+	car il est puissant: et saint est son nom.
+	\Vbar~Et sa miséricorde s’étend d’âge en âge
+	sur ceux qui le craignent.}
+
+\subsubsection*{Introït de l’Ascension (GR 235)}
+\gregorioscore{gabc/In-ViriGalilaei}
+
+	\medskip
+
+	\traduction{Hommes de Galilée,
+	pourquoi regardez-vous avec étonnement vers le ciel?
+	Comme vous avez vu Jésus monter au ciel,  c’est ainsi qu’il reviendra.
+	\Vbar~Toutes nations, battez des mains:
+	jubilez pour Dieu en un chant d’allégresse!}
+
+\subsubsection*{Offertoire de l’Ascension (GR 237)}
+\gregorioscore{gabc/OF-AscenditDeus}
+
+	\medskip
+
+	\traduction{Il s’est élevé, Dieu, dans l’allégresse:
+	le Seigneur, au son de la trompette.}
+
+\subsubsection*{Introït de la Pentecôte (GR 252)}
+\gregorioscore{gabc/In-SpiritusDomini}
+
+	\medskip
+
+	\traduction{L’Esprit du Seigneur a rempli l’univers, alléluia,
+	et lui qui contient toutes choses,
+	a la science de la Parole.
+	\Vbar~Que Dieu se lève, et que ses ennemis soient dispersés:
+	et qu’ils fuient devant sa face, ceux qui le haïssent.}
+
+\subsubsection*{Séquence de la Pentecôte (GR 253)}
+\gregorioscore{gabc/SE-VeniSancteSpiritus}
+
+	\medskip
+
+	\traduction{1.~Viens, Esprit Saint,
+	et du haut du ciel envoie
+	un rayon de ta lumière.
+	2.~Viens, ô père des pauvres,
+	viens, dispensateur des dons,
+	viens lumière des cœurs.
+	3.~Consolateur souverain,
+	hôte bienfaisant de l’âme,
+	douce fraîcheur.
+	4.~Repos dans le labeur,
+	rafraichissement dans la fièvre,
+	réconfort dans les larmes.
+	5.~Ô lumière bienheureuse,
+	remplis l’intimité
+	du cœur de tes fidèles.
+	6.~Sans ta puissance divine,
+	il n’est rien en aucun homme
+	rien qui ne soit pas coupable.
+	7.~Lave ce qui est souillé,
+	arrose ce qui est aride,
+	guéris ce qui est blessé.
+	8.~Assouplis ce qui est raide,
+	réchauffe ce qui est froid,
+	redresse ce qui est déviant.
+	9.~À tes fidèles
+	qui en toi se confient,
+	donne tes sept dons sacrés.
+	10.~Donne la récompense de la vertu,
+	donne une mort qui ouvre sur le salut,
+	donne la joie éternelle.}
+
+\subsubsection*{Introït de la Trinité (GR 371)}
+\gregorioscore{gabc/IN-BenedictaSit}
+
+	\medskip
+
+	\traduction{Bénie soit la sainte Trinité
+	et son indivisible Unité,
+	rendons-lui grâce
+	car elle nous a montré sa miséricorde.
+	\Vbar~Seigneur, notre Seigneur,
+	qu’il est admirable votre nom, sur la terre entière!}
+
+\subsubsection*{Graduel (hymne) de la Trinité (GR 372)}
+\gregorioscore{gabc/HF-BenedictusEs}
+
+	\medskip
+
+	\traduction{Béni sois-tu, Seigneur, Dieu de nos pères:
+	à toi, louange et gloire éternellement!
+	2.~Béni soit le nom très saint de ta gloire…
+	3.~Béni sois-tu dans ton saint temple de gloire…
+	4.~Béni sois-tu sur le trône de ton règne…
+	5.~Béni sois-tu, sur le sceptre de ta divinité…
+	6.~Béni sois-tu, toi qui sièges au-dessus des Kéroubim, sondant les abîmes…
+	7.~Béni sois-tu, toi qui marches sur les ailes des vents, et surles ondes de la mer…
+	8.~Que tous tes Anges et tes Saints te louent…
+	9.~Que te bénissent les cieux, la terre, la mer, et tous leurs habitants…
+	10.~Gloire au Père, et au Fils, et au Saint-Esprit…
+	11.~Comme il était au commencement, maintenant, et toujours, et pour les siècles des siècles. Amen…
+	12.Béni sois-tu, Seigneur, Dieu de nos pères…}
+
+\subsubsection*{Alléluia de la Fête-Dieu (GR 378)}
+\gregorioscore{gabc/AL-CaroMea}
+
+	\medskip
+
+	\traduction{Ma chair est vraiment une nourriture
+	et mon sang vraiment une boisson: celui qui mange ma chair
+	et boit mon sang
+	demeure en moi, et moi en lui.}
+
+\subsubsection*{Séquence de la Fête-Dieu (GR 379)}
+\gregorioscore{gabc/SE-LaudaSion}
+
+	\medskip
+
+	\traduction{1.~Sion, célèbre ton Sauveur,
+	chante ton chef et ton pasteur
+	par des hymnes et des chants.
+	2.~Tant que tu peux, tu dois oser,
+	car il dépasse tes louanges
+	tu ne peux trop le louer.
+	3.~Le pain vivant, le pain de vie,
+	il est aujourd’hui proposé
+	comme objet de te louanges.
+	4.~Au repas sacré de la Cène
+	Il est bien vrai qu’il fut donné
+	au groupe des douze frères.
+	5.~Louons-le à voix pleine et forte,
+	que soit joyeuse et rayonnante
+	l’allégresse de nos coeurs!
+	6.~C’est en effet la journée solennelle
+	où nous fêtons de ce banquet divin
+	la première institution.
+	7.~À ce banquet du nouveau Roi,
+	la Pâque de la Loi nouvelle
+	met fin à la Pâque ancienne.
+	8.~L’ordre ancien le cède au nouveau,
+	la réalité chasse l’ombre
+	et la lumière la nuit.
+	9.~Ce que le Christ fit à la Cène,
+	il ordona de le faire
+	en mémoire de lui.
+	10.~Instruits par son précepte saint,
+	nous consacrons le pain, le vin,
+	en victime de salut.
+	11.~C’est un dogme pour les chrétiens
+	que le pain se change en son corps,
+	et le vin en son sang.
+	12.~Ce qu’on ne perçoit pas, ce qu’on ne voit pas,
+	notre foi ose l’affirmer,
+	hors des lois de la nature.
+	13.~L’une et l’autre de ces espèces sont là
+	simplement comme des signes et non comme des réalités,
+	car elles cachent de magnifiques réalités.
+	14.~Sa chair est une nourriture, son sang est une boisson,
+	mais le Christ tout entier demeure
+	sous chacune des espèces.
+	15.~On le reçoit sans le briser,
+	le rompre ni le diviser;
+	il est reçu tout entier.
+	16.~Qu’un seul ou mille communient,
+	ceux-ci reçoivent autant que celui-là,
+	on s’en nourrit sans le détruire.
+	17.~Bons et mauvais le reçoivent,
+	mais pour un sort bien différent,
+	pour la vie ou pour la mort.
+	18.~Mort des pécheurs, vie pour les jutes;
+	vois: ils prennent pareillement;
+	quel résultat différent!
+	19.~Enfin, si l’on divise les espèces,
+	n’hésite pas, mais souviens-toi
+	qu’il est présent dans un fragment
+	aussi bien que dans le tout.
+	20.~La réalité profonde n’est pas divisée,
+	le signe seul est partagé;
+	de celui qui est signifié
+	ni la taille ni l’état ne sont en rien diminués.
+	21.~Voici le pain des anges,
+	devenu la nourriture des pèlerins;
+	c’est le vrai pain des enfants
+	qu’il ne faut pas jeter aux chiens.
+	22.~D’avance il fut annoncé
+	par Isaac en sacrifice,
+	par l’agneau pascal immolé
+	par la manne donnée à nos pères.
+	23.~Ô bon Pasteur, pain véritable,
+	ô Jésus, aie pitié de nous,
+	nourris-nous et protège-nous,
+	fais-nous voir les biens éternels
+	dans la terre des vivants.
+	24.~Toi qui sais tout et qui peux tout
+	toi qui nous nourris en cette vie mortelle,
+	fais de nous, là-haut, tes convives,
+	rends-nous cohéritiers
+	et compagnons des saints de la cité céleste.}
+
+\subsubsection*{Communion de la Fête-Dieu (GR 383)}
+\gregorioscore{gabc/CO-QuiManducat}
+
+	\medskip
+
+	\traduction{Celui qui mange ma chair
+	et boit mon sang
+	demeure en moi, et moi en lui, dit le Seigneur.}
+
+\subsubsection*{Antienne eucharistique (CS 23)}
+\gregorioscore{gabc/AN-VenitePopuli}
+
+	\medskip
+
+	\traduction{Venez, vous tous qui appartenez au Peuple de Dieu!
+	Approchez-vous des Mystères saints et immortels et accomplissez l’action sainte!
+	Approchez-vous dans la crainte et la foi!
+	En présentant des mains pures, mettons en commun l’offrande de notre repentir:
+	car pour nous, l’Agneau de Dieu s’est présenté au Père en sacrifice;
+	adorons-le, lui seul, et rendons-lui gloire
+	avec les anges en criant: alléluia!}
+
+\subsubsection*{Offertoire du Sacré-Cœur (GR 386)}
+\gregorioscore{gabc/OF-ImproperiumExspectavit}
+
+	\medskip
+
+	\traduction{Mon cœur a été dans l’attente de l’humiliation,
+	et de la misère:
+	et avec endurance j’ai attendu quelqu’un pour partager ma tristesse,
+	et il ne s’est trouvé personne;
+	j’ai cherché quelqu’un pour me consoler,
+	et je n’ai trouvé personne.}
+
+\subsubsection*{Communion du Sacré-Cœur (GR 387)}
+\gregorioscore{gabc/CO-DicoVobis}
+
+	\medskip
+
+	\traduction{Je vous le dis, il y a de la joie chez les anges de Dieu
+	pour un seul pécheur qui fait pénitence.}
+
+\end{document}
