@@ -4,7 +4,7 @@
 
 %%%%%%% taille de l'ouvrage
 \usepackage[%
-			margin= 7 mm% marges, option toutes égales
+			margin= 6 mm% marges, option toutes égales
 			]{geometry}% pour les formats
 
 \usepackage{fontspec}
@@ -15,6 +15,15 @@
 \definecolor{gregoriocolor}{cmyk}{0,0,0,1}% pour avoir du noir uniquement
 
 \usepackage[francais]{babel}
+
+% pour composer avec tout le texte à imprimer :
+% indentation réduite
+\setlength\parindent{1ex}
+% augmenter la difficulté à mettre des césures
+\lefthyphenmin=29
+\righthyphenmin=29
+% étirer les lignes plutôt que de couper
+\sloppy
 
 \begin{document}
 
@@ -38,10 +47,10 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 % changer ici le numéro de l'ordinaire
-\def\OrdinaireNum{}
+\def\OrdinaireNum{XI}
 
 % titre du dimanche
-\section*{}
+\section*{XI\textsuperscript{e} dimanche du TO}
 % \textsuperscript{e}
 % dimanche en carême
 % dimanche du temps ordinaire
@@ -52,25 +61,52 @@
 
 
 \subsubsection*{Introït}
-\gregorioscore{gabc/IN-}
+\gregorioscore{gabc/IN-ExaudiDomine-Sans}
 
-	\traduction{}
+\smallskip
+
+Dóminus illuminátio mea,
+et salus mea: quem timébo?
+
+	\traduction{Exaucez, Seigneur, ma voix
+	qui a lancé vers vous son appel:
+	soyez mon secours,
+	ne m’abandonnez pas,
+	et ne me regardez pas avec dédain,
+	Dieu, mon sauveur.
+	\Vbar~Le Seigneur est la lumière qui m’inonde, et mon salut,
+	qui craindrai-je?}
 
 	\separateur
 
-\gregorioscore{gabc/KY-\OrdinaireNum}
+\gregorioscore{gabc/KY-\OrdinaireNum-B}
 
 	\separateur
 
 \gregorioscore{gabc/GL-\OrdinaireNum}
 
-	\separateur
+	% \separateur
 
-\subsubsection*{Psaume xxx} % changer le numéro
+\subsubsection*{Psaume 91} % changer le numéro
 
-\textbf{\Rbar\ } % refrain du psaume
+\textbf{\Rbar\ Il est bon, Seigneur, de te rendre grâce!} % refrain du psaume
 
 \vspace{1ex plus 1ex minus 1ex}
+
+\noindent Qu’il est bon de rendre gr\underline{â}ce au Seigneur,\\
+de chanter pour ton n\underline{o}m, Dieu Très-Haut,\\
+\textbf{d’annoncer dès le mat\underline{i}n ton amour,}\\
+\textbf{ta fidélit\underline{é}, au long des nuits.}
+
+\noindent Le juste grandir\underline{a} comme un palmier,\\
+il poussera comme un c\underline{è}dre du Liban;\\
+\textbf{planté dans les parv\underline{i}s du Seigneur,}\\
+\textbf{il grandira dans la mais\underline{o}n de notre Dieu.}
+
+\noindent Vieillissant, il fructif\underline{i}e encore,\\
+il garde sa s\underline{è}ve et sa verdeur\\
+\textbf{pour annoncer: «Le Seigne\underline{u}r est droit!}\\
+\textbf{Pas de ruse en Die\underline{u}, mon rocher!»}
 
 % \noindent Lumière des cœurs droits, il s’est lev\underline{é} dans les ténèbres,\\
 % homme de justice, de tendr\underline{e}sse et de pitié.\\
@@ -79,13 +115,24 @@
 
 	\separateur
 
-\gregorioscore{gabc/AL-}
+\gregorioscore{gabc/AL-DomineInVirtute-Sans}
 
-	\traduction{}
+Dómine,
+in virtúte tua
+lætá
+bitur rex:
+et
+ super
+salutáre tuum
+exsultábit
+veheménter.
+
+	\traduction{Seigneur, en votre force le roi se réjouira:
+	et en raison de votre salut, il tressaillira d’allégresse, intensément.}
 
 	\separateur
 
-\gregorioscore{gabc/CR-III-Alt}
+\gregorioscore{gabc/CR-I}
 
 	% \separateur
 
@@ -106,18 +153,44 @@
 
 \gregorioscore{gabc/AG-\OrdinaireNum}
 
-	\separateur
+	% \separateur
 
 \subsubsection*{Communion}
-\gregorioscore{gabc/CO-}
+\gregorioscore{gabc/CO-UnamPetii-Sans}
 
-	\traduction{}
+\smallskip
 
-	\separateur
+\Vbar~Dóminus illuminátio mea,
+et salus mea, quem timébo?
+\Vbar~Adiútor meus esto,
+ne derelínquas me,
+neque despícias me, Deus salutáris meus.
+
+	\traduction{J’ai demandé une seule chose au Seigneur,
+	c’est elle que je rechercherai:
+	habiter dans la maison du Seigneur
+	tous les jours de ma vie.
+	\Vbar~Le Seigneur est la lumière qui m’inonde, et mon salut, qui craindrai-je ?
+	\Vbar~Soyez mon secours, ne m’abandonnez pas, et ne me regardez pas avec dédain, Dieu, mon sauveur.}
+
+	% \separateur
 
 \subsubsection*{Sortie}
-\gregorioscore{gabc/}
+\gregorioscore{gabc/AN-SalveRegina-Sim}
 
-	\traduction{}
+\smallskip
+
+	\traduction{Salut, reine, mère de la miséricorde,
+	vie, douceur,
+	espérance des hommes, salut!
+	Enfants d’Ève, nous crions vers toi dans notre exil.
+	Vers toi, nous soupirons parmi les cris et les pleurs
+	de cette vallée de larmes.
+	Ô toi, notre avocate,
+	tourne vers nous ton regard plein de bonté.
+	Et à l’issue de cet exil,
+	montre-nous Jésus,
+	le fruit béni de tes entrailles.
+	Ô clémente, ô bonne, ô douce Vierge Marie.}
 
 \end{document}
