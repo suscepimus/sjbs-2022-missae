@@ -15,6 +15,9 @@ messe:
 	cp modeles/pieces.tex $(INPUT)/$(INPUT)-pieces.tex
 	cp modeles/programme.tex $(INPUT)/$(INPUT)-programme.tex
 
+check:
+	python3 checkSyllabation.py -o syllabation_erreurs.log ./gabc
+
 clean:
 	rm *.aux *.gaux *.log gabc/*.glog gabc/*.gtex
 
