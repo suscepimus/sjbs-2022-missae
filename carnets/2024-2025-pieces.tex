@@ -1,0 +1,375 @@
+% !TEX TS-program = LuaLaTex+se
+%%%%%%% préambule, type de document
+\documentclass[12pt,a5paper,twoside]{article}%
+
+%%%%%%% taille de l'ouvrage
+\usepackage[%
+			% paperwidth = 146 mm,% largeur de page
+			% paperheight = 208 mm,% hauteur de page 1 ligne
+			%paperheight = 36 mm,% hauteur de page 2 lignes
+			%includehead,% inclure dans ces dimensions l'en-tête de page
+			%headheight = 5 mm,% hauteur de l'en-tête
+			%headsep = 4 mm,% séparation entre en-tête et page
+			left = 11 mm,% marge interne
+			right = 11 mm,% marge externe
+			top = 9 mm,% marge haute
+			bottom = 17 mm,% marge bas
+			% margin= 10 mm% marges, option toutes égales
+			]{geometry}% pour les formats
+
+\usepackage{fontspec} %%
+\usepackage[autocompile]{gregoriotex} %%
+\usepackage{graphicx} % pour inclure des images
+\usepackage{libertine}
+
+\newcommand\dateMesse{}
+
+\usepackage{fancyhdr}% le package
+\pagestyle{fancy}% activation
+\fancyhf{}% supprime les en-têtes et pieds
+% \renewcommand{\chaptermark}[1]{\markboth{#1}{}}% le titre de chapitre courant
+% \renewcommand{\sectionmark}[1]{\markright{#1}{}}% pour avoir section dans l'en-tête
+%\fancyhead[OC]{\small\bfseries\nouppercase{\rightmark}}% contenu page page impaire centre
+%\fancyhead[EC]{\small\bfseries\nouppercase{\leftmark}}% contenu page page paire centre
+\fancyfoot[LE,RO]{\thepage}% numéro de page
+\fancyfoot[LO,RE]{\dateMesse}% numéro de page
+\renewcommand{\headrulewidth}{0 pt}% filet de l'en-tête
+\addtolength{\headsep}{0em}% espace supplémentaire entre le filet et le texte de page
+\renewcommand{\footrulewidth}{0pt}% filet en bas de page
+
+% \setmainfont[
+% 			SmallCapsFont=Capella-SmallCaps,
+% 			SmallCapsFeatures={Letters=SmallCaps}
+% 			]{Capella}%
+
+\usepackage{xcolor}
+% \pagestyle{empty}
+%\definecolor{gregoriocolor}{RGB}{229,53,44}% valeurs prédéfinies
+%\definecolor{gregoriocolor}{cmyk}{0,1,0,0}% pour avoir du rouge clair à l'impression
+\definecolor{gregoriocolor}{cmyk}{0,0,0,1}% pour avoir du noir uniquement
+
+% \usepackage[francais]{babel}
+
+\catcode`: \active
+\protected\def:{\,\string:}
+\catcode`; \active
+\protected\def;{\,\string;}
+\catcode`! \active
+\protected\def!{\,\string!}
+\catcode`? \active
+\protected\def?{\,\string?}
+
+\newcommand\indicationTexte[1]{\textit{#1}}
+
+\begin{document}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% réglages Capella
+\def\GreStar{\textcolor{gregoriocolor}{*}}
+\def\GreDagger{\textcolor{gregoriocolor}{†}}
+% \def\Rbar{\textcolor{gregoriocolor}{℟}}
+% \def\Vbar{\textcolor{gregoriocolor}{℣}}
+% \def\Abar{\textcolor{gregoriocolor}{Ⱥ}}
+% \gresetspecial{'oe}{ø}
+% \def\oea{ø} % oe accentué
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\grechangestyle{firstword}{\sc} % à voir si à garder
+\grechangestyle{annotation}{\sc}
+% \grechangestaffsize{16}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section*{24\textsuperscript{e} dimanche du Temps Ordinaire — B}
+\renewcommand\dateMesse{14 septembre 2024}
+
+\indicationTexte{Ordinaire p.~\pageref{ordinaireTO} et suiv.
+Credo et Pater p.~\pageref{credoPater}.
+Chant de sortie p.~\pageref{sortieTO} et suiv.
+Ad libitum, offertoire p.~\pageref{offertoireTO} et suiv.}
+
+	\subsubsection*{Introït (GR 336)}
+	\gregorioscore{gabc/IN-DaPacem}
+
+	\subsubsection*{Alléluia (GR 337)}
+	\gregorioscore{gabc/AL-TimebuntGentes}
+
+	\subsubsection*{Communion (GR 484)}
+	\gregorioscore{gabc/CO-QuiVultVenire}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section*{28\textsuperscript{e} dimanche du Temps Ordinaire — B}
+\renewcommand\dateMesse{12 octobre 2024}
+
+\indicationTexte{Ordinaire p.~\pageref{ordinaireTO} et suiv.
+Credo et Pater p.~\pageref{credoPater}.
+Chant de sortie p.~\pageref{sortieTO} et suiv.
+Ad libitum, offertoire p.~\pageref{offertoireTO} et suiv.}
+
+	\subsubsection*{Introït (GR 350)}
+	\gregorioscore{gabc/IN-SiIniquitates}
+
+	\subsubsection*{Alléluia (GR 352)}
+	\gregorioscore{gabc/AL-QuiTiment}
+
+	\subsubsection*{Communion (GR 353)}
+	\gregorioscore{gabc/CO-AuferAMe}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section*{32\textsuperscript{e} dimanche du Temps Ordinaire — B}
+\renewcommand\dateMesse{9 novembre 2024}
+
+\indicationTexte{Ordinaire p.~\pageref{ordinaireTO} et suiv.
+Credo et Pater p.~\pageref{credoPater}.
+Chant de sortie p.~\pageref{sortieTO} et suiv.
+Ad libitum, offertoire p.~\pageref{offertoireTO} et suiv.}
+
+	\subsubsection*{Introït (GR 363)}
+	\gregorioscore{gabc/IN-IntretOratio}
+
+	\subsubsection*{Alléluia (GR 364)}
+	\gregorioscore{gabc/AL-QuiPosuit}
+
+	\subsubsection*{Communion (GR 365)}
+	\gregorioscore{gabc/CO-DominusRegit}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section*{3\textsuperscript{e} dimanche de l'Avent — C}
+\renewcommand\dateMesse{14 décembre 2024}
+
+\indicationTexte{Ordinaire p.~\pageref{ordinaireAC} et suiv.
+Credo et Pater p.~\pageref{credoPater}.}
+
+	\subsubsection*{Introït (GR 21)}
+	\gregorioscore{gabc/IN-GaudeteInDomino}
+
+	\subsubsection*{Alléluia (GR 23)}
+	\gregorioscore{gabc/AL-ExcitaDomine}
+
+	\subsubsection*{Offertoire (CS 27)}
+	\gregorioscore{gabc/VA-RorateCaeli}
+
+	\subsubsection*{Communion (GR 23)}
+	\gregorioscore{gabc/CO-DicitePusillanimes}
+
+	\subsubsection*{Sortie au choix (CS 30)}
+	\gregorioscore{gabc/SE-QuiRegis}
+
+	\subsubsection*{Sortie au choix (AM1 473)}
+	\gregorioscore{gabc/AN-AlmaRedemptoris-Sim}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section*{Baptême du Seigneur — C}
+\renewcommand\dateMesse{11 janvier 2025}
+
+\indicationTexte{Credo et Pater p.~\pageref{credoPater}.}
+
+	\subsubsection*{Introït (GR 498)}
+	\gregorioscore{gabc/IN-DilexistiIustitiam}
+
+	\subsubsection*{Kyrie XV (GR 760)}
+	\gregorioscore{gabc/KY-XV}
+
+	\subsubsection*{Gloria XV (GR 760)}
+	\gregorioscore{gabc/GL-XV}
+
+	\subsubsection*{Alléluia (GR 59)}
+	\gregorioscore{gabc/AL-BenedictusQuiVenit}
+
+	\subsubsection*{Sanctus XV (GR 762)}
+	\gregorioscore{gabc/SA-XV}
+
+	\subsubsection*{Agnus Dei XV (GR 762)}
+	\gregorioscore{gabc/AG-XV}
+
+	\subsubsection*{Communion (GR 61)}
+	\gregorioscore{gabc/CO-OmnesQuiIn}
+
+	\subsubsection*{Sortie au choix (LH 45)}
+	\gregorioscore{gabc/HF-ImplenteMunus}
+
+	\subsubsection*{Sortie au choix (CS 33)}
+	\gregorioscore{gabc/AN-EcceNomen}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section*{5\textsuperscript{e} dimanche du Temps Ordinaire — C}
+\renewcommand\dateMesse{8 février 2025}
+
+\indicationTexte{Ordinaire p.~\pageref{ordinaireTO} et suiv.
+Credo et Pater p.~\pageref{credoPater}.
+Chant de sortie p.~\pageref{sortieTO} et suiv.
+Ad libitum, offertoire p.~\pageref{offertoireTO} et suiv.}
+
+	\subsubsection*{Introït (GR 271)}
+	\gregorioscore{gabc/IN-VeniteAdoremus}
+
+	\subsubsection*{Alléluia (GR 273)}
+	\gregorioscore{gabc/AL-LaudateDominum}
+
+	\subsubsection*{Communion (GR 274)}
+	\gregorioscore{gabc/CO-IntroiboAd}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section*{1\textsuperscript{er} dimanche de Carême — C}
+\renewcommand\dateMesse{8 mars 2025}
+
+\indicationTexte{Ordinaire p.~\pageref{ordinaireAC} et suiv.
+Credo et Pater p.~\pageref{credoPater}.}
+
+	\subsubsection*{Introït (GR 71)}
+	\gregorioscore{gabc/IN-InvocabitMe}
+
+	\subsubsection*{Acclamation de l'Évangile (AM1 128)}
+	\gregorioscore{gabc/AN-NonInSolo}
+
+	\subsubsection*{Offertoire (GR 76)}
+	\gregorioscore{gabc/OF-ScapulisSuis}
+
+	\subsubsection*{Communion (GR 77)}
+	\gregorioscore{gabc/CO-ScapulisSuis}
+
+	\subsubsection*{Sortie au choix (AM1 474)}
+	\label{AveRegina}
+	\gregorioscore{gabc/AN-AveRegina-Sim}
+
+	\subsubsection*{Sortie au choix (CS 43)}
+	\gregorioscore{gabc/VA-AttendeDomine}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section*{5\textsuperscript{e} dimanche de Carême — C}
+\renewcommand\dateMesse{5 avril 2025}
+
+\indicationTexte{Ordinaire p.~\pageref{ordinaireAC} et suiv.
+Credo et Pater p.~\pageref{credoPater}.}
+
+	\subsubsection*{Introït (GR 120)}
+	\gregorioscore{gabc/IN-IudicaMe}
+
+	\subsubsection*{Acclamation de l'Évangile (AM1 128)}
+	\gregorioscore{gabc/AN-NemoTeCondemnavit}
+
+	\subsubsection*{Offertoire (LR 398)}
+	\gregorioscore{gabc/RE-DomineNeIn}
+
+	\subsubsection*{Communion (GR 124)}
+	\gregorioscore{gabc/CO-NemoTe}
+
+	\subsubsection*{Sortie au choix (LH 48)}
+	\gregorioscore{gabc/HF-AudiBenigne}
+
+	\subsubsection*{Sortie au choix: Ave Regina cælorum}
+	\indicationTexte{Voir page \pageref{AveRegina}.}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section*{5\textsuperscript{e} dimanche de Pâques — C}
+\renewcommand\dateMesse{17 mai 2025}
+
+\indicationTexte{Credo et Pater p.~\pageref{credoPater}.}
+
+	\subsubsection*{Introït (GR 225)}
+	\gregorioscore{gabc/IN-CantateDomino}
+
+	\subsubsection*{Aspersion (GR 708)}
+	\gregorioscore{gabc/AN-VidiAquam}
+
+	\subsubsection*{Kyrie I (GR 710)}
+	\gregorioscore{gabc/KY-I}
+
+	\subsubsection*{Gloria I (GR 712)}
+	\gregorioscore{gabc/GL-I}
+
+	\subsubsection*{Alléluia au choix (GR 226)}
+	\gregorioscore{gabc/AL-DexteraDei}
+
+	\subsubsection*{Alléluia au choix (GR 226)}
+	\gregorioscore{gabc/AL-ChristusResurgens}
+
+	\subsubsection*{Sanctus I (GR 714)}
+	\gregorioscore{gabc/SA-I}
+
+	\subsubsection*{Agnus Dei I (GR 714)}
+	\gregorioscore{gabc/AG-I}
+
+	\subsubsection*{Communion (GR 228)}
+	\gregorioscore{gabc/CO-EgoSumVitis}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section*{Chants pour le temps ordinaire}
+\renewcommand\dateMesse{Temps ordinaire}
+
+	\subsubsection*{Offertoire au choix (LR 257)}\label{offertoireTO}
+	\gregorioscore{gabc/RE-BeatamMeDicent}
+
+	\subsubsection*{Offertoire au choix (GR 283)}
+	\gregorioscore{gabc/OF-DomineConvertere}
+
+	\subsubsection*{Offertoire au choix (CS 23)}
+	\gregorioscore{gabc/AN-VenitePopuli}
+
+	\subsubsection*{Sortie au choix (AM1 479)}\label{sortieTO}
+	\gregorioscore{gabc/AN-SubTuum}
+
+	\subsubsection*{Sortie au choix (AM1 477)}
+	\gregorioscore{gabc/AN-SalveRegina-Sim}
+
+	\subsubsection*{Sortie au choix (LH 215)}
+	\gregorioscore{gabc/HF-OLux}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section*{Ordinaires}
+\renewcommand\dateMesse{Ordinaire}
+
+\subsection*{Temps ordinaire}\label{ordinaireTO}
+
+	\subsubsection*{Kyrie XI B (GR 748)}
+	\gregorioscore{gabc/KY-XI-B}
+
+	\subsubsection*{Gloria XI (GR 749)}
+	\gregorioscore{gabc/GL-XI}
+
+	\subsubsection*{Sanctus XI (GR 750)}
+	\gregorioscore{gabc/SA-XI}
+
+	\subsubsection*{Agnus Dei XI (GR 751)}
+	\gregorioscore{gabc/AG-XI}
+
+
+\subsection*{Avent \&\ Carême}\label{ordinaireAC}
+
+	\subsubsection*{Kyrie XVII B (GR 764)}
+	\gregorioscore{gabc/KY-XVII-B}
+
+	\subsubsection*{Sanctus XVII (GR 765)}
+	\gregorioscore{gabc/SA-XVII}
+
+	\subsubsection*{Agnus Dei XVII (GR 766)}
+	\gregorioscore{gabc/AG-XVII}
+
+
+\subsection*{Credo \&\ Pater}\label{credoPater}
+
+	\subsubsection*{Credo I (GR 769)}
+	\gregorioscore{gabc/CR-I}
+
+	\subsubsection*{Credo III (GR 774)}
+	\gregorioscore{gabc/CR-III}
+
+	\subsubsection*{Prière universelle}
+	  \gabcsnippet{(c4)
+	    Ký(ij)ri(h)e(h) e(g)lé(h)i(i)son.(i) (::)
+	  }
+
+	\subsubsection*{Pater (GR 812)}
+	\gregorioscore{gabc/VA-Pater-A}
+
+
+\end{document}
