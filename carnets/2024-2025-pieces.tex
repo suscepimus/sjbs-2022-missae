@@ -10,8 +10,8 @@
 			%includehead,% inclure dans ces dimensions l'en-tête de page
 			%headheight = 5 mm,% hauteur de l'en-tête
 			%headsep = 4 mm,% séparation entre en-tête et page
-			left = 11 mm,% marge interne
-			right = 11 mm,% marge externe
+			left = 10 mm,% marge interne
+			right = 13 mm,% marge externe
 			top = 9 mm,% marge haute
 			bottom = 17 mm,% marge bas
 			% margin= 10 mm% marges, option toutes égales
@@ -20,7 +20,9 @@
 \usepackage{fontspec} %%
 \usepackage[autocompile]{gregoriotex} %%
 \usepackage{graphicx} % pour inclure des images
-\usepackage{libertine}
+% \usepackage{libertine}
+\usepackage{Alegreya}
+
 
 \newcommand\dateMesse{}
 
@@ -63,6 +65,8 @@
 
 \begin{document}
 
+\input{mechtildis.tex}
+
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% réglages Capella
 \def\GreStar{\textcolor{gregoriocolor}{*}}
 \def\GreDagger{\textcolor{gregoriocolor}{†}}
@@ -71,21 +75,61 @@
 % \def\Abar{\textcolor{gregoriocolor}{Ⱥ}}
 % \gresetspecial{'oe}{ø}
 % \def\oea{ø} % oe accentué
+\gresetspecial{V/}{\Vbar\hspace{-.5ex}.}
+\gresetspecial{Ps}{\textit{Ps.}}
+
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \grechangestyle{firstword}{\sc} % à voir si à garder
 \grechangestyle{annotation}{\sc}
-% \grechangestaffsize{16}
+\grechangestaffsize{16}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{center}
+
+	\thispagestyle{empty}
+
+	\Large
+
+	Saint-Jean-Baptiste-de-la-Salle
+
+	\vspace{4em}
+
+	\includegraphics[width=45mm]{sjbs.png}
+
+	\vspace{4em}
+
+	\LARGE
+
+	Carnets de chants\\ à l'usage de la schola
+
+	\Large
+
+	\vfill
+
+	2024-2025
+
+	\normalsize
+
+	\newpage
+
+\end{center}
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\section*{24\textsuperscript{e} dimanche du Temps Ordinaire — B}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section*{24\textsuperscript{e} dimanche du Temps Ordinaire — B}\label{messe1}
 \renewcommand\dateMesse{14 septembre 2024}
 
-\indicationTexte{Ordinaire p.~\pageref{ordinaireTO} et suiv.
+\indicationTexte{Ordinaire XI p.~\pageref{ordinaireXI} ou XV p.~\pageref{ordinaireXV}.
 Credo et Pater p.~\pageref{credoPater}.
-Chant de sortie p.~\pageref{sortieTO} et suiv.
-Ad libitum, offertoire p.~\pageref{offertoireTO} et suiv.}
+Ad libitum, offertoire p.~\pageref{offertoireTO} et suiv.
+Chant de sortie p.~\pageref{sortieTO} et suiv.}
 
 	\subsubsection*{Introït (GR 336)}
 	\gregorioscore{gabc/IN-DaPacem}
@@ -98,13 +142,13 @@ Ad libitum, offertoire p.~\pageref{offertoireTO} et suiv.}
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\section*{28\textsuperscript{e} dimanche du Temps Ordinaire — B}
+\section*{28\textsuperscript{e} dimanche du Temps Ordinaire — B}\label{messe2}
 \renewcommand\dateMesse{12 octobre 2024}
 
-\indicationTexte{Ordinaire p.~\pageref{ordinaireTO} et suiv.
+\indicationTexte{Ordinaire XI p.~\pageref{ordinaireXI} ou XV p.~\pageref{ordinaireXV}.
 Credo et Pater p.~\pageref{credoPater}.
-Chant de sortie p.~\pageref{sortieTO} et suiv.
-Ad libitum, offertoire p.~\pageref{offertoireTO} et suiv.}
+Ad libitum, offertoire p.~\pageref{offertoireTO} et suiv.
+Chant de sortie p.~\pageref{sortieTO} et suiv.}
 
 	\subsubsection*{Introït (GR 350)}
 	\gregorioscore{gabc/IN-SiIniquitates}
@@ -117,13 +161,13 @@ Ad libitum, offertoire p.~\pageref{offertoireTO} et suiv.}
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\section*{32\textsuperscript{e} dimanche du Temps Ordinaire — B}
+\section*{32\textsuperscript{e} dimanche du Temps Ordinaire — B}\label{messe3}
 \renewcommand\dateMesse{9 novembre 2024}
 
-\indicationTexte{Ordinaire p.~\pageref{ordinaireTO} et suiv.
+\indicationTexte{Ordinaire XI p.~\pageref{ordinaireXI} ou XV p.~\pageref{ordinaireXV}.
 Credo et Pater p.~\pageref{credoPater}.
-Chant de sortie p.~\pageref{sortieTO} et suiv.
-Ad libitum, offertoire p.~\pageref{offertoireTO} et suiv.}
+Ad libitum, offertoire p.~\pageref{offertoireTO} et suiv.
+Chant de sortie p.~\pageref{sortieTO} et suiv.}
 
 	\subsubsection*{Introït (GR 363)}
 	\gregorioscore{gabc/IN-IntretOratio}
@@ -136,10 +180,10 @@ Ad libitum, offertoire p.~\pageref{offertoireTO} et suiv.}
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\section*{3\textsuperscript{e} dimanche de l'Avent — C}
+\section*{3\textsuperscript{e} dimanche de l'Avent — C}\label{messe4}
 \renewcommand\dateMesse{14 décembre 2024}
 
-\indicationTexte{Ordinaire p.~\pageref{ordinaireAC} et suiv.
+\indicationTexte{Ordinaire XVII p.~\pageref{ordinaireAC}.
 Credo et Pater p.~\pageref{credoPater}.}
 
 	\subsubsection*{Introït (GR 21)}
@@ -162,28 +206,20 @@ Credo et Pater p.~\pageref{credoPater}.}
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\section*{Baptême du Seigneur — C}
+\section*{Baptême du Seigneur — C}\label{messe5}
 \renewcommand\dateMesse{11 janvier 2025}
 
-\indicationTexte{Credo et Pater p.~\pageref{credoPater}.}
+\indicationTexte{Ordinaire XV p.~\pageref{ordinaireXV}.
+Credo et Pater p.~\pageref{credoPater}.}
 
 	\subsubsection*{Introït (GR 498)}
 	\gregorioscore{gabc/IN-DilexistiIustitiam}
 
-	\subsubsection*{Kyrie XV (GR 760)}
-	\gregorioscore{gabc/KY-XV}
-
-	\subsubsection*{Gloria XV (GR 760)}
-	\gregorioscore{gabc/GL-XV}
-
 	\subsubsection*{Alléluia (GR 59)}
 	\gregorioscore{gabc/AL-BenedictusQuiVenit}
 
-	\subsubsection*{Sanctus XV (GR 762)}
-	\gregorioscore{gabc/SA-XV}
-
-	\subsubsection*{Agnus Dei XV (GR 762)}
-	\gregorioscore{gabc/AG-XV}
+	\subsubsection*{Offertoire ad libitum (PR 269)}
+	\gregorioscore{gabc/RE-EcclesiaeSponsum}
 
 	\subsubsection*{Communion (GR 61)}
 	\gregorioscore{gabc/CO-OmnesQuiIn}
@@ -196,13 +232,13 @@ Credo et Pater p.~\pageref{credoPater}.}
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\section*{5\textsuperscript{e} dimanche du Temps Ordinaire — C}
+\section*{5\textsuperscript{e} dimanche du Temps Ordinaire — C}\label{messe6}
 \renewcommand\dateMesse{8 février 2025}
 
-\indicationTexte{Ordinaire p.~\pageref{ordinaireTO} et suiv.
+\indicationTexte{Ordinaire XI p.~\pageref{ordinaireXI} ou XV p.~\pageref{ordinaireXV}.
 Credo et Pater p.~\pageref{credoPater}.
-Chant de sortie p.~\pageref{sortieTO} et suiv.
-Ad libitum, offertoire p.~\pageref{offertoireTO} et suiv.}
+Ad libitum, offertoire p.~\pageref{offertoireTO} et suiv.
+Chant de sortie p.~\pageref{sortieTO} et suiv.}
 
 	\subsubsection*{Introït (GR 271)}
 	\gregorioscore{gabc/IN-VeniteAdoremus}
@@ -215,10 +251,10 @@ Ad libitum, offertoire p.~\pageref{offertoireTO} et suiv.}
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\section*{1\textsuperscript{er} dimanche de Carême — C}
+\section*{1\textsuperscript{er} dimanche de Carême — C}\label{messe7}
 \renewcommand\dateMesse{8 mars 2025}
 
-\indicationTexte{Ordinaire p.~\pageref{ordinaireAC} et suiv.
+\indicationTexte{Ordinaire XVII p.~\pageref{ordinaireAC}.
 Credo et Pater p.~\pageref{credoPater}.}
 
 	\subsubsection*{Introït (GR 71)}
@@ -233,8 +269,7 @@ Credo et Pater p.~\pageref{credoPater}.}
 	\subsubsection*{Communion (GR 77)}
 	\gregorioscore{gabc/CO-ScapulisSuis}
 
-	\subsubsection*{Sortie au choix (AM1 474)}
-	\label{AveRegina}
+	\subsubsection*{Sortie au choix (AM1 474)}\label{AveRegina}
 	\gregorioscore{gabc/AN-AveRegina-Sim}
 
 	\subsubsection*{Sortie au choix (CS 43)}
@@ -242,16 +277,16 @@ Credo et Pater p.~\pageref{credoPater}.}
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\section*{5\textsuperscript{e} dimanche de Carême — C}
+\section*{5\textsuperscript{e} dimanche de Carême — C}\label{messe8}
 \renewcommand\dateMesse{5 avril 2025}
 
-\indicationTexte{Ordinaire p.~\pageref{ordinaireAC} et suiv.
+\indicationTexte{Ordinaire XVII p.~\pageref{ordinaireAC}.
 Credo et Pater p.~\pageref{credoPater}.}
 
 	\subsubsection*{Introït (GR 120)}
 	\gregorioscore{gabc/IN-IudicaMe}
 
-	\subsubsection*{Acclamation de l'Évangile (AM1 128)}
+	\subsubsection*{Acclamation de l'Évangile (AM1 179)}
 	\gregorioscore{gabc/AN-NemoTeCondemnavit}
 
 	\subsubsection*{Offertoire (LR 398)}
@@ -264,11 +299,11 @@ Credo et Pater p.~\pageref{credoPater}.}
 	\gregorioscore{gabc/HF-AudiBenigne}
 
 	\subsubsection*{Sortie au choix: Ave Regina cælorum}
-	\indicationTexte{Voir page \pageref{AveRegina}.}
+	\indicationTexte{Voir p.~\pageref{AveRegina}.}
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\section*{5\textsuperscript{e} dimanche de Pâques — C}
+\section*{5\textsuperscript{e} dimanche de Pâques — C}\label{messe9}
 \renewcommand\dateMesse{17 mai 2025}
 
 \indicationTexte{Credo et Pater p.~\pageref{credoPater}.}
@@ -291,6 +326,9 @@ Credo et Pater p.~\pageref{credoPater}.}
 	\subsubsection*{Alléluia au choix (GR 226)}
 	\gregorioscore{gabc/AL-ChristusResurgens}
 
+	\subsubsection*{Offertoire ad libitum (GR 245)}
+	\gregorioscore{gabc/OF-MeditaborInMandatis}
+
 	\subsubsection*{Sanctus I (GR 714)}
 	\gregorioscore{gabc/SA-I}
 
@@ -300,21 +338,41 @@ Credo et Pater p.~\pageref{credoPater}.}
 	\subsubsection*{Communion (GR 228)}
 	\gregorioscore{gabc/CO-EgoSumVitis}
 
+	\subsubsection*{Sortie au choix (CS 66)}
+	\gregorioscore{gabc/AN-EgoSumAlpha}
+
+	\subsubsection*{Sortie au choix (LH 77)}
+	\gregorioscore{gabc/HF-IesuRedemptor}
+
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\section*{Chants pour le temps ordinaire}
-\renewcommand\dateMesse{Temps ordinaire}
+\section*{Offertoires ad libitum}\label{offertoireTO}
+\renewcommand\dateMesse{Offertoire}
 
-	\subsubsection*{Offertoire au choix (LR 257)}\label{offertoireTO}
-	\gregorioscore{gabc/RE-BeatamMeDicent}
+	\subsubsection*{Offertoire au choix (GR 270)}
+	\gregorioscore{gabc/OF-BonumEstConfiteri}
 
 	\subsubsection*{Offertoire au choix (GR 283)}
 	\gregorioscore{gabc/OF-DomineConvertere}
 
+	\subsubsection*{Offertoire au choix (GR 331)}
+	\gregorioscore{gabc/OF-DomineInAuxilium}
+
+	\subsubsection*{Offertoire au choix (GR 359)}
+	\gregorioscore{gabc/OF-DomineVivifica}
+
+	\subsubsection*{Offertoire au choix (LR 257)}
+	\gregorioscore{gabc/RE-BeatamMeDicent}
+
 	\subsubsection*{Offertoire au choix (CS 23)}
 	\gregorioscore{gabc/AN-VenitePopuli}
 
-	\subsubsection*{Sortie au choix (AM1 479)}\label{sortieTO}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section*{Chants de sortie ad libitum}\label{sortieTO}
+\renewcommand\dateMesse{Sortie}
+
+	\subsubsection*{Sortie au choix (AM1 479)}
 	\gregorioscore{gabc/AN-SubTuum}
 
 	\subsubsection*{Sortie au choix (AM1 477)}
@@ -323,12 +381,18 @@ Credo et Pater p.~\pageref{credoPater}.}
 	\subsubsection*{Sortie au choix (LH 215)}
 	\gregorioscore{gabc/HF-OLux}
 
+	\subsubsection*{Sortie au choix (CS 255)}
+	\gregorioscore{gabc/AN-LaudemusDominum}
+
+	\subsubsection*{Sortie au choix (CS 239)}
+	\gregorioscore{gabc/AN-TeDeumPatrem}
+
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\section*{Ordinaires}
+\section*{Ordinaires}\label{ordinaires}
 \renewcommand\dateMesse{Ordinaire}
 
-\subsection*{Temps ordinaire}\label{ordinaireTO}
+\subsection*{Orbis factor (XI)}\label{ordinaireXI}
 
 	\subsubsection*{Kyrie XI B (GR 748)}
 	\gregorioscore{gabc/KY-XI-B}
@@ -343,7 +407,22 @@ Credo et Pater p.~\pageref{credoPater}.}
 	\gregorioscore{gabc/AG-XI}
 
 
-\subsection*{Avent \&\ Carême}\label{ordinaireAC}
+\subsection*{Dominator Deus (XV)}\label{ordinaireXV}
+
+	\subsubsection*{Kyrie XV (GR 760)}
+	\gregorioscore{gabc/KY-XV}
+
+	\subsubsection*{Gloria XV (GR 760)}
+	\gregorioscore{gabc/GL-XV}
+
+	\subsubsection*{Sanctus XV (GR 762)}
+	\gregorioscore{gabc/SA-XV}
+
+	\subsubsection*{Agnus Dei XV (GR 762)}
+	\gregorioscore{gabc/AG-XV}
+
+
+\subsection*{Kyrie salve (XVII)}\label{ordinaireAC}
 
 	\subsubsection*{Kyrie XVII B (GR 764)}
 	\gregorioscore{gabc/KY-XVII-B}
@@ -370,6 +449,28 @@ Credo et Pater p.~\pageref{credoPater}.}
 
 	\subsubsection*{Pater (GR 812)}
 	\gregorioscore{gabc/VA-Pater-A}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{center}
+\section*{Index}
+\end{center}
+
+\begin{itemize}\thispagestyle{empty}
+    \item[] 14 septembre 2024\dotfill\pageref{messe1}
+    \item[] 12 octobre 2024\dotfill\pageref{messe2}
+    \item[] 9 novembre 2024\dotfill\pageref{messe3}
+    \item[] 14 décembre 2024\dotfill\pageref{messe4}
+    \item[] 11 janvier 2025\dotfill\pageref{messe5}
+    \item[] 8 février 2025\dotfill\pageref{messe6}
+    \item[] 8 mars 2025\dotfill\pageref{messe7}
+    \item[] 5 avril 2025\dotfill\pageref{messe8}
+    \item[] 17 mai 2025\dotfill\pageref{messe9}
+    \item[] Offertoires\dotfill\pageref{offertoireTO}
+    \item[] Sorties\dotfill\pageref{sortieTO}
+    \item[] Ordinaires\dotfill\pageref{ordinaires}
+\end{itemize}
 
 
 \end{document}
