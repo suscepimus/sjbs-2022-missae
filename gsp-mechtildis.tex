@@ -1,0 +1,562 @@
+% Espaces pour Gregorio utilisé pour Solesmes
+% Version du 25/01/19
+
+% Fichier traduit (merci aussi Google!) et adapté par fradec pour un usage avec
+% la fonte Mechtildis en janvier 2019. Se reporter à la documentation pour
+% davantage de détails ou pour comparer avec les valeurs d'origine, plus
+% adaptées à Greciliæ.
+
+% Par souci d'homogénisation et de lisibilité, l'unité de mesure adoptée partout
+% est le millimètre et les valeurs sont notées avec un maximum de 4 chiffres
+% significatifs après la virgule. Pour la plupart des mesures, il a donc suffit
+% dans un premier temps de décaler la virgule. Pour les quelques rares mesures
+% converties de pt en mm, on n'a pas fait d'arrondi, on s'est contenté de
+% tronquer le résultat.
+
+% La deuxième étape, qui consiste à adapter les mesures à Mechtildis, repose sur
+% l'évaluation de la largeur du punctum de Mechtildis à environ 4,0835 pt, ou
+% 1,4406 mm. Pour garder le rendu des derniers livres de Solesmes, on reprend le
+% système des briques, en l'améliorant grâce à la souplesse permise par les
+% valeurs élastiques.
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% penalties
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% penalty pour forcer un renvoi à la ligne
+\grechangecount{newlinepenalty}{-10001}%
+% penalty pour éviter un renvoi à la ligne
+\grechangecount{nobreakpenalty}{10001}%
+% penalty à la fin d'une syllabe qui termine un mot
+\grechangecount{endofwordpenalty}{-100}%
+% penalty à la fin d'une syllabe qui ne termine pas un mot
+\grechangecount{endofsyllablepenalty}{-50}%
+% penalty à la fin d'une syllabe constituée simplement d'une barre avec quelque
+% chose imprimé en-dessous
+\grechangecount{endafterbarpenalty}{-200}%
+% penalty après une barre sans rien d'imprimé dessous
+\grechangecount{endafterbaraltpenalty}{-200}%
+% penalty à la fin d'une partition
+\grechangecount{finalpenalty}{0}%
+% penalty à la fin d'un élément neumatique séparable (typiquement correspondant
+% à un espace entre les éléments)
+\grechangecount{endofelementpenalty}{-50}%
+% hyphenpenalty sera utilisé dans les choix discrétionnaires. Gregorio l'utilise
+% pour une barre avec changement de clé par exemple. Il définit également
+% \exhyphenpenalty et devrait être proche de endafterbarpenalty
+\grechangecount{hyphenpenalty}{-200}%
+% brokenpenalty est la pénalité verticale insérée après une pause à un
+% changement de clé. Peut-être inutile mais au cas où…
+\grechangecount{brokenpenalty}{0}%
+
+% Ces macros permettent d’ajuster linepenalty, tolerance, pretolerance and
+% emergencystretch
+\grechangecount{looseness}{-1}%
+\grechangecount{tolerance}{9000}%
+% Workaround for bug 842 (http://tracker.luatex.org/view.php?id=842), voir
+% http://tug.org/pipermail/luatex/2013-July/004516.html. L'idée est que nous
+% utilisons des discretionaries (des tirets explicites, bien que davantage que
+% des tirets dans notre cas) pour les changements de clé, et nous devons leur
+% imposer une penalty spéciale, qui n'est pas prise en compte si la pretolerance
+% est > -1 sur LuaTeX < 0.80. Pour une explication plus détaillée, voir
+% http://tug.org/pipermail/luatex/2013-July/004516.html
+\ifnum\the\luatexversion < 78\relax %
+	\grechangecount{pretolerance}{-1}%
+\else %
+	\grechangecount{pretolerance}{\the\pretolerance}%
+\fi %
+\grecreatedim{emergencystretch}{\the\emergencystretch}{scalable}%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% sauts de page
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Par défaut, on ne se préoccupe pas des lignes de portées isolées sur une page.
+% Une valeur positive (jusqu'à 10000) force l'instruction avec ± de force. Une
+% valeur négative (jusqu'à -10000) l'interdit avec ± de force.
+
+% Veuves (haut de page)
+\grechangecount{widowpenalty}{0}%
+% Orphelines (bas de page)
+\grechangecount{clubpenalty}{0}%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% espace entre les box des lignes de portées (TEX pour l’Impatient n°161 p. 139)
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% espacement des partitions qui se suivent
+\grecreatedim{parskip}{0.2 mm plus 0.3 mm minus 0.1 mm}{scalable}%
+% espace entre bas de boîte et haut boîte suivante
+\grecreatedim{lineskip}{0 mm plus 0.5 mm}{scalable}%
+% espace entre les bases des lignes de portée
+\grecreatedim{baselineskip}{18 mm plus 1.5 mm minus 0.5 mm}{scalable}%
+% si ça va sous cette valeur TeX prend lineskip à la place
+\grecreatedim{lineskiplimit}{0 mm}{scalable}%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% facteurs de protusion
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% % facteur de protusion pour la virgule
+% \gresetprotrusionfactor{,}{0}%
+% % facteur de protusion pour le point-virgule
+% \gresetprotrusionfactor{;}{0}%
+% % facteur de protusion pour les deux points
+% \gresetprotrusionfactor{:}{0}%
+% % facteur de protusion pour le point
+% \gresetprotrusionfactor{.}{0}%
+% % facteur de protusion pour le tiret ajouté automatiquement par Lua
+% \gresetprotrusionfactor{eolhyphen}{0}%
+% % facteur de protusion pour la balise <pr> utilisée avec un argument
+% \gresetprotrusionfactor{default}{1}%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% espaces généraux
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Facteur principal d'échelle qui contrôle toutes les valeurs suivantes et qui
+% correspond à la taille des portées du Graduale Romanum
+\greconffactor=17%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% espaces entre les notes
+
+% largeur des lignes supplémentaires ajoutée de chaque côté du glyphe commandant
+% l'ajout d'une nouvelle ligne [1 punctum]
+\grecreatedim{additionallineswidth}{1.4406 mm}{scalable}%
+% espace nul
+\grecreatedim{zerowidthspace}{0 mm}{scalable}%
+% demi-espace entre des éléments (/0 en gabc) [1/4 punctum]
+\grecreatedim{halfspace}{0.3601 mm plus 0.001 mm minus 0.001 mm}{scalable}%
+% espace entre des éléments (/ en gabc) [1/2 punctum]
+\grecreatedim{interelementspace}{0.7203 mm plus 0.001 mm minus 0.001 mm}{scalable}%
+% espace plus grand entre des éléments (// en gabc) [3/4 punctum]
+\grecreatedim{largerspace}{1.0804 mm plus 0.001 mm minus 0.001 mm}{scalable}%
+% espace entre des éléments en nabc (/ en gabc) [1/2 punctum]
+\grecreatedim{nabcinterelementspace}{0.7203 mm plus 0.001 mm minus 0.001 mm}{scalable}%
+% espace plus grand entre des éléments en nabc (// en gabc) [3/4 punctum]
+\grecreatedim{nabclargerspace}{1.0804 mm plus 0.001 mm minus 0.001 mm}{scalable}%
+% espace entre des éléments de la taille d'une note (un espace en gabc) [1 punctum]
+\grecreatedim{glyphspace}{1.4406 mm plus 0.001 mm minus 0.001 mm}{scalable}%
+% espace entre les glyphes dans un même élément neumatique [1/2 punctum]
+\grecreatedim{interglyphspace}{0.7203 mm plus 0.001 mm minus 0.001 mm}{scalable}%
+% espace minimal entre les notes de syllables distinctes [5/3 punctum]
+\grecreatedim{intersyllablespacenotes}{2.401 mm}{scalable}%
+% espace minimal entre les notes de mots différents [2 punctum]
+\grecreatedim{interwordspacenotes}{2.8812 mm plus 1.4406 mm minus 0.4802 mm}{scalable}%
+% versions de interwordspacenotes dans un bloc Euouae [3/2 punctum]
+\grecreatedim{interwordspacenotes@euouae}{2.1609 mm plus 1.4406 mm minus 0.4802 mm}{scalable}%
+% versions des espaces inter notes quand la première note de la seconde syllabe
+% est un glyphe d'altération [2/3 punctum]
+\grecreatedim{interwordspacenotes@alteration}{0.9604 mm plus 0.4802 mm minus 0.1441 mm}{scalable}%
+\grecreatedim{intersyllablespacenotes@alteration}{0.9604 mm}{scalable}%
+% quand \gre@clivisalignment vaut 2 (ie clivis centrée avec exceptions), cette
+% distance est la longueur maximale des consonnes après voyelles pour lesquelles
+% les clivis seront alignées sur leur centre.
+\grecreatedim{clivisalignmentmin}{3 mm}{scalable}%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% espaces dans le texte
+
+% espace minimal entre les lettres de deux mots différents [1 punctum]
+\grecreatedim{interwordspacetext}{1.4406 mm plus 1.4406 mm minus 0.4802 mm}{scalable}%
+% versions de interwordspacetext dans un bloc Euouae [4/3 punctum]
+\grecreatedim{interwordspacetext@euouae}{1.9208 mm plus 1.4406 mm minus 0.4802 mm}{scalable}%
+% espace maximal entre deux syllabes en-dessous duquel un tiret n'est pas
+% nécessaire
+\grecreatedim{maximumspacewithoutdash}{0 mm}{scalable}%
+% étirement ajouté dans le cas où deux syllabes du même mot sont séparées par un
+% tiret automatique
+\grecreatedim{intersyllablespacestretchhyphen}{0 mm plus 0.4802 mm}{scalable}%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% guidons et altérations
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% espace avant un guidon au milieu d'une ligne de portée [1/3 punctum]
+\grecreatedim{spacebeforeinlinecustos}{0.4802 mm plus 0.2401 mm minus 0.16 mm}{scalable}%
+% espace avant un guidon en fin de ligne de portée [5/3 punctum]
+\grecreatedim{spacebeforeeolcustos}{2.401 mm plus 0 mm minus 0.1441 mm}{scalable}%
+% largeur des lignes supplémentaires utilisées pour les guidons en fin de ligne
+% [2/3 punctum], la largeur pour un guidon au milieu d'une ligne est la même
+% multipliée par 2
+\grecreatedim{additionalcustoslineswidth}{0.9604 mm}{scalable}%
+% espace entre une altération (bémol ou dièse) et le glyphe suivant [1/2 punctum]
+\grecreatedim{alterationspace}{0.7203 mm}{scalable}%
+% espace entre une clé et le bémol (bémol à la clé) [1/2 punctum]
+\grecreatedim{clefflatspace}{0.7203 mm plus 0.001 mm minus 0.001 mm}{scalable}%
+% quand \gresetbolshifts{enable} (valeur par défaut), espace minimal entre la
+% clé et un signe d'altération quand il n'affecte pas toute la portée. Devrait
+% être plus grand que clefflatspace mais plus petit que spaceafterlineclef (la
+% distance entre la clé et les premières notes) [1 punctum]
+\grecreatedim{beforealterationspace}{1.4406 mm}{scalable}%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% signes rythmiques
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% espace avant un punctum mora simple ou double
+\grecreatedim{spacebeforesigns}{0.3601 mm plus 0.001 mm minus 0.001 mm}{scalable}%
+% quand une syllabe est décalée vers la gauche en raison d'un punctum mora situé
+% avant, moraadjustmentbar est également ajouté. À changer pour impacter la
+% distance avec la syllabe
+\grecreatedim{moraadjustment}{0.4802 mm plus 0.001 mm minus 0.001 mm}{scalable}%
+% même chose pour quand le punctum mora est devant une barre
+\grecreatedim{moraadjustmentbar}{0.4802 mm plus 0.001 mm minus 0.001 mm}{scalable}%
+% espace après un punctum mora simple ou double
+\grecreatedim{spaceaftersigns}{0.7203 mm plus 0.082 mm minus 0.082 mm}{scalable}%
+% espace avant un signe choral
+\grecreatedim{beforelowchoralsignspace}{0.4802 mm plus 0.0638 mm minus 0.0638 mm}{scalable}%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% virgæ et strophæ
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% espace entre des bivirgæ ou trivirgæ [1/2 punctum]
+\grecreatedim{bitrivirspace}{0.7203 mm plus 0.001 mm minus 0.001 mm}{scalable}%
+% espace entre des distrophæ ou tristrophæ [1/6 punctum]
+\grecreatedim{bitristrospace}{0.2401 mm plus 0.001 mm minus 0.001 mm}{scalable}%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% puncta inclinata
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% espace avant un punctum inclinatum [1/2 punctum]
+\grecreatedim{beforepunctainclinatashift}{0.7203 mm plus 0.001 mm minus 0.001 mm}{scalable}%
+% espace entre deux puncta inclinata, ambitus de seconde
+\grecreatedim{punctuminclinatumshift}{-0.2401 mm plus 0.001 mm minus 0.001 mm}{scalable}%
+% espace entre deux puncta inclinata à l'unisson [1/6 punctum]
+\grecreatedim{punctuminclinatumunisonshift}{0.2401 mm plus 0.001 mm minus 0.001 mm}{scalable}%
+% espace entre un punctum inclinatum et un punctum inclinatum deminutum
+\grecreatedim{punctuminclinatumanddebilisshift}{-0.1601 mm plus 0.001 mm minus 0.001 mm}{scalable}%
+% espace entre deux puncta inclinata deminuta, valable en montée et en descente
+\grecreatedim{punctuminclinatumdebilisshift}{-0.0528 mm plus 0.001 mm minus 0.001 mm}{scalable}%
+% espace entre deux puncta inclinata, ambitus de tierce
+\grecreatedim{punctuminclinatumbigshift}{0.7565 mm plus 0.001 mm minus 0.001 mm}{scalable}%
+% espace entre deux puncta inclinata, ambitus de quarte ou de quinte
+\grecreatedim{punctuminclinatummaxshift}{1.7865 mm plus 0.001 mm minus 0.001 mm}{scalable}%
+% espace entre deux puncta inclinata ascendants
+\grecreatedim{ascendingpunctuminclinatumshift}{-0.4802 mm plus 0.001 mm minus 0.001 mm}{scalable}%
+% espace entre un punctum inclinatum et un punctum inclinatum deminutum,
+% ascendants
+\grecreatedim{ascendingpunctuminclinatumanddebilisshift}{-0.3601 mm plus 0.001 mm minus 0.001 mm}{scalable}%
+% espace entre deux puncta inclinata ascendants, ambitus de tierce
+\grecreatedim{ascendingpunctuminclinatumbigshift}{0.7565 mm plus 0.001 mm minus 0.001 mm}{scalable}%
+% espace entre deux puncta inclinata ascendants, ambitus de quarte ou de quinte
+\grecreatedim{ascendingpunctuminclinatummaxshift}{1.7865 mm plus 0.001 mm minus 0.001 mm}{scalable}%
+% espace entre un punctum inclinatum et un glyphe (autre qu'une barre) un ton
+% au-dessous (avec @)
+\grecreatedim{descendinginclinatumtonobarshift}{0.2401 mm plus 0.001 mm minus 0.001 mm}{scalable}%
+% espace entre un punctum inclinatum et un glyphe (autre qu'une barre) deux tons
+% au-dessous (avec @)
+\grecreatedim{descendinginclinatumtonobarbigshift}{0.9604 mm plus 0.001 mm minus 0.001 mm}{scalable}%
+% espace entre un punctum inclinatum et un glyphe (autre qu'une barre) trois ou
+% quatre tons au-dessous (avec @)
+\grecreatedim{descendinginclinatumtonobarmaxshift}{2.1609 mm plus 0.001 mm minus 0.001 mm}{scalable}%
+% espace entre un punctum inclinatum et un glyphe (autre qu'une barre) un ton
+% au-dessus (avec @)
+\grecreatedim{ascendinginclinatumtonobarshift}{0.2401 mm plus 0.001 mm minus 0.001 mm}{scalable}%
+% espace entre un punctum inclinatum et un glyphe (autre qu'une barre) deux tons
+% au-dessus (avec @)
+\grecreatedim{ascendinginclinatumtonobarbigshift}{0.7203 mm plus 0.001 mm minus 0.001 mm}{scalable}%
+% espace entre un punctum inclinatum et un glyphe (autre qu'une barre) trois ou
+% quatre tons au-dessus (avec @)
+\grecreatedim{ascendinginclinatumtonobarmaxshift}{1.4406 mm plus 0.001 mm minus 0.001 mm}{scalable}%
+% espace entre deux puncta inclinata descendants en montée mélodique
+\grecreatedim{descendingpunctuminclinatumascendingshift}{-0.4802 mm plus 0.001 mm minus 0.001 mm}{scalable}%
+% espace entre deux puncta inclinata ascendants en descente mélodique
+\grecreatedim{ascendingpunctuminclinatumdescendingshift}{-0.4802 mm plus 0.001 mm minus 0.001 mm}{scalable}%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% barres
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% la mention (NA) indique que l'instruction n'est valable que pour le nouvel
+% algorithme d'espacement (New Algorithm). La mention (OA) pour l'ancien (Old
+% Algorithm).
+
+% espace entre les deux barres de la double-barre [total = 1 punctum]
+\grecreatedim{divisiofinalissep}{1.2005 mm}{scalable}%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% barres dans une syllabe [4/3 punctum]
+% virgula
+\grecreatedim{bar@virgula}{1.9208 mm plus 2.8812 mm minus 0.4802 mm}{scalable}%
+% quart de barre
+\grecreatedim{bar@minima}{1.9208 mm plus 2.8812 mm minus 0.4802 mm}{scalable}%
+% demi-barre
+\grecreatedim{bar@minor}{1.9208 mm plus 2.8812 mm minus 0.4802 mm}{scalable}%
+% barre pleine
+\grecreatedim{bar@maior}{1.9208 mm plus 2.8812 mm minus 0.4802 mm}{scalable}%
+% double-barre
+\grecreatedim{bar@finalis}{1.9208 mm plus 2.8812 mm minus 0.4802 mm}{scalable}%
+% barres dominicaines
+\grecreatedim{bar@dominican}{1.9208 mm plus 2.8812 mm minus 0.4802 mm}{scalable}%
+% versions utilisées pour des notes basses avec une virgula ou un quart de barre
+\grecreatedim{bar@virgula@short}{1.4406 mm plus 1.4406 mm minus 0.4802 mm}{scalable}%
+\grecreatedim{bar@minima@short}{1.4406 mm plus 1.4406 mm minus 0.4802 mm}{scalable}%
+% espace ajouté avant la double-barre finale (OA) [1 punctum]
+\grecreatedim{bar@finalfinalis}{1.4406 mm plus 1.4406 mm minus 0.7203 mm}{scalable}%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% barres ayant leur propre syllabe avec du texte correspondant en-dessous (NA)
+% Une dimension plus ou minus ici entraînerait des problèmes [3/2 punctum]
+% virgula
+\grecreatedim{bar@virgula@standalone@text}{2.1609 mm}{scalable}%
+% quart de barre
+\grecreatedim{bar@minima@standalone@text}{2.1609 mm}{scalable}%
+% demi-barre
+\grecreatedim{bar@minor@standalone@text}{2.1609 mm}{scalable}%
+% barre pleine
+\grecreatedim{bar@maior@standalone@text}{2.1609 mm}{scalable}%
+% double-barre
+\grecreatedim{bar@finalis@standalone@text}{2.1609 mm}{scalable}%
+% barres dominicaines
+\grecreatedim{bar@dominican@standalone@text}{2.1609 mm}{scalable}%
+% versions utilisées pour des notes basses avec une virgula ou un quart de barre
+\grecreatedim{bar@virgula@standalone@text@short}{1.908 mm}{scalable}%
+\grecreatedim{bar@minima@standalone@text@short}{1.908 mm}{scalable}%
+% espace total avant la double-barre finale, non supplémentaire
+\grecreatedim{bar@finalfinalis@standalone@text}{2.8812 mm}{scalable}%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% barres ayant leur propre syllabe sans texte correspondant en-dessous (NA)
+% Une dimension plus ou minus ici entraînerait des problèmes [3/2 punctum]
+% virgula
+\grecreatedim{bar@virgula@standalone@notext}{2.1609 mm}{scalable}%
+% quart de barre
+\grecreatedim{bar@minima@standalone@notext}{2.1609 mm}{scalable}%
+% demi-barre
+\grecreatedim{bar@minor@standalone@notext}{2.1609 mm}{scalable}%
+% barre pleine
+\grecreatedim{bar@maior@standalone@notext}{2.1609 mm}{scalable}%
+% double-barre
+\grecreatedim{bar@finalis@standalone@notext}{2.1609 mm}{scalable}%
+% barres dominicaines
+\grecreatedim{bar@dominican@standalone@notext}{2.1609 mm}{scalable}%
+% versions utilisées pour des notes basses avec une virgula ou un quart de barre
+\grecreatedim{bar@virgula@standalone@notext@short}{1.908 mm}{scalable}%
+\grecreatedim{bar@minima@standalone@notext@short}{1.908 mm}{scalable}%
+% espace total avant la double-barre finale, non supplémentaire
+\grecreatedim{bar@finalfinalis@standalone@notext}{2.8812 mm}{scalable}%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% texte à texte autour des barres
+% espace minimal entre les lettres de syllabes distinctes pour le texte autour
+% des barres (NA) [1 punctum]
+\grecreatedim{interwordspacetext@bars}{1.4406 mm}{scalable}%
+% espace minimal entre les lettres de syllabes distinctes pour le texte autour
+% des barres, texte + bloc Euouae [4/3 punctum]
+\grecreatedim{interwordspacetext@bars@euouae}{1.9208 mm}{scalable}%
+% espace minimal entre les lettres de syllabes distinctes pour le texte autour
+% des barres, sans texte après [1 punctum]
+\grecreatedim{interwordspacetext@bars@notext}{1.4406 mm}{scalable}%
+% espace minimal entre les lettres de syllabes distinctes pour le texte autour
+% des barres, sans texte + bloc Euouae [4/3 punctum]
+\grecreatedim{interwordspacetext@bars@notext@euouae}{1.9208 mm}{scalable}%
+% espace élastique qui sera ajouté autour des barres (NA)
+\grecreatedim{bar@rubber}{0 mm plus 0.2401 mm minus 0.2401 mm}{scalable}%
+% ajustement vers la gauche d'une altération suivant une barre (sorte de
+% moraadjustmentbar) [1/3 punctum]
+\grecreatedim{alterationadjustmentbar}{0.4802 mm}{scalable}%
+% espace supplémentaire ajouté autour des barres qui sont précédées d’un guidon
+% et suivies d’une clé
+\grecreatedim{spacearoundclefbars}{0 mm plus 0.001 mm minus 0.001 mm}{scalable}%
+% espace entre le texte de la syllabe précédente et le texte associé à une barre
+% (OA) [1 punctum]
+\grecreatedim{textbartextspace}{1.4406 mm plus 1.4406 mm minus 0.001 mm}{scalable}%
+% espace minimal entre une note et une barre (OA) [5/3 punctum]
+\grecreatedim{notebarspace}{2.401 mm plus 1.4406 mm minus 0.2401 mm}{scalable}%
+% Décalage maximum entre une barre et son texte associé lorsque le texte est
+% placé à gauche de la barre (NA) [2 punctum]
+\grecreatedim{maxbaroffsettextleft}{2.8812 mm}{scalable}%
+% Décalage maximum entre une barre et son texte associé lorsque le texte est
+% placé à droite de la barre (NA) [1 punctum]
+\grecreatedim{maxbaroffsettextright}{1.4406 mm}{scalable}%
+% Décalage maximum entre un élément qui n'est pas une barre (ie quelque chose
+% comme `*()` dans le fichier gabc) et son texte associé lorsque le texte
+% passe à gauche de l'élément (NA)
+\grecreatedim{maxbaroffsettextleft@nobar}{120 mm}{scalable}%
+% Décalage maximum entre un élément qui n'est pas une barre (ie quelque chose
+% comme `*()` dans le fichier gabc) et son texte associé lorsque le texte
+% passe à droite de l'élément (NA)
+\grecreatedim{maxbaroffsettextright@nobar}{120 mm}{scalable}%
+% Décalage maximum entre une barre et son texte associé lorsque le texte va à
+% gauche de la barre et que la barre termine une ligne (ie quelque chose comme
+% `text(::z)` dans le fichier gabc) (NA)
+\grecreatedim{maxbaroffsettextleft@eol}{0 mm}{scalable}%
+% Décalage maximum entre une barre et son texte associé lorsque le texte va à
+% droite de la barre et que la barre termine une ligne (ie quelque chose comme
+% `text(::z)` dans le fichier gabc) (NA)
+\grecreatedim{maxbaroffsettextright@eol}{0 mm}{scalable}%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% initiale
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% espace entre l'initiale et le début de la partition [1 punctum]
+\grecreatedim{afterinitialshift}{1.4406 mm}{scalable}%
+% espace avant l'initiale [1 punctum]
+\grecreatedim{beforeinitialshift}{1.4406 mm}{scalable}%
+% espace pour forcer la largeur accordée à l'initiale. Ignoré si 0
+\grecreatedim{manualinitialwidth}{0 mm}{scalable}%
+% largeur minimum de l'initiale. Ignoré si manualinitialwidth ≠ 0
+\grecreatedim{minimalinitialwidth}{9 mm}{scalable}%
+% espace additionnel vertical pour l'initiale (+ ou -)
+\grecreatedim{initialraise}{0 mm}{scalable}%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% annotation et commentary
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% espace entre les lignes des annotations
+\grecreatedim{annotationseparation}{0.35 mm}{scalable}%
+% espace additionnel vertical pour l'annotation (+ ou -)
+\grecreatedim{annotationraise}{-2.5 mm}{scalable}%
+% espace entre les lignes pour le commentary
+\grecreatedim{commentaryseparation}{0.25 mm}{scalable}%
+% espace additionnel vertical pour le commentary (+ ou -)
+% base de la box du commentary aligné avec le haut de la box de la partition
+\grecreatedim{commentaryraise}{2.5 mm}{scalable}%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% clés et début de ligne
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% espace élastique pour le début des lignes après la clé [2 punctum]
+\grecreatedim{afterclefnospace}{0 mm plus 2.8812 mm minus 0 mm}{scalable}%
+% quand \gresetbolshifts{enable} (valeur par défaut), espace minimum entre le
+% début de la ligne et le texte de la première syllabe [1/3 punctum]
+\grecreatedim{minimalspaceatlinebeginning}{0.4802 mm}{scalable}%
+% espace en début de ligne s'il n'y a pas de clé [1 punctum]
+\grecreatedim{noclefspace}{1.4406 mm}{scalable}%
+% espace autour d'un changement de clé [2 punctum]
+\grecreatedim{clefchangespace}{2.8812 mm plus 1.4406 mm minus 0.4802 mm}{scalable}%
+% espace après la clé en début de ligne [3/2 punctum]
+\grecreatedim{spaceafterlineclef}{2.1609 mm plus 0.4802 mm minus 0.1441 mm}{scalable}%
+% espace après la clé en début de ligne quand la clé et la première note sont
+% distantes verticalement (eg c4 d) [4/3 punctum]
+\grecreatedim{shortspaceafterlineclef}{1.9208 mm plus 0.2401 mm minus 0.2401 mm}{scalable}%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% espaces verticaux
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% signes de chorale
+
+% valeur pour décaler vers le bas les signes de chorale: bas, qui ne sont pas
+% inférieurs à la note; hauts, qui sont entre deux lignes; bas, qui sont entre
+% deux lignes et en-dessous de la note
+\grecreatedim{choralsigndownshift}{0.0911 mm}{scalable}%
+% valeur pour décaler vers le haut les signes de chorale: hauts, qui sont sur
+% une ligne; bas, qui sont sur une ligne et en-dessous de la note
+\grecreatedim{choralsignupshift}{0.4556 mm}{scalable}%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% texte, traduction, texte au-dessus des portées
+
+% espace entre les lignes de portée et la base du texte [14 pt]
+\grecreatedim{spacelinestext}{5.6444 mm}{scalable}%
+% espace sous le texte
+\grecreatedim{spacebeneathtext}{0 mm}{scalable}%
+% espace pour la traduction (texte en 2e ligne) [11 pt]
+\grecreatedim{translationheight}{3.8805 mm}{scalable}%
+% espace au-dessus des lignes de portée
+\grecreatedim{spaceabovelines}{0 mm plus 2 mm}{scalable}%
+% nombre de notes hautes qui peuvent être présentes sans provoquer l'ajout
+% d'espace vertical supplémentaire entre ces notes ce qui se trouve au-dessus
+% (eg une ligne de texte à chanter). Ici, 0 veut dire que toutes les notes au-
+% dessus de la portée sont prises en compte
+\grechangecount{additionaltopspacethreshold}{0}%
+% la même chose pour le rapport entre les notes et le texte des balises <alt>
+\grechangecount{additionaltopspacealtthreshold}{0}%
+% la même chose pour la notation nabc
+\grechangecount{additionaltopspacenabcthreshold}{4}%
+% espace supplémentaire par note entre les lignes et la base du texte
+\grecreatedim{noteadditionalspacelinestext}{1.2005 mm}{scalable}%
+% nombre de notes basses dont la présence entraînera pour chacune l'ajout de
+% noteadditionalspacelinestext. Ici, 3 veut dire que a, b et c sont prises en
+% compte
+\grechangecount{noteadditionalspacelinestextthreshold}{3}%
+% distance du texte des balises <alt> avec les lignes de portée
+\grecreatedim{abovelinestextraise}{-1.2 mm}{scalable}%
+% distance verticale ajoutée au-dessus du texte des balises <alt> (doit être
+% plus grand que la hauteur du texte pour être pris en compte) [16 pt]
+\grecreatedim{abovelinestextheight}{5.6444 mm}{scalable}%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% accolades, crochets, parenthèses et slur (liaison courbe)
+
+% distance supplémentaire pour la parenthèse au-dessus des barres
+\grecreatedim{braceshift}{0 mm}{scalable}%
+% distance supplémentaire pour l'accent au-dessus d'une accolade
+\grecreatedim{curlybraceaccentusshift}{-0.5 mm}{scalable}%
+% valeur d'élévation d'une slur supérieure par rapport à la ligne de base d'une
+% note de même hauteur
+\grecreatedim{overslurshift}{0.5 mm}{scalable}%
+% valeur d'élévation d'une slur inférieure par rapport à la ligne de base d'une
+% note de même hauteur
+\grecreatedim{underslurshift}{0.1 mm}{scalable}%
+% distance pour un signe rare (semicirculus, etc.)
+\grecreatedim{raresignshift}{1.8302 mm}{scalable}%
+% distance permettant de décaler un crochet vers le haut lorsque la note la plus
+% basse entre les crochets est sur une ligne ou en dessous de la portée
+\grecreatedim{bracketupshift}{0.3 mm}{scalable}%
+% distance pour décaler un crochet vers le bas lorsque la note la plus basse
+% entre les crochets n'est ni sur une ligne ni en dessous de la portée
+\grecreatedim{bracketdownshift}{0.4 mm}{scalable}%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% signes rythmiques
+
+% décalage pour un épisème horizontal en position basse sur une note située
+% entre deux lignes
+\grecreatedim{overhepisemalowshift}{-0.1 mm}{scalable}%
+% décalage pour un épisème horizontal en position haute sur une note située
+% entre deux lignes
+\grecreatedim{overhepisemahighshift}{1 mm}{scalable}%
+% décalage pour un épisème horizontal en position basse sous une note située
+% entre deux lignes
+\grecreatedim{underhepisemalowshift}{0 mm}{scalable}%
+% décalage pour un épisème horizontal en position haute sous une note située
+% entre deux lignes
+\grecreatedim{underhepisemahighshift}{1 mm}{scalable}%
+% décalage pour un épisème horizontal en position médiane entre deux lignes
+\grecreatedim{hepisemamiddleshift}{0.55 mm}{scalable}%
+% décalage pour un épisème vertical en position basse entre deux lignes
+\grecreatedim{vepisemalowshift}{-0.1262 mm}{scalable}%
+% décalage pour un épisème vertical en position haute entre deux lignes
+\grecreatedim{vepisemahighshift}{0.6634 mm}{scalable}%
+% décalage pour un punctum mora pour une note située sur une ligne
+\grecreatedim{linepunctummorashift}{0 mm}{scalable}%
+% décalage pour un punctum mora pour une note située entre deux lignes
+\grecreatedim{spacepunctummorashift}{0 mm}{scalable}%
+% décalage pour un punctum mora pour la deuxième note d'un pes (d'ambitus de
+% seconde) située entre deux lignes
+\grecreatedim{spaceamonepespunctummorashift}{0 mm}{scalable}%
+% décalage pour un punctum mora pour la deuxième note d'un porrectus située sur
+% une ligne
+\grecreatedim{lineporrectuspunctummorashift}{0 mm}{scalable}%
+% décalage pour un punctum mora pour la deuxième note d'un porrectus située
+% entre deux lignes
+\grecreatedim{spaceporrectuspunctummorashift}{0 mm}{scalable}%

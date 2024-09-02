@@ -1,0 +1,26 @@
+%%%
+%%%	commandes pour utiliser mechtildis
+%%%
+
+%%%	appel de la fonte
+\greloadholehollowfonts{false}
+\gresetgregoriofontscaled{mechtildis}{17307}
+
+%%% espaces propres
+\greloadspaceconf{mechtildis}
+
+%%%	gestion des glyphes ajourés
+\grechangecavumglyph{Punctum}{mechtildis@17307}{PunctumCavum}[mechtildis@17307][PunctumCavumHole]%
+\grechangecavumglyph{LineaPunctum}{mechtildis@17307}{LineaPunctumCavum}[mechtildis@17307][LineaPunctumCavumHole]%
+\grechangecavumglyph{DescendensPunctumInclinatum}{mechtildis@17307}{PunctumCavumInclinatum}[mechtildis@17307][PunctumCavumInclinatumHole]%
+\grechangecavumglyph{PunctumInclinatumAuctus}{mechtildis@17307}{PunctumCavumInclinatumAuctus}[mechtildis@17307][PunctumCavumInclinatumAuctusHole]%
+\grechangecavumglyph{AscendensOriscus}{mechtildis@17307}{AscendensOriscusCavum}[mechtildis@17307][AscendensOriscusCavumHole]%
+\grechangecavumglyph{DescendensOriscus}{mechtildis@17307}{DescendensOriscusCavum}[mechtildis@17307][DescendensOriscusCavumHole]%
+\grechangecavumglyph{OriscusDeminutus}{mechtildis@17307}{OriscusCavumDeminutus}[mechtildis@17307][OriscusCavumDeminutusHole]%
+
+%%%	gestion de quelques glyphes spéciaux
+\gresetbracerendering{font}
+\grechangeglyph{StrophaAucta}{*}{StrophaAuctaLongtail}
+
+%%% lignes visibles derrière les altérations
+\gresetlinesbehindalteration{visible}
