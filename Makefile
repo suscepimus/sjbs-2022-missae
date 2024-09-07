@@ -12,7 +12,7 @@ fideles:
 messe:
 	mkdir $(INPUT)
 	cp modeles/fideles.tex $(INPUT)/$(INPUT)-fideles.tex
-	cp modeles/pieces.tex $(INPUT)/$(INPUT)-pieces.tex
+# 	cp modeles/pieces.tex $(INPUT)/$(INPUT)-pieces.tex
 	cp modeles/programme.tex $(INPUT)/$(INPUT)-programme.tex
 
 check:

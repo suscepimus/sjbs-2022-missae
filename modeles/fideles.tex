@@ -4,17 +4,37 @@
 
 %%%%%%% taille de l'ouvrage
 \usepackage[%
-			margin= 7 mm% marges, option toutes égales
+			margin= 6 mm% marges, option toutes égales
 			]{geometry}% pour les formats
 
 \usepackage{fontspec}
 \usepackage[autocompile]{gregoriotex}
-\usepackage{libertine}
+% \usepackage{libertine}
+\usepackage{Alegreya}
+
 
 \usepackage{xcolor}
 \definecolor{gregoriocolor}{cmyk}{0,0,0,1}% pour avoir du noir uniquement
 
-\usepackage[francais]{babel}
+% \usepackage[francais]{babel}
+
+\catcode`: \active
+\protected\def:{\,\string:}
+\catcode`; \active
+\protected\def;{\,\string;}
+\catcode`! \active
+\protected\def!{\,\string!}
+\catcode`? \active
+\protected\def?{\,\string?}
+
+% pour composer avec tout le texte à imprimer :
+% indentation réduite
+\setlength\parindent{1ex}
+% augmenter la difficulté à mettre des césures
+\lefthyphenmin=29
+\righthyphenmin=29
+% étirer les lignes plutôt que de couper
+\sloppy
 
 \begin{document}
 
@@ -22,6 +42,8 @@
 
 \def\GreStar{\textcolor{gregoriocolor}{*}}
 \def\GreDagger{\textcolor{gregoriocolor}{†}}
+\gresetspecial{V/}{\Vbar\hspace{-.5ex}.}
+\gresetspecial{Ps}{\textit{Ps.}}
 \grechangestyle{firstword}{\sc}
 \grechangestyle{annotation}{\sc}
 \grechangestaffsize{13}
