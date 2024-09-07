@@ -1,0 +1,201 @@
+% !TEX TS-program = LuaLaTex+se
+%%%%%%% préambule, type de document
+\documentclass[10pt,a5paper]{article}%
+
+%%%%%%% taille de l'ouvrage
+\usepackage[%
+			margin= 6 mm% marges, option toutes égales
+			]{geometry}% pour les formats
+
+\usepackage{fontspec}
+\usepackage[autocompile]{gregoriotex}
+% \usepackage{libertine}
+\usepackage{Alegreya}
+
+
+\usepackage{xcolor}
+\definecolor{gregoriocolor}{cmyk}{0,0,0,1}% pour avoir du noir uniquement
+
+% \usepackage[francais]{babel}
+
+\catcode`: \active
+\protected\def:{\,\string:}
+\catcode`; \active
+\protected\def;{\,\string;}
+\catcode`! \active
+\protected\def!{\,\string!}
+\catcode`? \active
+\protected\def?{\,\string?}
+
+% pour composer avec tout le texte à imprimer :
+% indentation réduite
+\setlength\parindent{1ex}
+% augmenter la difficulté à mettre des césures
+\lefthyphenmin=29
+\righthyphenmin=29
+% étirer les lignes plutôt que de couper
+\sloppy
+
+\begin{document}
+
+\input{mechtildis.tex}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\def\GreStar{\textcolor{gregoriocolor}{*}}
+\def\GreDagger{\textcolor{gregoriocolor}{†}}
+\gresetspecial{V/}{\Vbar\hspace{-.5ex}.}
+\gresetspecial{Ps}{\textit{Ps.}}
+\grechangestyle{firstword}{\sc}
+\grechangestyle{annotation}{\sc}
+\grechangestaffsize{13}
+\newcommand\traduction[1]{{\small\it #1}}
+\def\separateur{\vspace{1em plus 1em minus 1em}\centerline{\rule{5em}{0.3pt}}\vspace{1em plus 1em minus 1em}}
+\grechangedim{baselineskip}{40pt}{scalable}
+\grechangedim{spacelinestext}{2.8ex}{scalable}
+\grechangestyle{initial}{\fontsize{31}{31}\selectfont}
+\grechangedim{afterinitialshift}{1.1 mm}{scalable}
+\grechangedim{beforeinitialshift}{1.1 mm}{scalable}
+\pagestyle{empty}
+\twocolumn
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% changer ici le numéro de l'ordinaire
+\def\OrdinaireNum{XI}
+
+% titre du dimanche
+\section*{24\textsuperscript{e} dimanche du TO (B)}
+% \textsuperscript{e}
+% dimanche en carême
+% dimanche du temps ordinaire
+% dimanche de Pâques
+% dimanche de l'Avent
+
+\vspace{1em plus 1em minus 1em}
+
+
+\subsubsection*{Introït}
+\gregorioscore{gabc/IN-DaPacem-Sans}
+
+\medskip
+
+\Vbar.~Lætátus sum in his quæ dicta sunt mihi: in domum Dómini íbimus.
+
+	\traduction{Donnez la paix, Seigneur, à ceux qui s’en tiennent à
+	vous, que vos prophètes soient trouvés fidèles; exaucez les
+	prières de votre serviteur, et de votre peuple, Israël.
+	\Vbar.~Je me suis réjoui de ces paroles qui m’ont été dites: Nous
+	irons dans la maison du Seigneur.}
+
+	\separateur
+
+\gregorioscore{gabc/KY-\OrdinaireNum-B}
+
+	\separateur
+
+\gregorioscore{gabc/GL-\OrdinaireNum}
+
+	% \separateur
+
+\subsubsection*{Psaume 114} % changer le numéro
+
+\textbf{\Rbar\ Je marcherai en présence du Seigneur sur la terre des vivants.} % refrain du psaume
+
+\vspace{1ex plus 1ex minus 1ex}
+
+\noindent J’\underline{a}ime le Seigneur:\\
+il entend le cr\underline{i} de ma prière;\\
+\textbf{il incline vers m\underline{o}i son oreille:}\\
+\textbf{toute ma v\underline{i}e, je l’invoquerai.}
+
+\noindent J’étais pris dans les filets de la mort, retenu dans les li\underline{e}ns de l’abîme,\\
+j’éprouvais la trist\underline{e}sse et l’angoisse;\\
+\textbf{j’ai invoqué le n\underline{o}m du Seigneur:}\\
+\textbf{«Seigneur, je t’en pr\underline{i}e, délivre-moi!»\quad\Rbar}
+
+\noindent Le Seigneur est just\underline{i}ce et pitié,\\
+notre Die\underline{u} est tendresse.\\
+\textbf{Le Seigneur déf\underline{e}nd les petits:}\\
+\textbf{j’étais f\underline{a}ible, il m’a sauvé.}
+
+\noindent Il a sauvé mon \underline{â}me de la mort,\\
+gardé mes yeux des larmes et mes pi\underline{e}ds du faux pas.\\
+\textbf{Je marcherai en prés\underline{e}nce du Seigneur}\\
+\textbf{sur la t\underline{e}rre des vivants.\quad\Rbar}
+
+	\separateur
+
+\gregorioscore{gabc/AL-TimebuntGentes-Sans}
+
+\Vbar.~Timébunt gentes nomen tuum, Dómine: et omnes reges terræ glóriam tuam.
+
+	\traduction{Les nations craindront votre nom, Seigneur: et tous les rois
+	de la terre, votre gloire.}
+
+	\separateur
+
+\gregorioscore{gabc/CR-I-Alt}
+
+	% \separateur
+
+% \subsubsection*{Offertoire}
+% \gregorioscore{gabc/}
+
+% 	\traduction{}
+
+	% \separateur
+
+\gregorioscore{gabc/SA-\OrdinaireNum}
+
+	\separateur
+
+\gregorioscore{gabc/VA-Pater-A}
+
+	\separateur
+
+\gregorioscore{gabc/AG-\OrdinaireNum}
+
+	% \separateur
+
+\subsubsection*{Communion}
+\gregorioscore{gabc/CO-QuiVultVenire-Sans}
+
+\medskip
+
+	\traduction{Qui veut venir à ma suite, qu’il renonce à lui-même, et qu’il
+	prenne sa croix, et qu’il me suive.}
+
+\Vbar.~Benedícam Dóminum in omni témpore: semper laus eius in ore meo.
+\Vbar.~In Dómino laudábitur ánima mea: áudiant mansuéti, et læténtur.
+
+	\traduction{\Vbar.~Je bénirai le Seigneur en tout temps, sa louange sans cesse à
+	mes lèvres. \Vbar.~Je me glorifierai dans le Seigneur: que les pauvres m'entendent
+	et soient en fête!}
+
+	% \separateur
+
+\subsubsection*{Sortie}
+\gregorioscore{gabc/HF-OLux}
+
+\medskip
+
+	\traduction{Lumière, heureuse Trinité, qui es souveraine Unité, quand
+	l’astre de feu se retire, répands en nos cœurs ta clarté.}
+
+	\traduction{2. À toi
+	nos hymnes du matin, à toi nos cantiques du soir, à toi, pour les
+	siècles des siècles, la prière de notre gloire.}
+
+	\traduction{3. Nous prions le
+	Christ et le Père, et l’Esprit du Père et du Christ: ô Trinité une
+	et puissante, daigne écouter ceux qui te prient. Amen.}
+
+
+\separateur
+
+\vfill
+
+Prochaine messe grégorienne: samedi 12 octobre à 18h45.
+
+\end{document}
