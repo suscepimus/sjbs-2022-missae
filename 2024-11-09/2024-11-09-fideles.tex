@@ -1,0 +1,206 @@
+% !TEX TS-program = LuaLaTex+se
+%%%%%%% préambule, type de document
+\documentclass[10pt,a5paper]{article}%
+
+%%%%%%% taille de l'ouvrage
+\usepackage[%
+			margin= 6 mm% marges, option toutes égales
+			]{geometry}% pour les formats
+
+\usepackage{fontspec}
+\usepackage[autocompile]{gregoriotex}
+% \usepackage{libertine}
+% \usepackage{Alegreya}
+\setmainfont{Alegreya}[SmallCapsFont={* SC},ItalicFeatures={SmallCapsFont={Alegreya SC Italic}}]
+
+\usepackage{xcolor}
+\definecolor{gregoriocolor}{cmyk}{0,0,0,1}% pour avoir du noir uniquement
+
+% \usepackage[francais]{babel}
+
+\catcode`: \active
+\protected\def:{\,\string:}
+\catcode`; \active
+\protected\def;{\,\string;}
+\catcode`! \active
+\protected\def!{\,\string!}
+\catcode`? \active
+\protected\def?{\,\string?}
+
+% pour composer avec tout le texte à imprimer :
+% indentation réduite
+\setlength\parindent{1ex}
+% augmenter la difficulté à mettre des césures
+\lefthyphenmin=29
+\righthyphenmin=29
+% étirer les lignes plutôt que de couper
+\sloppy
+
+\begin{document}
+
+\input{mechtildis.tex}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\def\GreStar{\textcolor{gregoriocolor}{*}}
+\def\GreDagger{\textcolor{gregoriocolor}{†}}
+\gresetspecial{V/}{\Vbar\hspace{-.5ex}.}
+\gresetspecial{Ps}{\textit{Ps.}}
+\grechangestyle{firstword}{\sc}
+\grechangestyle{annotation}{\sc}
+\grechangestaffsize{13}
+\newcommand\traduction[1]{{\small\it #1}}
+\def\separateur{\vspace{1em plus 1em minus 1em}\centerline{\rule{5em}{0.3pt}}\vspace{1em plus 1em minus 1em}}
+\grechangedim{baselineskip}{40pt}{scalable}
+\grechangedim{spacelinestext}{2.8ex}{scalable}
+\grechangestyle{initial}{\fontsize{31}{31}\selectfont}
+\grechangedim{afterinitialshift}{1.1 mm}{scalable}
+\grechangedim{beforeinitialshift}{1.1 mm}{scalable}
+\pagestyle{empty}
+\twocolumn
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% changer ici le numéro de l'ordinaire
+\def\OrdinaireNum{XI}
+
+% titre du dimanche
+\section*{32\textsuperscript{e} dimanche du TO (B)}
+% \textsuperscript{e}
+% dimanche en carême
+% dimanche du temps ordinaire
+% dimanche de Pâques
+% dimanche de l'Avent
+
+\vspace{1em plus 1em minus 1em}
+
+
+\subsubsection*{Introït}
+\gregorioscore{gabc/IN-IntretOratio-Sans}
+
+\medskip
+
+\Vbar.~Dómine Deus salútis meæ:
+in die clamávi, et nocte coram te.
+
+	\traduction{Que mon oraison soit introduite en votre présence:
+prêtez l’oreille à ma prière, Seigneur.
+	\Vbar.~Seigneur Dieu de mon salut:
+de jour, et de nuit, j’ai lancé devant vous mon appel.}
+
+	\separateur
+	% \bigskip
+
+\gregorioscore{gabc/KY-\OrdinaireNum-B}
+
+	\separateur
+	% \medskip
+
+\gregorioscore{gabc/GL-\OrdinaireNum}
+
+	% \separateur
+
+\subsubsection*{Psaume 89} % changer le numéro
+
+\textbf{\Rbar\ Rassasie-nous de ton amour, Seigneur: nous serons dans la joie.} % refrain du psaume
+
+\vspace{1ex plus 1ex minus 1ex}
+
+\noindent Le Seigneur garde à jam\underline{a}is sa fidélité,\\
+il fait just\underline{i}ce aux opprimés;\\
+\textbf{aux affamés, il d\underline{o}nne le pain;}\\
+\textbf{le Seigneur dél\underline{i}e les enchaînés.}
+
+\noindent Le Seigneur ouvre les ye\underline{u}x des aveugles,\\
+le Seigneur redr\underline{e}sse les accablés,\\
+\textbf{le Seigneur \underline{a}ime les justes,}\\
+\textbf{le Seigneur prot\underline{è}ge l’étranger.}
+
+\noindent Il soutient la ve\underline{u}ve et l’orphelin,\\
+il égare les p\underline{a}s du méchant.\\
+\textbf{D’âge en âge, le Seigne\underline{u}r régnera:}\\
+\textbf{ton Dieu, ô Si\underline{o}n, pour toujours!}
+
+	\separateur
+	% \bigskip
+
+\gregorioscore{gabc/AL-QuiPosuit-Sans}
+
+\medskip
+
+\Vbar.~Qui pósuit
+fines tuos pacem,
+et ádipe fruménti
+sátiat te.
+
+	\traduction{Lui qui a établi tes frontières comme havre de paix,
+et qui te rassasie de la fleur du froment.}
+
+	\separateur
+	% \bigskip
+
+\gregorioscore{gabc/CR-I-Alt}
+
+	% \separateur
+
+\subsubsection*{Prière pour les vocations}
+Seigneur, nous croyons que Tu appelles tout homme à aimer et à servir ses frères et sœurs.
+
+Tu appelles les croyants à chercher les chemins de l’amour que Tu nous offres.
+
+Tu demandes aux Chrétiens d’annoncer l’É\-van\-gile en suivant les pas de Jésus, en cherchant la sainteté.
+
+Nous t’en prions:
+Donne à Ton Église, au diocèse de Paris en particulier,
+la joie de voir naître et grandir de nouvelles vocations de prê\-tres par amour pour Toi et pour tous ceux que Tu aimes.
+
+Que les familles, les paroisses et tous les groupes chrétiens soient des lieux où s’é\-pa\-nouis\-sent toutes les vocations: dans la vie laïque, dans le mariage ou dans le célibat, dans la vie consacrée et la vie religieuse,
+dans les ministères de prêtre et de diacre.
+
+Que chacun éprouve la joie de se savoir aimé, infiniment aimé de Toi, au point de désirer met\-tre sa vie au service de Ton amour.
+
+Nous Te le demandons à Toi qui vis et règnes pour les siècles des siècles. Amen!
+
+	\separateur
+
+\gregorioscore{gabc/SA-\OrdinaireNum}
+
+	% \separateur
+
+\gregorioscore{gabc/VA-Pater-A}
+
+	\separateur
+
+\gregorioscore{gabc/AG-\OrdinaireNum}
+
+	% \separateur
+
+\subsubsection*{Communion}
+\gregorioscore{gabc/CO-DominusRegit-Sans}
+
+\medskip
+
+	\traduction{Le Seigneur me conduit,
+et rien ne me manquera:
+sur une aire de pâturage, voilà où il m’a installé:
+au bord d’une eau revigorante il m’a fait parvenir.}
+
+	% \separateur
+
+\subsubsection*{Sortie}
+\gregorioscore{gabc/AN-SubTuum}
+
+\medskip
+
+	\traduction{Sous l'abri de ta miséricorde, nous nous réfugions,
+	Sainte Mère de Dieu. Ne méprise pas nos prières quand nous
+	sommes dans l'épreuve, mais de tous les dangers délivre-nous
+	toujours, Vierge glorieuse et bénie.}
+
+\separateur
+
+\vfill
+
+Prochaine messe grégorienne: samedi 14 décembre à 18h45. Venez chanter avec nous!
+
+\end{document}
