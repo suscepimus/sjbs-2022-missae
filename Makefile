@@ -21,5 +21,8 @@ check:
 clean:
 	rm *.aux *.gaux *.log gabc/*.glog gabc/*.gtex
 
+view:
+	open -a Preview *.pdf
+
 %:
 	@:
