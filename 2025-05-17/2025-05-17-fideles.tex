@@ -1,0 +1,219 @@
+% !TEX TS-program = LuaLaTex+se
+%%%%%%% préambule, type de document
+\documentclass[10pt,a5paper]{article}%
+
+%%%%%%% taille de l'ouvrage
+\usepackage[%
+			margin= 6 mm% marges, option toutes égales
+			]{geometry}% pour les formats
+
+\usepackage{fontspec}
+\usepackage[autocompile]{gregoriotex}
+% \usepackage{libertine}
+% \usepackage{Alegreya}
+\setmainfont{Alegreya}[SmallCapsFont={* SC},ItalicFeatures={SmallCapsFont={Alegreya SC Italic}}]
+
+\usepackage{xcolor}
+\definecolor{gregoriocolor}{cmyk}{0,0,0,1}% pour avoir du noir uniquement
+
+% \usepackage[francais]{babel}
+
+\catcode`: \active
+\protected\def:{\,\string:}
+\catcode`; \active
+\protected\def;{\,\string;}
+\catcode`! \active
+\protected\def!{\,\string!}
+\catcode`? \active
+\protected\def?{\,\string?}
+
+% pour composer avec tout le texte à imprimer :
+% indentation réduite
+\setlength\parindent{1ex}
+% augmenter la difficulté à mettre des césures
+\lefthyphenmin=29
+\righthyphenmin=29
+% étirer les lignes plutôt que de couper
+\sloppy
+
+\begin{document}
+
+\input{mechtildis.tex}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\def\GreStar{\textcolor{gregoriocolor}{*}}
+\def\GreDagger{\textcolor{gregoriocolor}{†}}
+\gresetspecial{V/}{\Vbar\hspace{-.5ex}.}
+\gresetspecial{Ps}{\textit{Ps.}}
+\grechangestyle{firstword}{\sc}
+\grechangestyle{annotation}{\sc}
+\grechangestaffsize{13}
+\newcommand\traduction[1]{{\small\it #1}}
+\def\separateur{\vspace{1em plus 1em minus 1em}\centerline{\rule{5em}{0.3pt}}\vspace{1em plus 1em minus 1em}}
+\grechangedim{baselineskip}{40pt}{scalable}
+\grechangedim{spacelinestext}{2.8ex}{scalable}
+\grechangestyle{initial}{\fontsize{31}{31}\selectfont}
+\grechangedim{afterinitialshift}{1.1 mm}{scalable}
+\grechangedim{beforeinitialshift}{1.1 mm}{scalable}
+\pagestyle{empty}
+\twocolumn
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% changer ici le numéro de l'ordinaire
+% \def\OrdinaireNum{}
+
+% titre du dimanche
+\section*{V\textsuperscript{e} dimanche de Pâques}
+% \textsuperscript{e}
+% dimanche en carême
+% dimanche du temps ordinaire
+% dimanche de Pâques
+% dimanche de l'Avent
+
+\vspace{1em plus 1em minus 1em}
+
+
+\subsubsection*{Introït}
+\gregorioscore{gabc/IN-CantateDomino-Sans}
+
+\smallskip
+
+\Vbar.~Salvávit sibi déxtera eius:
+et bráchium sanctum eius.
+
+	\traduction{Chantez au Seigneur un cantique nouveau, alléluia:
+	car le Seigneur a fait des merveilles, alléluia:
+	en présence des nations, il a révélé sa justice. \Vbar.~Le salut lui est venu de sa droite,
+	et son bras de sainteté.}
+
+% \separateur
+
+\subsubsection*{Aspersion}
+% \gregorioscore{gabc/AN-VidiAquam-Sans}
+
+Vidi aquam
+egrediéntem de templo,
+a látere dextro,
+allelúia:
+et omnes, ad quos pervénit
+aqua ista,
+salvi facti sunt,
+et dicent,
+allelúia,
+allelúia.
+\Vbar.~Confitémini Dómino quóniam bonus:
+quóniam in sǽculum misericórdia eius.
+
+	\traduction{J'ai vu l’eau sortir du temple,
+	du côté droit, alléluia:
+	et tous ceux à qui cette eau est parvenue ont été sauvés,
+	et ils diront: alléluia, alléluia.
+\Vbar.~Acclamez le Seigneur, car il est bon:
+	car éternelle est sa miséricorde.}
+
+\smallskip
+% \separateur
+
+\gregorioscore{gabc/KY-I}
+
+% \separateur
+
+\gregorioscore{gabc/GL-I}
+
+% \separateur
+
+\subsubsection*{Psaume 144}
+
+\noindent\textbf{\Rbar\ Mon Dieu, mon Roi, je bénirai ton nom toujours et à jamais!}
+
+\vspace{1ex plus 1ex minus 1ex}
+
+\noindent Le Seigneur est tendr\underline{e}sse et pitié,\\
+lent à la col\underline{è}re et plein d’amour;\\
+\textbf{la bonté du Seigne\underline{u}r est pour tous,}\\
+\textbf{sa tendresse, pour to\underline{u}tes ses œuvres.}
+
+\noindent Que tes œuvres, Seigne\underline{u}r, te rendent grâce\\
+et que tes fid\underline{è}les te bénissent!\\
+\textbf{Ils diront la gl\underline{o}ire de ton règne,}\\
+\textbf{ils parler\underline{o}nt de tes exploits.}
+
+\noindent Ils annonceront aux h\underline{o}mmes tes exploits,\\
+la gloire et l’écl\underline{a}t de ton règne:\\
+\textbf{ton règne, un r\underline{è}gne éternel,}\\
+\textbf{ton empire, pour les \underline{â}ges des âges.}
+
+% \separateur
+\bigskip
+
+% \subsubsection*{Alléluia}
+\gregorioscore{gabc/AL-ChristusResurgens-Sans}
+
+\vspace{-0.5em}
+
+\Vbar.~Christus
+resúrgens
+ex mórtuis,
+iam non móritur:
+mors
+illi ultra
+non dominábitur.
+
+	\traduction{\Vbar.~Ressuscité d'entre les morts,
+le Christ ne meurt plus:
+la mort n'aura désormais plus d'empire sur lui.}
+
+% \separateur
+
+\subsubsection*{Credo I}
+\gregorioscore{gabc/CR-I-Alt}
+
+\separateur
+
+% \subsubsection*{Sanctus XV}
+\gregorioscore{gabc/SA-I}
+
+\separateur
+
+\gregorioscore{gabc/VA-Pater-A}
+
+\separateur
+
+% \subsubsection*{Agnus Dei XV}
+\gregorioscore{gabc/AG-I}
+
+
+\subsubsection*{Communion}
+\gregorioscore{gabc/CO-EgoSumVitis-Sans}
+
+\smallskip
+
+\Vbar.~Víneam de Ægýpto transtulísti:
+eiecísti Gentes, et plantásti eam.
+\Vbar.~Dux itíneris fuísti in conspéctu eius:
+plantásti radíces eius, et implévit terram.
+
+	\traduction{\Vbar.~Tu avais arraché de l’Égypte une vigne;
+Tu as chassé des nations, et tu l’as plantée. \Vbar.~Tu as fait place devant elle:
+Elle a jeté des racines et rempli la terre.}
+
+% \separateur
+
+\subsubsection*{Sortie}
+\gregorioscore{gabc/AN-EgoSumAlpha}
+
+\smallskip
+
+	\traduction{C'est moi qui suis l'alpha et l'oméga,
+le premier et le dernier,
+le début et la fin
+qui vis avant l'origine du monde et pour les siècles des siècles, à jamais.
+Je suis votre rédemption;
+Je suis votre roi;
+Je vous ressusciterai au dernier jour,
+alléluia, alléluia.}
+
+
+\end{document}
