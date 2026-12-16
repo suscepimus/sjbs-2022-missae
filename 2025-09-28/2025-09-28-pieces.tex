@@ -1,0 +1,125 @@
+% !TEX TS-program = LuaLaTex+se
+%%%%%%% préambule, type de document
+\documentclass[12pt,a5paper,twoside]{article}%
+
+%%%%%%% taille de l'ouvrage
+\usepackage[%
+			left = 13 mm,% marge interne
+			right = 13 mm,% marge externe
+			top = 13 mm,% marge haute
+			bottom = 15 mm,% marge bas
+			]{geometry}% pour les formats
+
+\usepackage{fontspec}
+\usepackage[autocompile]{gregoriotex}
+\usepackage{graphicx}
+\setmainfont{Alegreya}
+
+\usepackage{xcolor}
+\definecolor{gregoriocolor}{cmyk}{0,0,0,1}% pour avoir du noir uniquement
+
+% \usepackage[francais]{babel}
+\catcode`: \active
+\protected\def:{\,\string:}
+\catcode`; \active
+\protected\def;{\,\string;}
+\catcode`! \active
+\protected\def!{\,\string!}
+\catcode`? \active
+\protected\def?{\,\string?}
+
+\begin{document}
+
+\pagestyle{empty}
+
+% changer ici le numéro de l'ordinaire
+\def\OrdinaireNum{XI}
+
+\def\GreStar{\textcolor{gregoriocolor}{*}}
+\def\GreDagger{\textcolor{gregoriocolor}{†}}
+\grechangestyle{firstword}{\scshape}
+\grechangestyle{annotation}{\scshape}
+\grechangestaffsize{16}
+\newcommand\traduction[1]{\textit{#1}}
+\gresetspecial{V/}{\Vbar\hspace{-.5ex}.}
+\def\Vbis{\Vbar\hspace{-.5ex}.}
+\gresetspecial{Ps}{\textit{Ps.}}
+
+
+\input{mechtildis.tex}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{center}
+	\Large
+	\textbf{XXVI\textsuperscript{e} dimanche du Temps Ordinaire\protect\\ Année C}
+	\normalsize
+\end{center}
+
+\subsubsection*{Introït (GR 342)}
+\gregorioscore{gabc/IN-OmniaQuae}
+
+	\medskip
+
+	\traduction{Tout ce que vous nous avez fait, Seigneur,
+	c’est en pleine justice que vous l’avez fait,
+	car nous avons péché contre vous,
+	et nous n’avons pas obéi à vos commandements:
+	mais donnez gloire à votre nom,
+	et traitez-nous selon l’abondance de votre miséricorde.
+	\Vbis\ Heureux les immaculés sur la voie:
+	ceux qui marchent dans la loi du Seigneur!}
+
+\subsubsection*{Kyrie \OrdinaireNum\ B (GR 748)}
+\gregorioscore{gabc/KY-\OrdinaireNum-B}
+
+\subsubsection*{Gloria \OrdinaireNum\ (GR 749)}
+\gregorioscore{gabc/GL-\OrdinaireNum}
+
+\subsubsection*{Psaume 145: Chante, ô mon âme, la louange du Seigneur!}
+
+\subsubsection*{Alléluia (GR 344)}
+\gregorioscore{gabc/AL-ParatumCor}
+
+	\medskip
+
+	\traduction{Mon cœur est prêt, Dieu, mon cœur est prêt:
+	je chanterai et psalmodierai pour vous, ma gloire.}
+
+\subsubsection*{Credo I (GR 769)}
+\gregorioscore{gabc/CR-I-Alt}
+
+\subsubsection*{Prière universelle}
+  \gabcsnippet{(c4)
+    Ký(ij)ri(h)e(h) e(g)lé(h)i(i)son.(i) (::)
+  }
+
+\subsubsection*{Sanctus \OrdinaireNum\ (GR 750)}
+\gregorioscore{gabc/SA-\OrdinaireNum}
+
+\subsubsection*{Réponse au Mysterium fidei (GR 810)}
+\gregorioscore{gabc/VA-MortemTuam}
+
+\subsubsection*{Pater (GR 812)}
+\gregorioscore{gabc/VA-Pater-A}
+
+\subsubsection*{Embolisme du Pater (GR 815)}
+\gregorioscore{gabc/VA-QuiaTuum}
+
+\subsubsection*{Agnus Dei \OrdinaireNum\ (GR 751)}
+\gregorioscore{gabc/AG-\OrdinaireNum}
+
+\subsubsection*{Communion (GR 346)}
+\gregorioscore{gabc/CO-MementoVerbi}
+
+	\medskip
+
+	\traduction{Souvenez-vous de votre parole à votre serviteur, Seigneur,
+	en laquelle vous m’avez donné espérance:
+	c’est elle qui m’a consolé dans ma médiocrité.}
+
+\subsubsection*{Sortie: Allez par toute la terre}
+
+
+\end{document}

@@ -1,0 +1,147 @@
+% !TEX TS-program = LuaLaTex+se
+%%%%%%% préambule, type de document
+\documentclass[10pt,a5paper]{article}%
+
+%%%%%%% taille de l'ouvrage
+\usepackage[%
+			margin= 6 mm% marges, option toutes égales
+			]{geometry}% pour les formats
+
+\usepackage{fontspec}
+\usepackage[autocompile]{gregoriotex}
+% \usepackage{libertine}
+\usepackage{Alegreya}
+
+
+\usepackage{xcolor}
+\definecolor{gregoriocolor}{cmyk}{0,0,0,1}% pour avoir du noir uniquement
+
+% \usepackage[francais]{babel}
+
+\catcode`: \active
+\protected\def:{\,\string:}
+\catcode`; \active
+\protected\def;{\,\string;}
+\catcode`! \active
+\protected\def!{\,\string!}
+\catcode`? \active
+\protected\def?{\,\string?}
+
+% pour composer avec tout le texte à imprimer :
+% indentation réduite
+\setlength\parindent{1ex}
+% augmenter la difficulté à mettre des césures
+\lefthyphenmin=29
+\righthyphenmin=29
+% étirer les lignes plutôt que de couper
+\sloppy
+
+\begin{document}
+
+\input{mechtildis.tex}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\def\GreStar{\textcolor{gregoriocolor}{*}}
+\def\GreDagger{\textcolor{gregoriocolor}{†}}
+\gresetspecial{V/}{\Vbar\hspace{-.5ex}.}
+\gresetspecial{Ps}{\textit{Ps.}}
+\grechangestyle{firstword}{\sc}
+\grechangestyle{annotation}{\sc}
+\grechangestaffsize{13}
+\newcommand\traduction[1]{{\small\it #1}}
+\def\separateur{\vspace{1em plus 1em minus 1em}\centerline{\rule{5em}{0.3pt}}\vspace{1em plus 1em minus 1em}}
+\grechangedim{baselineskip}{40pt}{scalable}
+\grechangedim{spacelinestext}{2.8ex}{scalable}
+\grechangestyle{initial}{\fontsize{31}{31}\selectfont}
+\grechangedim{afterinitialshift}{1.1 mm}{scalable}
+\grechangedim{beforeinitialshift}{1.1 mm}{scalable}
+\pagestyle{empty}
+\twocolumn
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% changer ici le numéro de l'ordinaire
+\def\OrdinaireNum{}
+
+% titre du dimanche
+\section*{}
+% \textsuperscript{e}
+% dimanche en carême
+% dimanche du temps ordinaire
+% dimanche de Pâques
+% dimanche de l'Avent
+
+\vspace{1em plus 1em minus 1em}
+
+
+\subsubsection*{Introït}
+\gregorioscore{gabc/IN-}
+
+	\traduction{}
+
+	\separateur
+
+\gregorioscore{gabc/KY-\OrdinaireNum}
+
+	\separateur
+
+\gregorioscore{gabc/GL-\OrdinaireNum}
+
+	\separateur
+
+\subsubsection*{Psaume xxx} % changer le numéro
+
+\textbf{\Rbar\ } % refrain du psaume
+
+\vspace{1ex plus 1ex minus 1ex}
+
+% \noindent Lumière des cœurs droits, il s’est lev\underline{é} dans les ténèbres,\\
+% homme de justice, de tendr\underline{e}sse et de pitié.\\
+% \textbf{L’homme de bien a piti\underline{é}, il partage;}\\
+% \textbf{il mène ses aff\underline{a}ires avec droiture.\hfill\Rbar}
+
+	\separateur
+
+\gregorioscore{gabc/AL-}
+
+	\traduction{}
+
+	\separateur
+
+\gregorioscore{gabc/CR-III-Alt}
+
+	% \separateur
+
+% \subsubsection*{Offertoire}
+% \gregorioscore{gabc/}
+
+% 	\traduction{}
+
+	\separateur
+
+\gregorioscore{gabc/SA-\OrdinaireNum}
+
+	\separateur
+
+\gregorioscore{gabc/VA-Pater-A}
+
+	\separateur
+
+\gregorioscore{gabc/AG-\OrdinaireNum}
+
+	\separateur
+
+\subsubsection*{Communion}
+\gregorioscore{gabc/CO-}
+
+	\traduction{}
+
+	\separateur
+
+\subsubsection*{Sortie}
+\gregorioscore{gabc/}
+
+	\traduction{}
+
+\end{document}
