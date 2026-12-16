@@ -1,0 +1,79 @@
+% !TEX TS-program = LuaLaTex
+
+\documentclass{article}%indication du type de doc
+% \usepackage{libertine}% police de caractère
+\usepackage{fontspec}
+\setmainfont{EBGaramond12-Regular}[
+  Numbers = OldStyle,
+  Ligatures = Historic,
+  Ligatures = Rare,
+  BoldFont = EBGaramond-SemiBold,
+  ItalicFont = EBGaramond12-Italic
+  ]
+
+% \setmainfont{Adobe Garamond Pro}% impeccable, mais n’a pas de grec
+%                   [Numbers = OldStyle% chiffres français
+%                   % WordSpace = {0.89, 1.07, 0.79}
+%                   ]% espace entre les mots
+%                   % valeur de base, étirement, resserrement
+\usepackage{longtable}
+\usepackage[autocompile]{gregoriotex}% appel du logiciel gregorio
+  \grechangestaffsize{18}
+  \gresetlinecolor{gregoriocolor}
+  \grechangestyle{firstword}{\sc}
+  \grechangestyle{initial}{\fontsize{54}{54}\selectfont\color{gregoriocolor}}
+  \grechangestyle{abovelinestext}{\color{gregoriocolor}}
+  \grechangedim{spacelinestext}{7mm}{fixed}
+  \grechangedim{spacebeneathtext}{6mm}{fixed}
+
+\usepackage[expansion=true]{microtype}
+%\usepackage[french]{babel} % vous permettra d’avoir les bons espaces (insécables en prime!) de ponctuation
+%\frenchbsetup{og=«,fg=»}%spécifications babel/frenchb
+
+
+
+\usepackage[
+  paperwidth = 210 mm,% largeur de page
+  paperheight = 297 mm,% hauteur de page
+  % margin = 15 mm,
+      left=21 mm,%
+      right=21 mm,%
+      top=13 mm,%
+      bottom=15 mm%
+       ]{geometry}% changez les dimensions selon vos convenances
+
+%\usepackage{verse}
+\usepackage{lettrine}
+\renewcommand{\LettrineFontHook}{\color{gregoriocolor}}
+
+\usepackage{fontsize}
+\changefontsize{16}
+
+%%% Rubriques
+\newcommand\rubrique[1]{\textcolor{gregoriocolor}{#1}}
+%%% Réponse Rbar début de ligne
+\newcommand\reponse[1]{\indent\rubrique{\Rbar.} #1}
+
+%%% espace inter paragraphes
+\setlength{\parskip}{0.5\baselineskip}
+
+\catcode`: \active
+\protected\def:{\,\string:}
+\catcode`; \active
+\protected\def;{\,\string;}
+\catcode`! \active
+\protected\def!{\,\string!}
+\catcode`? \active
+\protected\def?{\,\string?}
+
+\begin{document}
+
+\pagestyle{empty}
+
+\subsubsection*{Alléluia (GR 348)}
+\gregorioscore{gabc/AL-InExitu}
+
+\subsubsection*{Communion (GR 350)}
+\gregorioscore{gabc/CO-InSalutari}
+
+\end{document}
