@@ -1,0 +1,155 @@
+% !TEX TS-program = LuaLaTex+se
+%%%%%%% préambule, type de document
+\documentclass[10pt,a5paper]{article}%
+
+%%%%%%% taille de l'ouvrage
+\usepackage[%
+			margin= 7 mm% marges, option toutes égales
+			]{geometry}% pour les formats
+
+\usepackage{fontspec}
+\usepackage[autocompile]{gregoriotex}
+\setmainfont{Alegreya}
+
+\usepackage{xcolor}
+\definecolor{gregoriocolor}{cmyk}{0,0,0,1}% pour avoir du noir uniquement
+
+% \usepackage[francais]{babel}
+\def\Vbis{\Vbar\hspace{-.5ex}.}
+
+\catcode`: \active
+\protected\def:{\,\string:}
+\catcode`; \active
+\protected\def;{\,\string;}
+\catcode`! \active
+\protected\def!{\,\string!}
+\catcode`? \active
+\protected\def?{\,\string?}
+
+% pour composer avec tout le texte à imprimer :
+% indentation réduite
+\setlength\parindent{1ex}
+% augmenter la difficulté à mettre des césures
+\lefthyphenmin=29
+\righthyphenmin=29
+% étirer les lignes plutôt que de couper
+\sloppy
+
+\begin{document}
+
+\input{mechtildis.tex}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\def\GreStar{\textcolor{gregoriocolor}{*}}
+\def\GreDagger{\textcolor{gregoriocolor}{†}}
+\gresetspecial{V/}{\Vbar\hspace{-.5ex}.}
+\gresetspecial{Ps}{\textit{Ps.}}
+\grechangestyle{firstword}{\sc}
+\grechangestyle{annotation}{\sc}
+\grechangestaffsize{13}
+\newcommand\traduction[1]{{\small\it #1}}
+\def\separateur{\vspace{1em plus 1em minus 1em}\centerline{\rule{5em}{0.3pt}}\vspace{1em plus 1em minus 1em}}
+\grechangedim{baselineskip}{40pt}{scalable}
+\grechangedim{spacelinestext}{2.8ex}{scalable}
+\grechangestyle{initial}{\fontsize{31}{31}\selectfont}
+\grechangedim{afterinitialshift}{1.1 mm}{scalable}
+\grechangedim{beforeinitialshift}{1.1 mm}{scalable}
+\pagestyle{empty}
+\twocolumn
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% changer ici le numéro de l'ordinaire
+\def\OrdinaireNum{XI}
+
+% titre du dimanche
+\section*{27\textsuperscript{e} dimanche du TO (C)}
+
+\vspace{1em plus 1em minus 1em}
+
+
+\subsubsection*{Introït}
+
+\traduction{En votre volonté, Seigneur, toutes choses sont placées,
+et il n’est personne qui puisse résister à votre volonté:
+car c’est vous qui avez tout créé, le ciel et la terre,
+et tout ce qui est contenu sous la voûte du ciel:
+le Seigneur de toutes choses, c’est vous.}
+\traduction{\Vbis\ Heureux les immaculés sur la voie:
+ceux qui marchent dans la loi du Seigneur!}
+
+	\separateur
+
+\gregorioscore{gabc/KY-\OrdinaireNum-B}
+
+	\separateur
+	% \medskip
+
+\gregorioscore{gabc/GL-\OrdinaireNum}
+
+	\separateur
+
+\subsubsection*{Psaume 94} % changer le numéro
+
+\textbf{\Rbar\ Aujourd’hui, ne fermez pas votre cœur, mais écoutez la voix du Seigneur!} % refrain du psaume
+
+\medskip
+
+\noindent Venez, crions de j\underline{o}ie pour le Seigneur,\\
+acclamons notre Roch\underline{e}r, notre salut!\\
+\textbf{Allons jusqu’à lu\underline{i} en rendant grâce,}\\
+\textbf{par nos hymnes de f\underline{ê}te acclamons-le!}
+
+\noindent Entrez, inclinez-vo\underline{u}s, prosternez-vous,\\
+adorons le Seigne\underline{u}r qui nous a faits.\\
+\textbf{Oui, il \underline{e}st notre Dieu;}\\
+\textbf{nous sommes le pe\underline{u}ple qu’il conduit.}
+
+\noindent Aujourd’hui écouterez-vo\underline{u}s sa parole?\\
+«Ne fermez pas votre cœ\underline{u}r comme au désert,\\
+\textbf{où vos pères m’ont tent\underline{é} et provoqué,}\\
+\textbf{et pourtant ils avaient v\underline{u} mon exploit.»}
+
+
+	\separateur
+	% \bigskip
+
+\subsubsection*{Alléluia}
+
+	\traduction{Au sortir d’Israël hors d’Égypte, de la maison de Jacob, hors du peuple barbare.}
+
+	\separateur
+	% \bigskip
+
+\gregorioscore{gabc/CR-III-Alt}
+
+	\separateur
+
+\gregorioscore{gabc/SA-\OrdinaireNum}
+
+	\separateur
+
+\gregorioscore{gabc/VA-Pater-A}
+
+	\separateur
+
+\gregorioscore{gabc/AG-\OrdinaireNum}
+
+	\separateur
+
+\subsubsection*{Communion}
+
+\traduction{Mon âme dépend de votre salut:
+et j’ai mis mon espérance en votre parole:
+quand ferez-vous justice de ceux qui me persécutent?
+Des gens iniques m’ont persécuté,
+venez à mon secours, Seigneur mon Dieu.}
+
+	\separateur
+
+\subsubsection*{Sortie}
+\gregorioscore{gabc/AN-SalveRegina-Sim}
+
+
+\end{document}

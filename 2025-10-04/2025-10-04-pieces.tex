@@ -1,0 +1,120 @@
+% !TEX TS-program = LuaLaTex+se
+%%%%%%% préambule, type de document
+\documentclass[12pt,a5paper,twoside]{article}%
+
+%%%%%%% taille de l'ouvrage
+\usepackage[%
+			left = 13 mm,% marge interne
+			right = 13 mm,% marge externe
+			top = 13 mm,% marge haute
+			bottom = 15 mm,% marge bas
+			]{geometry}% pour les formats
+
+\usepackage{fontspec}
+\usepackage[autocompile]{gregoriotex}
+\usepackage{graphicx}
+\setmainfont{Alegreya}
+
+\usepackage{xcolor}
+\definecolor{gregoriocolor}{cmyk}{0,0,0,1}% pour avoir du noir uniquement
+
+% \usepackage[francais]{babel}
+\catcode`: \active
+\protected\def:{\,\string:}
+\catcode`; \active
+\protected\def;{\,\string;}
+\catcode`! \active
+\protected\def!{\,\string!}
+\catcode`? \active
+\protected\def?{\,\string?}
+
+\begin{document}
+
+\pagestyle{empty}
+
+% changer ici le numéro de l'ordinaire
+\def\OrdinaireNum{XI}
+
+\def\GreStar{\textcolor{gregoriocolor}{*}}
+\def\GreDagger{\textcolor{gregoriocolor}{†}}
+\grechangestyle{firstword}{\scshape}
+\grechangestyle{annotation}{\scshape}
+\grechangestaffsize{16}
+\newcommand\traduction[1]{\textit{#1}}
+\gresetspecial{V/}{\Vbar\hspace{-.5ex}.}
+\def\Vbis{\Vbar\hspace{-.5ex}.}
+\gresetspecial{Ps}{\textit{Ps.}}
+
+
+\input{mechtildis.tex}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{center}
+	\Large
+	\textbf{XXVII\textsuperscript{e} dimanche du Temps Ordinaire\protect\\ Année C}
+	\normalsize
+\end{center}
+
+\subsubsection*{Introït (GR 346)}
+\gregorioscore{gabc/IN-InVoluntate}
+
+	\medskip
+
+	\traduction{En votre volonté, Seigneur, toutes choses sont placées,
+et il n’est personne qui puisse résister à votre volonté:
+car c’est vous qui avez tout créé, le ciel et la terre,
+et tout ce qui est contenu sous la voûte du ciel:
+le Seigneur de toutes choses, c’est vous.
+	\Vbis\ Heureux les immaculés sur la voie:
+ceux qui marchent dans la loi du Seigneur!}
+
+\subsubsection*{Kyrie \OrdinaireNum\ B (GR 748)}
+\gregorioscore{gabc/KY-\OrdinaireNum-B}
+
+\subsubsection*{Gloria \OrdinaireNum\ (GR 749)}
+\gregorioscore{gabc/GL-\OrdinaireNum}
+
+% \subsubsection*{Psaume 94: Aujourd’hui, ne fermez pas votre cœur, mais écoutez la voix du Seigneur!}
+
+\subsubsection*{Alléluia (GR 348)}
+\gregorioscore{gabc/AL-InExitu}
+
+	\medskip
+
+	\traduction{Au sortir d’Israël hors d’Égypte, de la maison de Jacob, hors du peuple barbare.}
+
+\subsubsection*{Credo III (GR 774)}
+\gregorioscore{gabc/CR-III-Alt}
+
+\subsubsection*{Prière universelle}
+  \gabcsnippet{(c4)
+    Ký(ij)ri(h)e(h) e(g)lé(h)i(i)son.(i) (::)
+  }
+
+\subsubsection*{Sanctus \OrdinaireNum\ (GR 750)}
+\gregorioscore{gabc/SA-\OrdinaireNum}
+
+\subsubsection*{Pater (GR 812)}
+\gregorioscore{gabc/VA-Pater-A}
+
+\subsubsection*{Agnus Dei \OrdinaireNum\ (GR 751)}
+\gregorioscore{gabc/AG-\OrdinaireNum}
+
+\subsubsection*{Communion (GR 350)}
+\gregorioscore{gabc/CO-InSalutari}
+
+	\medskip
+
+	\traduction{Mon âme dépend de votre salut:
+et j’ai mis mon espérance en votre parole:
+quand ferez-vous justice de ceux qui me persécutent?
+Des gens iniques m’ont persécuté,
+venez à mon secours, Seigneur mon Dieu.}
+
+\subsubsection*{Sortie}
+\gregorioscore{gabc/AN-SalveRegina-Sim}
+
+
+\end{document}
